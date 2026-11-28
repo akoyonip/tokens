@@ -35,6 +35,7 @@ Installed: remotion 4.0.547, @remotion/three, @remotion/captions, @remotion/medi
 | `out/scatter-near-miss.mp4`: Bakit Laging Dalawa Lang ang Scatter? (Taglish, 3D) | `ScatterNearMiss` | `src/scatter/`, `shorts/scatter-near-miss/` | `npm run scatter:voice && npm run scatter:audio && npm run scatter:render` |
 | `out/sale-signs.mp4`: Why SALE Signs Make You Poorer (English, flat 2D) | `SaleSigns` | `src/sale/`, `shorts/sale-signs/` | `npm run sale:voice && npm run sale:audio && npm run sale:render` |
 | `out/payslip-machine.mp4`: INSIDE THE MACHINE, How Your Payslip Actually Works (English, 3D) | `PayslipMachine` | `src/payslip/`, `shorts/payslip/` | `npm run payslip:voice && npm run payslip:audio && npm run payslip:render` |
+| `out/pnp-sagad-sa-loan.mp4`: Sagad sa Loan, a Patrolman with a wife and child + 3 steps out (Tagalog, flat 2D, 2:40) | `PnpSagadSaLoan` | `src/pnp/`, `shorts/pnp-loan/` | `npm run pnp:voice && npm run pnp:audio && npm run pnp:render` |
 
 - Setup: `npm install`. Voice steps need Python with `kokoro-onnx`, `phonemizer`, `espeakng_loader`, `soundfile`, `scipy`, and the Kokoro model files in `~/.entire-history-studio/kokoro/` (`kokoro-v1.0.onnx`, `voices-v1.0.bin`).
 - On machines without a GPU, render 3D compositions with `--gl=swiftshader --concurrency=1 --image-format=png` (`npm run jun:render:cpu`, `scatter:render:cpu`, `payslip:render:cpu`): parallel CPU rendering produced tiled, glitched frames.
