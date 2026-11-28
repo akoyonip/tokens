@@ -4,14 +4,14 @@ import { DISPLAY } from "../../sale/fonts";
 import { EV, lerp, pop, prog, rand, SceneData } from "../util";
 import { INK, MoneyCard, NavyGrid, Person, RED, RedLabel, YEL } from "./kit";
 
-const Svg: React.FC<{ children: React.ReactNode }> = ({ children }) => <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute" }}>{children}</svg>;
+export const Svg: React.FC<{ children: React.ReactNode }> = ({ children }) => <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute" }}>{children}</svg>;
 const peso = (n: number) => "₱" + Math.round(n).toLocaleString("en-US");
 const Note: React.FC<{ text?: string }> = ({ text = "Halimbawa lang ang mga halaga · illustrative" }) => (
   <div style={{ position: "absolute", bottom: 330, width: "100%", textAlign: "center", font: `700 24px ${DISPLAY}`, color: "rgba(255,255,255,.55)" }}>{text}</div>
 );
 
 // ---------- backgrounds ----------
-const Precinct: React.FC = () => (
+export const Precinct: React.FC = () => (
   <Svg>
     <rect width={1080} height={1920} fill="#1b2440" />
     <rect y={1240} width={1080} height={680} fill="#2a2f3d" />
@@ -23,7 +23,7 @@ const Precinct: React.FC = () => (
     <text x={810} y={830} textAnchor="middle" fontFamily={DISPLAY} fontWeight={800} fontSize={44} fill="#cfe0ff">PRECINCT</text>
   </Svg>
 );
-const Sunny: React.FC = () => (
+export const Sunny: React.FC = () => (
   <Svg>
     <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#3b8ff0" /><stop offset="1" stopColor="#a9dcff" /></linearGradient></defs>
     <rect width={1080} height={1920} fill="url(#sky)" />
@@ -40,7 +40,7 @@ const Sunny: React.FC = () => (
     <g transform="translate(110 1000)"><rect x={-14} y={0} width={28} height={280} fill="#7a5230" stroke={INK} strokeWidth={6} /><circle cy={-30} r={110} fill="#3fa34d" stroke={INK} strokeWidth={8} />{[[-40, -40], [30, -10], [10, -70]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={14} fill="#ffd23f" stroke={INK} strokeWidth={4} />)}</g>
   </Svg>
 );
-const RainCity: React.FC<{ t: number }> = ({ t }) => (
+export const RainCity: React.FC<{ t: number }> = ({ t }) => (
   <Svg>
     <rect width={1080} height={1920} fill="#141c33" />
     {Array.from({ length: 7 }).map((_, i) => {
@@ -56,7 +56,7 @@ const RainCity: React.FC<{ t: number }> = ({ t }) => (
     })}
   </Svg>
 );
-const Kitchen: React.FC = () => (
+export const Kitchen: React.FC = () => (
   <Svg>
     <rect width={1080} height={1920} fill="#f7e2c0" />
     <rect x={620} y={420} width={340} height={380} fill="#bfe6ff" stroke={INK} strokeWidth={8} /><line x1={790} y1={420} x2={790} y2={800} stroke={INK} strokeWidth={8} /><line x1={620} y1={610} x2={960} y2={610} stroke={INK} strokeWidth={8} />
@@ -68,7 +68,7 @@ const Kitchen: React.FC = () => (
 );
 
 // ---------- scenes ----------
-const Payslip: React.FC<{ rows: [string, string, boolean?][]; net: string; netColor?: string; width?: number }> = ({ rows, net, netColor = INK, width = 600 }) => (
+export const Payslip: React.FC<{ rows: [string, string, boolean?][]; net: string; netColor?: string; width?: number }> = ({ rows, net, netColor = INK, width = 600 }) => (
   <div style={{ width, background: "#fffdf7", border: `6px solid ${INK}`, borderRadius: 22, padding: "30px 40px", boxShadow: "0 14px 0 rgba(0,0,0,.3)" }}>
     <div style={{ font: `800 40px ${DISPLAY}`, color: INK, letterSpacing: 4, textAlign: "center", marginBottom: 14 }}>PAYSLIP</div>
     {rows.map(([l, r, red], i) => (

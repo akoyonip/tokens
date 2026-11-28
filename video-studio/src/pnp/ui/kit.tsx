@@ -25,7 +25,7 @@ export const RedLabel: React.FC<{ t: number; at: number; text: string; style?: R
 
 export type Face = "smile" | "neutral" | "worried" | "shock" | "happy";
 export type PersonProps = {
-  kind: "migs" | "lea" | "jio";
+  kind: "migs" | "lea" | "jio" | "lender";
   face?: Face;
   walk?: number | null;
   hold?: "payslip" | "none" | "jio" | "pen";
@@ -38,8 +38,8 @@ export const Person: React.FC<PersonProps> = ({ kind, face = "smile", walk = nul
   const kid = kind === "jio";
   const S = kid ? 0.55 : 1;
   const sw = walk === null ? 0 : Math.sin(walk) * 20;
-  const top = kind === "migs" ? "#1f3a6e" : kind === "lea" ? "#ec7fa9" : "#ffcf3f";
-  const pants = kind === "migs" ? "#17284d" : kind === "lea" ? "#3b4a7a" : "#3d7be0";
+  const top = kind === "migs" ? "#1f3a6e" : kind === "lea" ? "#ec7fa9" : kind === "lender" ? "#3b3b46" : "#ffcf3f";
+  const pants = kind === "migs" ? "#17284d" : kind === "lea" ? "#3b4a7a" : kind === "lender" ? "#22222a" : "#3d7be0";
   const eye = face === "shock" ? 12 : 8;
   return (
     <g transform={`scale(${S})`}>
@@ -83,9 +83,12 @@ export const Person: React.FC<PersonProps> = ({ kind, face = "smile", walk = nul
           </g>
         ) : kind === "lea" ? (
           <path d="M -92 30 Q -110 -100 0 -98 Q 110 -100 92 30 L 96 120 L 66 120 Q 70 -30 20 -50 Q -50 -30 -66 -40 Q -76 40 -66 120 L -96 120 Z" fill="#2a1d16" />
+        ) : kind === "lender" ? (
+          <path d="M -86 -10 Q -84 -96 0 -96 Q 84 -96 86 -10 Q 40 -70 -30 -60 Q -60 -50 -86 -10 Z" fill="#111" />
         ) : (
           <path d="M -80 -20 Q -70 -96 0 -94 Q 70 -96 80 -20 Q 40 -60 0 -56 Q -40 -60 -80 -20 Z" fill="#2a1d16" />
         )}
+        {kind === "lender" ? <g><rect x={-62} y={-6} width={52} height={30} rx={10} fill="#111" /><rect x={10} y={-6} width={52} height={30} rx={10} fill="#111" /><line x1={-10} y1={4} x2={10} y2={4} stroke="#111" strokeWidth={6} /></g> : null}
         {[-30, 30].map((x) => <g key={x}><circle cx={x} cy={10} r={eye} fill={INK} />{eye > 10 ? <circle cx={x + 4} cy={6} r={4} fill="#fff" /> : null}</g>)}
         {face === "worried" ? [-30, 30].map((x) => <line key={x} x1={x - 16} y1={-14 + (x < 0 ? 6 : 0)} x2={x + 16} y2={-14 + (x < 0 ? 0 : 6)} stroke={INK} strokeWidth={6} strokeLinecap="round" />) : null}
         <circle cx={-50} cy={36} r={13} fill={fever ? "#ef4444" : "#f39b9b"} opacity={fever ? 0.8 : 0.5} />

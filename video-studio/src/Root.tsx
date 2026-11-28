@@ -10,10 +10,16 @@ import { PayslipShort } from "./payslip/PayslipShort";
 import payTL from "./payslip/timeline.json";
 import { PnpShort } from "./pnp/PnpShort";
 import pnpTL from "./pnp/timeline.json";
+import { SanglaShort } from "./sangla/SanglaShort";
+import sanglaTL from "./sangla/timeline.json";
+import { AspinShort } from "./aspin/AspinShort";
+import aspinTL from "./aspin/timeline.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="AspinBantay" component={AspinShort} durationInFrames={aspinTL.totalFrames} fps={aspinTL.fps} width={1080} height={1920} />
+      <Composition id="SanglaAtm" component={SanglaShort} durationInFrames={sanglaTL.totalFrames} fps={sanglaTL.fps} width={1080} height={1920} />
       <Composition id="PnpSagadSaLoan" component={PnpShort} durationInFrames={pnpTL.totalFrames} fps={pnpTL.fps} width={1080} height={1920} />
       <Composition id="PayslipMachine" component={PayslipShort} durationInFrames={payTL.totalFrames} fps={payTL.fps} width={1080} height={1920} />
       <Composition id="SaleSigns" component={SaleShort} durationInFrames={saleTL.totalFrames} fps={saleTL.fps} width={1080} height={1920} />

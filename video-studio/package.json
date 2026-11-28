@@ -28,7 +28,13 @@
     "payslip:render:cpu": "remotion render PayslipMachine out/payslip-machine.mp4 --gl=swiftshader --concurrency=1 --image-format=png --pixel-format=yuv420p --crf=16",
     "pnp:voice": "python3 shorts/pnp-loan/build/narration.py",
     "pnp:audio": "python3 shorts/pnp-loan/build/audio.py",
-    "pnp:render": "remotion render PnpSagadSaLoan out/pnp-sagad-sa-loan.mp4 --crf=16 --image-format=png --pixel-format=yuv420p"
+    "pnp:render": "remotion render PnpSagadSaLoan out/pnp-sagad-sa-loan.mp4 --crf=16 --image-format=png --pixel-format=yuv420p",
+    "sangla:voice": "python3 shorts/sangla-atm/build/narration.py",
+    "sangla:audio": "python3 shorts/sangla-atm/build/audio.py",
+    "sangla:render": "remotion render SanglaAtm out/sangla-atm.mp4 --crf=16 --image-format=png --pixel-format=yuv420p",
+    "aspin:voice": "python3 shorts/aspin/build/narration.py",
+    "aspin:audio": "python3 shorts/aspin/build/audio.py",
+    "aspin:render": "remotion render AspinBantay out/aspin-bantay.mp4 --crf=16 --image-format=png --pixel-format=yuv420p"
   },
   "dependencies": {
     "@react-three/drei": "10.7.9",
