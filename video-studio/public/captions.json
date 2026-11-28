@@ -1,0 +1,142 @@
+[
+  {
+    "text": "Welcome",
+    "startMs": 600,
+    "endMs": 1035,
+    "timestampMs": 817.5,
+    "confidence": 1
+  },
+  {
+    "text": " to",
+    "startMs": 1095,
+    "endMs": 1405,
+    "timestampMs": 1250,
+    "confidence": 1
+  },
+  {
+    "text": " your",
+    "startMs": 1465,
+    "endMs": 1825,
+    "timestampMs": 1645,
+    "confidence": 1
+  },
+  {
+    "text": " new",
+    "startMs": 1885,
+    "endMs": 2220,
+    "timestampMs": 2052.5,
+    "confidence": 1
+  },
+  {
+    "text": " 3D",
+    "startMs": 2280,
+    "endMs": 2590,
+    "timestampMs": 2435,
+    "confidence": 1
+  },
+  {
+    "text": " video",
+    "startMs": 2650,
+    "endMs": 3035,
+    "timestampMs": 2842.5,
+    "confidence": 1
+  },
+  {
+    "text": " studio.",
+    "startMs": 3095,
+    "endMs": 3530,
+    "timestampMs": 3312.5,
+    "confidence": 1
+  },
+  {
+    "text": " Three.js",
+    "startMs": 3590,
+    "endMs": 4050,
+    "timestampMs": 3820,
+    "confidence": 1
+  },
+  {
+    "text": " draws",
+    "startMs": 4110,
+    "endMs": 4495,
+    "timestampMs": 4302.5,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 4555,
+    "endMs": 4890,
+    "timestampMs": 4722.5,
+    "confidence": 1
+  },
+  {
+    "text": " scene,",
+    "startMs": 4950,
+    "endMs": 5360,
+    "timestampMs": 5155,
+    "confidence": 1
+  },
+  {
+    "text": " Remotion",
+    "startMs": 5420,
+    "endMs": 5880,
+    "timestampMs": 5650,
+    "confidence": 1
+  },
+  {
+    "text": " adds",
+    "startMs": 5940,
+    "endMs": 6300,
+    "timestampMs": 6120,
+    "confidence": 1
+  },
+  {
+    "text": " captions,",
+    "startMs": 6360,
+    "endMs": 6845,
+    "timestampMs": 6602.5,
+    "confidence": 1
+  },
+  {
+    "text": " audio,",
+    "startMs": 6905,
+    "endMs": 7315,
+    "timestampMs": 7110,
+    "confidence": 1
+  },
+  {
+    "text": " and",
+    "startMs": 7375,
+    "endMs": 7710,
+    "timestampMs": 7542.5,
+    "confidence": 1
+  },
+  {
+    "text": " renders",
+    "startMs": 7770,
+    "endMs": 8205,
+    "timestampMs": 7987.5,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 8265,
+    "endMs": 8600,
+    "timestampMs": 8432.5,
+    "confidence": 1
+  },
+  {
+    "text": " final",
+    "startMs": 8660,
+    "endMs": 9045,
+    "timestampMs": 8852.5,
+    "confidence": 1
+  },
+  {
+    "text": " video.",
+    "startMs": 9105,
+    "endMs": 9515,
+    "timestampMs": 9310,
+    "confidence": 1
+  }
+]

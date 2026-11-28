@@ -1,0 +1,42 @@
+# Video Studio: Three.js + Remotion
+
+Make 3D animated videos. Three.js (via React Three Fiber) draws the 3D scenes. Remotion handles the timeline, captions, audio and MP4 rendering.
+
+## Commands
+| Command | What it does |
+|---|---|
+| `npm run dev` | Opens Remotion Studio (live preview and timeline) at http://localhost:3000 |
+| `npm run render` | Renders `Scene3D` to `out/scene3d.mp4` using the GPU (`--gl=angle`) |
+| `npm run render:swiftshader` | Same render on the CPU, for servers with no GPU |
+| `npm run still` | Renders one frame to a PNG |
+| `npm run transcribe -- public/voice.mp3` | Turns speech into word-timed `public/captions.json` with local Whisper (no API key) |
+
+Render other compositions with `npx remotion render Scene3DVertical out/vertical.mp4`.
+Override props like this: `--props='{"title":"My video","color":"#00d4ff","captionsFile":"captions.json","audioFile":"music.mp3"}'`.
+
+## Layout
+- `src/Root.tsx`: lists the compositions (1920x1080 and 1080x1920 at 30fps, 10s)
+- `src/Scene3D.tsx`: stacks `<ThreeCanvas>` (3D), title overlay, captions and `<Audio>`
+- `src/components/SpinningShape.tsx`: sample 3D object
+- `src/components/Captions.tsx`: TikTok-style captions that highlight each word (`@remotion/captions`)
+- `public/`: assets (`music.mp3` is a placeholder tone; `captions.json` is sample captions)
+
+## Rules for 3D in Remotion
+1. **Animate only from `useCurrentFrame()`.** Do not use R3F's `useFrame` or clock time. Remotion renders frames out of order and in parallel.
+2. Load models with drei's `useGLTF` / `useTexture` (files go in `public/`, loaded with `staticFile()`). Use `@remotion/three`'s `useOffthreadVideoTexture` for video textures.
+3. To use SRT/VTT subtitles, convert them with `parseSrt` / `parseVtt` from `@remotion/captions`.
+
+Installed: remotion 4.0.547, @remotion/three, @remotion/captions, @remotion/media-utils, @remotion/install-whisper-cpp, three 0.187, @react-three/fiber 9, @react-three/drei 10, React 19, TypeScript.
+
+## Finished Shorts (1080×1920)
+| Video | Composition | Source | Rebuild |
+|---|---|---|---|
+| `out/jun-50-pesos.mp4`: ₱50 → ₱500,000 (Taglish, 3D) | `Jun50Pesos` | `src/jun/`, `shorts/jun-50-pesos/` | `npm run jun:voice && npm run jun:audio && npm run jun:render` |
+| `out/scatter-near-miss.mp4`: Bakit Laging Dalawa Lang ang Scatter? (Taglish, 3D) | `ScatterNearMiss` | `src/scatter/`, `shorts/scatter-near-miss/` | `npm run scatter:voice && npm run scatter:audio && npm run scatter:render` |
+| `out/sale-signs.mp4`: Why SALE Signs Make You Poorer (English, flat 2D) | `SaleSigns` | `src/sale/`, `shorts/sale-signs/` | `npm run sale:voice && npm run sale:audio && npm run sale:render` |
+
+- Setup: `npm install`. Voice steps need Python with `kokoro-onnx`, `phonemizer`, `espeakng_loader`, `soundfile`, `scipy`, and the Kokoro model files in `~/.entire-history-studio/kokoro/` (`kokoro-v1.0.onnx`, `voices-v1.0.bin`).
+- On machines without a GPU, render 3D compositions with `--gl=swiftshader --concurrency=1 --image-format=png` (`npm run jun:render:cpu`, `scatter:render:cpu`): parallel CPU rendering produced tiled, glitched frames.
+- `scripts/find_tiled.py <video>` scans a render for that glitch (very dark frames can be false positives).
+- Fonts: Inter and Poppins, both SIL Open Font License.
+- Before publishing: confirm the 1553 helpline is still free and 24/7, and fact-check the claims listed in each `shorts/*/script.md`.

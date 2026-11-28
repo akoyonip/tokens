@@ -1,0 +1,47 @@
+{
+  "name": "video-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3D animated videos with Three.js + Remotion (captions, audio, rendering)",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render Scene3D out/scene3d.mp4 --gl=angle",
+    "render:swiftshader": "remotion render Scene3D out/scene3d.mp4 --gl=swiftshader --concurrency=1 --image-format=png",
+    "still": "remotion still Scene3D out/thumb.png --frame=60 --gl=angle",
+    "upgrade": "remotion upgrade",
+    "lint": "tsc --noEmit",
+    "transcribe": "node scripts/transcribe.mjs",
+    "jun:voice": "python3 shorts/jun-50-pesos/build/narration.py",
+    "jun:audio": "python3 shorts/jun-50-pesos/build/audio.py",
+    "jun:render": "remotion render Jun50Pesos out/jun-50-pesos.mp4 --crf=18",
+    "jun:render:cpu": "remotion render Jun50Pesos out/jun-50-pesos.mp4 --gl=swiftshader --concurrency=1 --image-format=png --crf=18",
+    "scatter:voice": "python3 shorts/scatter-near-miss/build/narration.py",
+    "scatter:audio": "python3 shorts/scatter-near-miss/build/audio.py",
+    "scatter:render": "remotion render ScatterNearMiss out/scatter-near-miss.mp4 --crf=18",
+    "scatter:render:cpu": "remotion render ScatterNearMiss out/scatter-near-miss.mp4 --gl=swiftshader --concurrency=1 --image-format=png --crf=18",
+    "sale:voice": "python3 shorts/sale-signs/build/narration.py",
+    "sale:audio": "python3 shorts/sale-signs/build/audio.py",
+    "sale:render": "remotion render SaleSigns out/sale-signs.mp4 --crf=16 --image-format=png --pixel-format=yuv420p"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@remotion/captions": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/install-whisper-cpp": "4.0.547",
+    "@remotion/media-utils": "4.0.547",
+    "@remotion/three": "4.0.547",
+    "@remotion/zod-types": "4.0.547",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547",
+    "three": "0.187.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "typescript": "7.0.2"
+  }
+}

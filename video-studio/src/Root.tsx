@@ -1,0 +1,49 @@
+import { Composition } from "remotion";
+import { Scene3D, scene3DSchema } from "./Scene3D";
+import { JunShort } from "./jun/JunShort";
+import timeline from "./jun/timeline.json";
+import { ScatterShort } from "./scatter/ScatterShort";
+import scatterTL from "./scatter/timeline.json";
+import { SaleShort } from "./sale/SaleShort";
+import saleTL from "./sale/timeline.json";
+
+export const RemotionRoot: React.FC = () => {
+  return (
+    <>
+      <Composition id="SaleSigns" component={SaleShort} durationInFrames={saleTL.totalFrames} fps={saleTL.fps} width={1080} height={1920} />
+      <Composition id="ScatterNearMiss" component={ScatterShort} durationInFrames={scatterTL.totalFrames} fps={scatterTL.fps} width={1080} height={1920} />
+      <Composition id="Jun50Pesos" component={JunShort} durationInFrames={timeline.totalFrames} fps={timeline.fps} width={1080} height={1920} />
+      <Composition
+        id="Scene3D"
+        component={Scene3D}
+        durationInFrames={300}
+        fps={30}
+        width={1920}
+        height={1080}
+        schema={scene3DSchema}
+        defaultProps={{
+          title: "Hello, 3D world",
+          color: "#7c5cff",
+          captionsFile: "captions.json",
+          audioFile: "music.mp3",
+        }}
+      />
+      {/* Vertical version for TikTok / Reels / Shorts */}
+      <Composition
+        id="Scene3DVertical"
+        component={Scene3D}
+        durationInFrames={300}
+        fps={30}
+        width={1080}
+        height={1920}
+        schema={scene3DSchema}
+        defaultProps={{
+          title: "Hello, 3D world",
+          color: "#ff5c8a",
+          captionsFile: "captions.json",
+          audioFile: "music.mp3",
+        }}
+      />
+    </>
+  );
+};
