@@ -6,10 +6,13 @@ import { ScatterShort } from "./scatter/ScatterShort";
 import scatterTL from "./scatter/timeline.json";
 import { SaleShort } from "./sale/SaleShort";
 import saleTL from "./sale/timeline.json";
+import { PayslipShort } from "./payslip/PayslipShort";
+import payTL from "./payslip/timeline.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="PayslipMachine" component={PayslipShort} durationInFrames={payTL.totalFrames} fps={payTL.fps} width={1080} height={1920} />
       <Composition id="SaleSigns" component={SaleShort} durationInFrames={saleTL.totalFrames} fps={saleTL.fps} width={1080} height={1920} />
       <Composition id="ScatterNearMiss" component={ScatterShort} durationInFrames={scatterTL.totalFrames} fps={scatterTL.fps} width={1080} height={1920} />
       <Composition id="Jun50Pesos" component={JunShort} durationInFrames={timeline.totalFrames} fps={timeline.fps} width={1080} height={1920} />

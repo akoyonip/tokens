@@ -21,7 +21,11 @@
     "scatter:render:cpu": "remotion render ScatterNearMiss out/scatter-near-miss.mp4 --gl=swiftshader --concurrency=1 --image-format=png --crf=18",
     "sale:voice": "python3 shorts/sale-signs/build/narration.py",
     "sale:audio": "python3 shorts/sale-signs/build/audio.py",
-    "sale:render": "remotion render SaleSigns out/sale-signs.mp4 --crf=16 --image-format=png --pixel-format=yuv420p"
+    "sale:render": "remotion render SaleSigns out/sale-signs.mp4 --crf=16 --image-format=png --pixel-format=yuv420p",
+    "payslip:voice": "python3 shorts/payslip/build/narration.py",
+    "payslip:audio": "python3 shorts/payslip/build/audio.py",
+    "payslip:render": "remotion render PayslipMachine out/payslip-machine.mp4 --crf=16 --image-format=png --pixel-format=yuv420p",
+    "payslip:render:cpu": "remotion render PayslipMachine out/payslip-machine.mp4 --gl=swiftshader --concurrency=1 --image-format=png --pixel-format=yuv420p --crf=16"
   },
   "dependencies": {
     "@react-three/drei": "10.7.9",
