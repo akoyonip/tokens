@@ -19,6 +19,8 @@ import { ParrotShort as ParrotShortTL } from "./parrot-tl/ParrotShort";
 import parrotTLtl from "./parrot-tl/timeline.json";
 import { RosasShort } from "./rosas/RosasShort";
 import rosasTL from "./rosas/timeline.json";
+import { GuwardiyaShort } from "./guwardiya/GuwardiyaShort";
+import guwTL from "./guwardiya/timeline.json";
 import parrotTL from "./parrot/timeline.json";
 
 export const RemotionRoot: React.FC = () => {
@@ -27,6 +29,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ParrotRamon" component={ParrotShort} durationInFrames={parrotTL.totalFrames} fps={parrotTL.fps} width={1080} height={1920} />
       <Composition id="ParrotRamonTL" component={ParrotShortTL} durationInFrames={parrotTLtl.totalFrames} fps={parrotTLtl.fps} width={1080} height={1920} />
       <Composition id="IsangRosas" component={RosasShort} durationInFrames={rosasTL.totalFrames} fps={rosasTL.fps} width={1080} height={1920} />
+      <Composition id="BatangHindiBumabati" component={GuwardiyaShort} durationInFrames={guwTL.totalFrames} fps={guwTL.fps} width={1080} height={1920} />
       <Composition id="AspinBantay" component={AspinShort} durationInFrames={aspinTL.totalFrames} fps={aspinTL.fps} width={1080} height={1920} />
       <Composition id="SanglaAtm" component={SanglaShort} durationInFrames={sanglaTL.totalFrames} fps={sanglaTL.fps} width={1080} height={1920} />
       <Composition id="PnpSagadSaLoan" component={PnpShort} durationInFrames={pnpTL.totalFrames} fps={pnpTL.fps} width={1080} height={1920} />

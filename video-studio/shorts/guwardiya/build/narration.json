@@ -1,0 +1,1583 @@
+[
+ {
+  "scene": 1,
+  "duration": 6.548041666666666,
+  "sentences": [
+   {
+    "text": "Tatlong taon nang binabati ni Mang Ernie ang bawat estudyante.",
+    "start": 0.0,
+    "end": 3.68,
+    "words": [
+     {
+      "text": "Tatlong",
+      "start": 0.0,
+      "end": 0.43
+     },
+     {
+      "text": "taon",
+      "start": 0.476,
+      "end": 0.697
+     },
+     {
+      "text": "nang",
+      "start": 0.72,
+      "end": 0.859
+     },
+     {
+      "text": "binabati",
+      "start": 0.917,
+      "end": 1.498
+     },
+     {
+      "text": "ni",
+      "start": 1.556,
+      "end": 1.625
+     },
+     {
+      "text": "Mang",
+      "start": 1.683,
+      "end": 1.834
+     },
+     {
+      "text": "Ernie",
+      "start": 1.916,
+      "end": 2.194
+     },
+     {
+      "text": "ang",
+      "start": 2.252,
+      "end": 2.345
+     },
+     {
+      "text": "bawat",
+      "start": 2.415,
+      "end": 2.74
+     },
+     {
+      "text": "estudyante.",
+      "start": 2.81,
+      "end": 3.68
+     }
+    ]
+   },
+   {
+    "text": "Isa lang ang hindi kailanman sumagot.",
+    "start": 4.284,
+    "end": 6.548,
+    "words": [
+     {
+      "text": "Isa",
+      "start": 4.284,
+      "end": 4.528
+     },
+     {
+      "text": "lang",
+      "start": 4.574,
+      "end": 4.737
+     },
+     {
+      "text": "ang",
+      "start": 4.807,
+      "end": 4.888
+     },
+     {
+      "text": "hindi",
+      "start": 4.934,
+      "end": 5.178
+     },
+     {
+      "text": "kailanman",
+      "start": 5.236,
+      "end": 5.689
+     },
+     {
+      "text": "sumagot.",
+      "start": 5.735,
+      "end": 6.548
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "scene": 2,
+  "duration": 14.3035,
+  "sentences": [
+   {
+    "text": "Si Bea, sampung taong gulang.",
+    "start": 0.0,
+    "end": 2.113,
+    "words": [
+     {
+      "text": "Si",
+      "start": 0.0,
+      "end": 0.197
+     },
+     {
+      "text": "Bea,",
+      "start": 0.313,
+      "end": 0.731
+     },
+     {
+      "text": "sampung",
+      "start": 0.778,
+      "end": 1.138
+     },
+     {
+      "text": "taong",
+      "start": 1.196,
+      "end": 1.428
+     },
+     {
+      "text": "gulang.",
+      "start": 1.498,
+      "end": 2.113
+     }
+    ]
+   },
+   {
+    "text": "Laging nakayuko, laging nakabulsa ang kamay.",
+    "start": 2.717,
+    "end": 5.224,
+    "words": [
+     {
+      "text": "Laging",
+      "start": 2.717,
+      "end": 3.042
+     },
+     {
+      "text": "nakayuko,",
+      "start": 3.065,
+      "end": 3.599
+     },
+     {
+      "text": "laging",
+      "start": 3.669,
+      "end": 3.971
+     },
+     {
+      "text": "nakabulsa",
+      "start": 4.005,
+      "end": 4.505
+     },
+     {
+      "text": "ang",
+      "start": 4.54,
+      "end": 4.621
+     },
+     {
+      "text": "kamay.",
+      "start": 4.656,
+      "end": 5.224
+     }
+    ]
+   },
+   {
+    "text": "\"Suplada,\" sabi ng mga kaklase.",
+    "start": 5.608,
+    "end": 7.814,
+    "words": [
+     {
+      "text": "\"Suplada,\"",
+      "start": 5.608,
+      "end": 6.49
+     },
+     {
+      "text": "sabi",
+      "start": 6.513,
+      "end": 6.815
+     },
+     {
+      "text": "ng",
+      "start": 6.85,
+      "end": 6.943
+     },
+     {
+      "text": "mga",
+      "start": 6.966,
+      "end": 7.105
+     },
+     {
+      "text": "kaklase.",
+      "start": 7.152,
+      "end": 7.814
+     }
+    ]
+   },
+   {
+    "text": "Pero araw-araw, binabati pa rin siya ni Mang Ernie.",
+    "start": 8.022,
+    "end": 11.285,
+    "words": [
+     {
+      "text": "Pero",
+      "start": 8.022,
+      "end": 8.243
+     },
+     {
+      "text": "araw-araw,",
+      "start": 8.278,
+      "end": 8.777
+     },
+     {
+      "text": "binabati",
+      "start": 8.8,
+      "end": 9.392
+     },
+     {
+      "text": "pa",
+      "start": 9.451,
+      "end": 9.543
+     },
+     {
+      "text": "rin",
+      "start": 9.567,
+      "end": 9.694
+     },
+     {
+      "text": "siya",
+      "start": 9.729,
+      "end": 9.938
+     },
+     {
+      "text": "ni",
+      "start": 10.089,
+      "end": 10.321
+     },
+     {
+      "text": "Mang",
+      "start": 10.414,
+      "end": 10.681
+     },
+     {
+      "text": "Ernie.",
+      "start": 10.774,
+      "end": 11.285
+     }
+    ]
+   },
+   {
+    "text": "\"Magandang umaga, Bea!\"",
+    "start": 11.726,
+    "end": 13.154,
+    "words": [
+     {
+      "text": "\"Magandang",
+      "start": 11.726,
+      "end": 12.225
+     },
+     {
+      "text": "umaga,",
+      "start": 12.26,
+      "end": 12.713
+     },
+     {
+      "text": "Bea!\"",
+      "start": 12.759,
+      "end": 13.154
+     }
+    ]
+   },
+   {
+    "text": "Walang sagot.",
+    "start": 13.177,
+    "end": 14.303,
+    "words": [
+     {
+      "text": "Walang",
+      "start": 13.177,
+      "end": 13.456
+     },
+     {
+      "text": "sagot.",
+      "start": 13.514,
+      "end": 14.303
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "duration": 10.309666666666667,
+  "sentences": [
+   {
+    "text": "Isang araw, narinig ni Mang Ernie ang guro ni Bea.",
+    "start": 0.0,
+    "end": 2.984,
+    "words": [
+     {
+      "text": "Isang",
+      "start": 0.0,
+      "end": 0.325
+     },
+     {
+      "text": "araw,",
+      "start": 0.406,
+      "end": 0.697
+     },
+     {
+      "text": "narinig",
+      "start": 0.72,
+      "end": 1.115
+     },
+     {
+      "text": "ni",
+      "start": 1.161,
+      "end": 1.219
+     },
+     {
+      "text": "Mang",
+      "start": 1.277,
+      "end": 1.416
+     },
+     {
+      "text": "Ernie",
+      "start": 1.486,
+      "end": 1.765
+     },
+     {
+      "text": "ang",
+      "start": 1.811,
+      "end": 1.927
+     },
+     {
+      "text": "guro",
+      "start": 1.985,
+      "end": 2.276
+     },
+     {
+      "text": "ni",
+      "start": 2.334,
+      "end": 2.415
+     },
+     {
+      "text": "Bea.",
+      "start": 2.461,
+      "end": 2.984
+     }
+    ]
+   },
+   {
+    "text": "Hindi pala nakakapagsalita si Bea.",
+    "start": 3.309,
+    "end": 5.155,
+    "words": [
+     {
+      "text": "Hindi",
+      "start": 3.309,
+      "end": 3.553
+     },
+     {
+      "text": "pala",
+      "start": 3.611,
+      "end": 3.773
+     },
+     {
+      "text": "nakakapagsalita",
+      "start": 3.82,
+      "end": 4.632
+     },
+     {
+      "text": "si",
+      "start": 4.702,
+      "end": 4.807
+     },
+     {
+      "text": "Bea.",
+      "start": 4.876,
+      "end": 5.155
+     }
+    ]
+   },
+   {
+    "text": "Kaya pala walang sagot.",
+    "start": 5.178,
+    "end": 6.444,
+    "words": [
+     {
+      "text": "Kaya",
+      "start": 5.178,
+      "end": 5.341
+     },
+     {
+      "text": "pala",
+      "start": 5.375,
+      "end": 5.561
+     },
+     {
+      "text": "walang",
+      "start": 5.608,
+      "end": 5.851
+     },
+     {
+      "text": "sagot.",
+      "start": 5.898,
+      "end": 6.444
+     }
+    ]
+   },
+   {
+    "text": "Ang akala niya: bingi siya.",
+    "start": 6.653,
+    "end": 8.255,
+    "words": [
+     {
+      "text": "Ang",
+      "start": 6.653,
+      "end": 6.803
+     },
+     {
+      "text": "akala",
+      "start": 6.85,
+      "end": 7.175
+     },
+     {
+      "text": "niya:",
+      "start": 7.233,
+      "end": 7.396
+     },
+     {
+      "text": "bingi",
+      "start": 7.43,
+      "end": 7.755
+     },
+     {
+      "text": "siya.",
+      "start": 7.848,
+      "end": 8.255
+     }
+    ]
+   },
+   {
+    "text": "Hindi niya naririnig ang bati.",
+    "start": 8.371,
+    "end": 10.31,
+    "words": [
+     {
+      "text": "Hindi",
+      "start": 8.371,
+      "end": 8.626
+     },
+     {
+      "text": "niya",
+      "start": 8.684,
+      "end": 8.777
+     },
+     {
+      "text": "naririnig",
+      "start": 8.824,
+      "end": 9.416
+     },
+     {
+      "text": "ang",
+      "start": 9.474,
+      "end": 9.543
+     },
+     {
+      "text": "bati.",
+      "start": 9.59,
+      "end": 10.31
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "duration": 15.232291666666667,
+  "sentences": [
+   {
+    "text": "Kaya tuwing gabi, pagkatapos ng duty, nanonood si Mang Ernie ng mga video sa cellphone.",
+    "start": 0.0,
+    "end": 5.77,
+    "words": [
+     {
+      "text": "Kaya",
+      "start": 0.0,
+      "end": 0.244
+     },
+     {
+      "text": "tuwing",
+      "start": 0.313,
+      "end": 0.592
+     },
+     {
+      "text": "gabi,",
+      "start": 0.627,
+      "end": 1.149
+     },
+     {
+      "text": "pagkatapos",
+      "start": 1.358,
+      "end": 1.962
+     },
+     {
+      "text": "ng",
+      "start": 2.02,
+      "end": 2.136
+     },
+     {
+      "text": "duty,",
+      "start": 2.171,
+      "end": 2.519
+     },
+     {
+      "text": "nanonood",
+      "start": 2.543,
+      "end": 2.984
+     },
+     {
+      "text": "si",
+      "start": 3.042,
+      "end": 3.146
+     },
+     {
+      "text": "Mang",
+      "start": 3.228,
+      "end": 3.39
+     },
+     {
+      "text": "Ernie",
+      "start": 3.483,
+      "end": 3.738
+     },
+     {
+      "text": "ng",
+      "start": 3.785,
+      "end": 3.994
+     },
+     {
+      "text": "mga",
+      "start": 4.319,
+      "end": 4.505
+     },
+     {
+      "text": "video",
+      "start": 4.574,
+      "end": 4.888
+     },
+     {
+      "text": "sa",
+      "start": 4.934,
+      "end": 5.027
+     },
+     {
+      "text": "cellphone.",
+      "start": 5.062,
+      "end": 5.77
+     }
+    ]
+   },
+   {
+    "text": "Sign language.",
+    "start": 6.374,
+    "end": 7.187,
+    "words": [
+     {
+      "text": "Sign",
+      "start": 6.374,
+      "end": 6.653
+     },
+     {
+      "text": "language.",
+      "start": 6.711,
+      "end": 7.187
+     }
+    ]
+   },
+   {
+    "text": "Mabagal.",
+    "start": 7.221,
+    "end": 7.814,
+    "words": [
+     {
+      "text": "Mabagal.",
+      "start": 7.221,
+      "end": 7.814
+     }
+    ]
+   },
+   {
+    "text": "Mali-mali.",
+    "start": 7.837,
+    "end": 8.371,
+    "words": [
+     {
+      "text": "Mali-mali.",
+      "start": 7.837,
+      "end": 8.371
+     }
+    ]
+   },
+   {
+    "text": "Matigas ang mga daliri niya.",
+    "start": 8.406,
+    "end": 9.741,
+    "words": [
+     {
+      "text": "Matigas",
+      "start": 8.406,
+      "end": 8.8
+     },
+     {
+      "text": "ang",
+      "start": 8.882,
+      "end": 8.951
+     },
+     {
+      "text": "mga",
+      "start": 8.975,
+      "end": 9.137
+     },
+     {
+      "text": "daliri",
+      "start": 9.195,
+      "end": 9.543
+     },
+     {
+      "text": "niya.",
+      "start": 9.59,
+      "end": 9.741
+     }
+    ]
+   },
+   {
+    "text": "Pero isang salita ang pinag-aralan niya nang paulit-ulit: magandang umaga.",
+    "start": 9.764,
+    "end": 15.232,
+    "words": [
+     {
+      "text": "Pero",
+      "start": 9.764,
+      "end": 10.054
+     },
+     {
+      "text": "isang",
+      "start": 10.495,
+      "end": 10.855
+     },
+     {
+      "text": "salita",
+      "start": 10.925,
+      "end": 11.273
+     },
+     {
+      "text": "ang",
+      "start": 11.308,
+      "end": 11.378
+     },
+     {
+      "text": "pinag-aralan",
+      "start": 11.413,
+      "end": 12.063
+     },
+     {
+      "text": "niya",
+      "start": 12.086,
+      "end": 12.19
+     },
+     {
+      "text": "nang",
+      "start": 12.249,
+      "end": 12.457
+     },
+     {
+      "text": "paulit-ulit:",
+      "start": 12.783,
+      "end": 13.642
+     },
+     {
+      "text": "magandang",
+      "start": 13.851,
+      "end": 14.362
+     },
+     {
+      "text": "umaga.",
+      "start": 14.42,
+      "end": 15.232
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "duration": 13.978416666666666,
+  "sentences": [
+   {
+    "text": "Kinabukasan, handa na siya.",
+    "start": 0.0,
+    "end": 1.637,
+    "words": [
+     {
+      "text": "Kinabukasan,",
+      "start": 0.0,
+      "end": 0.894
+     },
+     {
+      "text": "handa",
+      "start": 0.929,
+      "end": 1.207
+     },
+     {
+      "text": "na",
+      "start": 1.265,
+      "end": 1.347
+     },
+     {
+      "text": "siya.",
+      "start": 1.393,
+      "end": 1.637
+     }
+    ]
+   },
+   {
+    "text": "Pero bago pa siya makakumpas, tumunog ang bell.",
+    "start": 1.683,
+    "end": 4.946,
+    "words": [
+     {
+      "text": "Pero",
+      "start": 1.683,
+      "end": 1.962
+     },
+     {
+      "text": "bago",
+      "start": 2.043,
+      "end": 2.31
+     },
+     {
+      "text": "pa",
+      "start": 2.345,
+      "end": 2.45
+     },
+     {
+      "text": "siya",
+      "start": 2.485,
+      "end": 2.589
+     },
+     {
+      "text": "makakumpas,",
+      "start": 2.635,
+      "end": 3.634
+     },
+     {
+      "text": "tumunog",
+      "start": 3.843,
+      "end": 4.331
+     },
+     {
+      "text": "ang",
+      "start": 4.4,
+      "end": 4.481
+     },
+     {
+      "text": "bell.",
+      "start": 4.528,
+      "end": 4.946
+     }
+    ]
+   },
+   {
+    "text": "Lumingon si Bea.",
+    "start": 5.387,
+    "end": 6.281,
+    "words": [
+     {
+      "text": "Lumingon",
+      "start": 5.387,
+      "end": 5.805
+     },
+     {
+      "text": "si",
+      "start": 5.863,
+      "end": 5.944
+     },
+     {
+      "text": "Bea.",
+      "start": 6.002,
+      "end": 6.281
+     }
+    ]
+   },
+   {
+    "text": "Tinakpan pa niya ang tenga niya.",
+    "start": 6.304,
+    "end": 7.755,
+    "words": [
+     {
+      "text": "Tinakpan",
+      "start": 6.304,
+      "end": 6.711
+     },
+     {
+      "text": "pa",
+      "start": 6.757,
+      "end": 6.85
+     },
+     {
+      "text": "niya",
+      "start": 6.896,
+      "end": 7.001
+     },
+     {
+      "text": "ang",
+      "start": 7.024,
+      "end": 7.094
+     },
+     {
+      "text": "tenga",
+      "start": 7.152,
+      "end": 7.407
+     },
+     {
+      "text": "niya.",
+      "start": 7.454,
+      "end": 7.755
+     }
+    ]
+   },
+   {
+    "text": "Naririnig pala niya.",
+    "start": 7.999,
+    "end": 9.125,
+    "words": [
+     {
+      "text": "Naririnig",
+      "start": 7.999,
+      "end": 8.649
+     },
+     {
+      "text": "pala",
+      "start": 8.719,
+      "end": 8.916
+     },
+     {
+      "text": "niya.",
+      "start": 8.975,
+      "end": 9.125
+     }
+    ]
+   },
+   {
+    "text": "Tatlong taon, narinig niya ang bawat bati.",
+    "start": 9.172,
+    "end": 11.912,
+    "words": [
+     {
+      "text": "Tatlong",
+      "start": 9.172,
+      "end": 9.497
+     },
+     {
+      "text": "taon,",
+      "start": 9.543,
+      "end": 10.008
+     },
+     {
+      "text": "narinig",
+      "start": 10.217,
+      "end": 10.728
+     },
+     {
+      "text": "niya",
+      "start": 10.786,
+      "end": 10.902
+     },
+     {
+      "text": "ang",
+      "start": 10.948,
+      "end": 11.018
+     },
+     {
+      "text": "bawat",
+      "start": 11.076,
+      "end": 11.378
+     },
+     {
+      "text": "bati.",
+      "start": 11.447,
+      "end": 11.912
+     }
+    ]
+   },
+   {
+    "text": "Kaya bakit hindi siya sumasagot?",
+    "start": 12.121,
+    "end": 13.978,
+    "words": [
+     {
+      "text": "Kaya",
+      "start": 12.121,
+      "end": 12.318
+     },
+     {
+      "text": "bakit",
+      "start": 12.365,
+      "end": 12.643
+     },
+     {
+      "text": "hindi",
+      "start": 12.666,
+      "end": 12.852
+     },
+     {
+      "text": "siya",
+      "start": 12.899,
+      "end": 13.003
+     },
+     {
+      "text": "sumasagot?",
+      "start": 13.038,
+      "end": 13.978
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "duration": 23.684375,
+  "sentences": [
+   {
+    "text": "Doon lang napansin ni Mang Ernie ang kamay ni Bea, sa loob ng bulsa.",
+    "start": 0.0,
+    "end": 4.586,
+    "words": [
+     {
+      "text": "Doon",
+      "start": 0.0,
+      "end": 0.255
+     },
+     {
+      "text": "lang",
+      "start": 0.313,
+      "end": 0.441
+     },
+     {
+      "text": "napansin",
+      "start": 0.488,
+      "end": 1.045
+     },
+     {
+      "text": "ni",
+      "start": 1.068,
+      "end": 1.149
+     },
+     {
+      "text": "Mang",
+      "start": 1.207,
+      "end": 1.37
+     },
+     {
+      "text": "Ernie",
+      "start": 1.463,
+      "end": 1.753
+     },
+     {
+      "text": "ang",
+      "start": 1.811,
+      "end": 1.904
+     },
+     {
+      "text": "kamay",
+      "start": 1.95,
+      "end": 2.229
+     },
+     {
+      "text": "ni",
+      "start": 2.276,
+      "end": 2.357
+     },
+     {
+      "text": "Bea,",
+      "start": 2.415,
+      "end": 3.03
+     },
+     {
+      "text": "sa",
+      "start": 3.274,
+      "end": 3.425
+     },
+     {
+      "text": "loob",
+      "start": 3.483,
+      "end": 3.738
+     },
+     {
+      "text": "ng",
+      "start": 3.808,
+      "end": 3.947
+     },
+     {
+      "text": "bulsa.",
+      "start": 3.971,
+      "end": 4.586
+     }
+    ]
+   },
+   {
+    "text": "Gumagalaw.",
+    "start": 5.097,
+    "end": 5.956,
+    "words": [
+     {
+      "text": "Gumagalaw.",
+      "start": 5.097,
+      "end": 5.956
+     }
+    ]
+   },
+   {
+    "text": "Inilabas ni Bea ang kamay, at dahan-dahang kumumpas.",
+    "start": 6.467,
+    "end": 9.532,
+    "words": [
+     {
+      "text": "Inilabas",
+      "start": 6.467,
+      "end": 6.954
+     },
+     {
+      "text": "ni",
+      "start": 7.012,
+      "end": 7.094
+     },
+     {
+      "text": "Bea",
+      "start": 7.163,
+      "end": 7.396
+     },
+     {
+      "text": "ang",
+      "start": 7.419,
+      "end": 7.5
+     },
+     {
+      "text": "kamay,",
+      "start": 7.546,
+      "end": 7.918
+     },
+     {
+      "text": "at",
+      "start": 7.941,
+      "end": 8.046
+     },
+     {
+      "text": "dahan-dahang",
+      "start": 8.104,
+      "end": 8.696
+     },
+     {
+      "text": "kumumpas.",
+      "start": 8.731,
+      "end": 9.532
+     }
+    ]
+   },
+   {
+    "text": "Ang parehong kumpas na pinag-aralan niya: magandang umaga.",
+    "start": 9.973,
+    "end": 13.201,
+    "words": [
+     {
+      "text": "Ang",
+      "start": 9.973,
+      "end": 10.112
+     },
+     {
+      "text": "parehong",
+      "start": 10.182,
+      "end": 10.588
+     },
+     {
+      "text": "kumpas",
+      "start": 10.623,
+      "end": 11.006
+     },
+     {
+      "text": "na",
+      "start": 11.076,
+      "end": 11.146
+     },
+     {
+      "text": "pinag-aralan",
+      "start": 11.192,
+      "end": 11.877
+     },
+     {
+      "text": "niya:",
+      "start": 11.9,
+      "end": 12.063
+     },
+     {
+      "text": "magandang",
+      "start": 12.109,
+      "end": 12.562
+     },
+     {
+      "text": "umaga.",
+      "start": 12.62,
+      "end": 13.201
+     }
+    ]
+   },
+   {
+    "text": "Tatlong taon na pala siyang sumasagot, nakatago lang, dahil tinatawanan ng mga kaklase ang kamay niya.",
+    "start": 13.526,
+    "end": 19.621,
+    "words": [
+     {
+      "text": "Tatlong",
+      "start": 13.526,
+      "end": 13.92
+     },
+     {
+      "text": "taon",
+      "start": 13.978,
+      "end": 14.153
+     },
+     {
+      "text": "na",
+      "start": 14.176,
+      "end": 14.234
+     },
+     {
+      "text": "pala",
+      "start": 14.28,
+      "end": 14.466
+     },
+     {
+      "text": "siyang",
+      "start": 14.512,
+      "end": 14.698
+     },
+     {
+      "text": "sumasagot,",
+      "start": 14.745,
+      "end": 15.523
+     },
+     {
+      "text": "nakatago",
+      "start": 15.766,
+      "end": 16.382
+     },
+     {
+      "text": "lang,",
+      "start": 16.44,
+      "end": 16.846
+     },
+     {
+      "text": "dahil",
+      "start": 16.997,
+      "end": 17.31
+     },
+     {
+      "text": "tinatawanan",
+      "start": 17.357,
+      "end": 18.054
+     },
+     {
+      "text": "ng",
+      "start": 18.077,
+      "end": 18.17
+     },
+     {
+      "text": "mga",
+      "start": 18.193,
+      "end": 18.344
+     },
+     {
+      "text": "kaklase",
+      "start": 18.379,
+      "end": 18.831
+     },
+     {
+      "text": "ang",
+      "start": 18.878,
+      "end": 18.947
+     },
+     {
+      "text": "kamay",
+      "start": 18.982,
+      "end": 19.249
+     },
+     {
+      "text": "niya.",
+      "start": 19.296,
+      "end": 19.621
+     }
+    ]
+   },
+   {
+    "text": "Bingi ang nanay niya.",
+    "start": 20.132,
+    "end": 21.304,
+    "words": [
+     {
+      "text": "Bingi",
+      "start": 20.132,
+      "end": 20.526
+     },
+     {
+      "text": "ang",
+      "start": 20.596,
+      "end": 20.701
+     },
+     {
+      "text": "nanay",
+      "start": 20.759,
+      "end": 21.049
+     },
+     {
+      "text": "niya.",
+      "start": 21.107,
+      "end": 21.304
+     }
+    ]
+   },
+   {
+    "text": "Ito ang wikang itinuro nito sa kanya.",
+    "start": 21.339,
+    "end": 23.684,
+    "words": [
+     {
+      "text": "Ito",
+      "start": 21.339,
+      "end": 21.56
+     },
+     {
+      "text": "ang",
+      "start": 21.618,
+      "end": 21.699
+     },
+     {
+      "text": "wikang",
+      "start": 21.757,
+      "end": 22.071
+     },
+     {
+      "text": "itinuro",
+      "start": 22.129,
+      "end": 22.547
+     },
+     {
+      "text": "nito",
+      "start": 22.593,
+      "end": 22.802
+     },
+     {
+      "text": "sa",
+      "start": 22.848,
+      "end": 22.93
+     },
+     {
+      "text": "kanya.",
+      "start": 22.953,
+      "end": 23.684
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "duration": 19.783416666666668,
+  "sentences": [
+   {
+    "text": "Kumumpas pabalik si Mang Ernie.",
+    "start": 0.0,
+    "end": 1.811,
+    "words": [
+     {
+      "text": "Kumumpas",
+      "start": 0.0,
+      "end": 0.499
+     },
+     {
+      "text": "pabalik",
+      "start": 0.557,
+      "end": 0.917
+     },
+     {
+      "text": "si",
+      "start": 0.952,
+      "end": 1.033
+     },
+     {
+      "text": "Mang",
+      "start": 1.08,
+      "end": 1.219
+     },
+     {
+      "text": "Ernie.",
+      "start": 1.3,
+      "end": 1.811
+     }
+    ]
+   },
+   {
+    "text": "Mali-mali pa.",
+    "start": 2.252,
+    "end": 3.216,
+    "words": [
+     {
+      "text": "Mali-mali",
+      "start": 2.252,
+      "end": 2.798
+     },
+     {
+      "text": "pa.",
+      "start": 2.868,
+      "end": 3.216
+     }
+    ]
+   },
+   {
+    "text": "Pero ngumiti si Bea, sa unang pagkakataon.",
+    "start": 3.727,
+    "end": 6.107,
+    "words": [
+     {
+      "text": "Pero",
+      "start": 3.727,
+      "end": 3.971
+     },
+     {
+      "text": "ngumiti",
+      "start": 3.994,
+      "end": 4.331
+     },
+     {
+      "text": "si",
+      "start": 4.377,
+      "end": 4.458
+     },
+     {
+      "text": "Bea,",
+      "start": 4.516,
+      "end": 4.807
+     },
+     {
+      "text": "sa",
+      "start": 4.853,
+      "end": 4.934
+     },
+     {
+      "text": "unang",
+      "start": 5.004,
+      "end": 5.213
+     },
+     {
+      "text": "pagkakataon.",
+      "start": 5.248,
+      "end": 6.107
+     }
+    ]
+   },
+   {
+    "text": "Ngayon, tuwing umaga, sabay na silang kumukumpas sa gate.",
+    "start": 6.223,
+    "end": 9.613,
+    "words": [
+     {
+      "text": "Ngayon,",
+      "start": 6.223,
+      "end": 6.548
+     },
+     {
+      "text": "tuwing",
+      "start": 6.571,
+      "end": 6.792
+     },
+     {
+      "text": "umaga,",
+      "start": 6.838,
+      "end": 7.233
+     },
+     {
+      "text": "sabay",
+      "start": 7.268,
+      "end": 7.523
+     },
+     {
+      "text": "na",
+      "start": 7.57,
+      "end": 7.628
+     },
+     {
+      "text": "silang",
+      "start": 7.674,
+      "end": 7.976
+     },
+     {
+      "text": "kumukumpas",
+      "start": 8.22,
+      "end": 8.94
+     },
+     {
+      "text": "sa",
+      "start": 8.963,
+      "end": 9.067
+     },
+     {
+      "text": "gate.",
+      "start": 9.137,
+      "end": 9.613
+     }
+    ]
+   },
+   {
+    "text": "At unti-unti, pati ang buong klase.",
+    "start": 9.996,
+    "end": 12.411,
+    "words": [
+     {
+      "text": "At",
+      "start": 9.996,
+      "end": 10.252
+     },
+     {
+      "text": "unti-unti,",
+      "start": 10.53,
+      "end": 11.053
+     },
+     {
+      "text": "pati",
+      "start": 11.088,
+      "end": 11.32
+     },
+     {
+      "text": "ang",
+      "start": 11.378,
+      "end": 11.471
+     },
+     {
+      "text": "buong",
+      "start": 11.54,
+      "end": 11.761
+     },
+     {
+      "text": "klase.",
+      "start": 11.784,
+      "end": 12.411
+     }
+    ]
+   },
+   {
+    "text": "Minsan, may sumasagot pala.",
+    "start": 12.562,
+    "end": 13.967,
+    "words": [
+     {
+      "text": "Minsan,",
+      "start": 12.562,
+      "end": 12.992
+     },
+     {
+      "text": "may",
+      "start": 13.015,
+      "end": 13.119
+     },
+     {
+      "text": "sumasagot",
+      "start": 13.166,
+      "end": 13.7
+     },
+     {
+      "text": "pala.",
+      "start": 13.746,
+      "end": 13.967
+     }
+    ]
+   },
+   {
+    "text": "Hindi lang natin nakikita.",
+    "start": 13.99,
+    "end": 15.534,
+    "words": [
+     {
+      "text": "Hindi",
+      "start": 13.99,
+      "end": 14.187
+     },
+     {
+      "text": "lang",
+      "start": 14.245,
+      "end": 14.362
+     },
+     {
+      "text": "natin",
+      "start": 14.396,
+      "end": 14.652
+     },
+     {
+      "text": "nakikita.",
+      "start": 14.675,
+      "end": 15.534
+     }
+    ]
+   },
+   {
+    "text": "Ikaw, sino ang tahimik na bumabati sa'yo?",
+    "start": 15.917,
+    "end": 18.355,
+    "words": [
+     {
+      "text": "Ikaw,",
+      "start": 15.917,
+      "end": 16.312
+     },
+     {
+      "text": "sino",
+      "start": 16.335,
+      "end": 16.602
+     },
+     {
+      "text": "ang",
+      "start": 16.649,
+      "end": 16.718
+     },
+     {
+      "text": "tahimik",
+      "start": 16.765,
+      "end": 17.171
+     },
+     {
+      "text": "na",
+      "start": 17.229,
+      "end": 17.287
+     },
+     {
+      "text": "bumabati",
+      "start": 17.334,
+      "end": 17.891
+     },
+     {
+      "text": "sa'yo?",
+      "start": 17.949,
+      "end": 18.355
+     }
+    ]
+   },
+   {
+    "text": "I-comment mo.",
+    "start": 18.599,
+    "end": 19.783,
+    "words": [
+     {
+      "text": "I-comment",
+      "start": 18.599,
+      "end": 19.168
+     },
+     {
+      "text": "mo.",
+      "start": 19.226,
+      "end": 19.783
+     }
+    ]
+   }
+  ]
+ }
+]
