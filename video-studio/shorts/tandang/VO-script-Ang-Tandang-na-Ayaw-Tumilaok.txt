@@ -1,0 +1,46 @@
+ANG TANDANG NA AYAW TUMILAOK
+Voice-over script (Tagalog) · ~75 segundo · 974 characters
+Tono: masaya at mabilis, parang kwentuhan sa barangay. Bagalan at mag-pause bago ang bawat twist.
+Mga tala sa [ ] = direksyon lang, huwag basahin nang malakas.
+
+------------------------------------------------------------
+BERSYON NA MAY DIREKSYON (para sa voice actor)
+------------------------------------------------------------
+
+[1 · HOOK — mabilis, parang breaking news]
+Tatlong araw nang hindi tumitilaok si Kulas. [pause] At dahil doon, late ang buong barangay.
+
+[2 — kuwentuhan, may konting awa]
+Si Kulas ang tandang ni Mang Ben, ang opisyal na alarm clock ng Barangay San Roque. Pero ngayon, nakatulala lang siya sa bakod. [pause] May eyebags.
+
+[3 — pabilis nang pabilis, iba-ibang boses sa mga sinipi]
+Nag-panic si Mang Ben. Tinawag niya ang beterinaryo: "Normal po lahat." Ang albularyo: "Nausog 'yan." Pati si Father, binasbasan si Kulas. [pause] Wala pa rin.
+
+[4 · TWIST 1 — pabulong sa simula, tapos gulat]
+Isang gabi, sinilip ni Mang Ben ang kulungan. [pause] Wala si Kulas. Nasa bintana pala ng kapitbahay, nanonood ng K-drama. [pause] Episode 14. [pause] Umiiyak.
+
+[5 · TWIST 2 — parang nagbubunyag ng sikreto]
+Pero hindi aksidente iyon. Si Aling Mercy, ang kapitbahay, sinasadyang iharap ang TV sa bintana. Night shift kasi siya sa call center. At tuwing alas-kuwatro, kakatulog pa lang niya, [pause] ginigising siya ni Kulas.
+
+[6 · TWIST 3 — kalmado, tapos punchline na may tawa]
+Nag-usap ang dalawa. Kasunduan: alas-siyete na tumitilaok si Kulas. Ang buong barangay, bumili ng alarm clock. [pause] Pero tuwing alas-kuwatro, may tumitilaok pa rin sa kanto. [mahabang pause] Si Mang Ben. [pause] Na-miss daw niya.
+[masaya, diretso sa manonood] Ikaw, sino ang alarm clock sa bahay ninyo? I-comment mo.
+
+------------------------------------------------------------
+MALINIS NA BERSYON (i-paste sa voice generator, isang talata bawat generation)
+------------------------------------------------------------
+
+1) Tatlong araw nang hindi tumitilaok si Kulas. At dahil doon, late ang buong barangay.
+
+2) Si Kulas ang tandang ni Mang Ben, ang opisyal na alarm clock ng Barangay San Roque. Pero ngayon, nakatulala lang siya sa bakod. May eyebags.
+
+3) Nag-panic si Mang Ben. Tinawag niya ang beterinaryo: "Normal po lahat." Ang albularyo: "Nausog 'yan." Pati si Father, binasbasan si Kulas. Wala pa rin.
+
+4) Isang gabi, sinilip ni Mang Ben ang kulungan. Wala si Kulas. Nasa bintana pala ng kapitbahay, nanonood ng K-drama. Episode 14. Umiiyak.
+
+5) Pero hindi aksidente iyon. Si Aling Mercy, ang kapitbahay, sinasadyang iharap ang TV sa bintana. Night shift kasi siya sa call center. At tuwing alas-kuwatro, kakatulog pa lang niya, ginigising siya ni Kulas.
+
+6) Nag-usap ang dalawa. Kasunduan: alas-siyete na tumitilaok si Kulas. Ang buong barangay, bumili ng alarm clock. Pero tuwing alas-kuwatro, may tumitilaok pa rin sa kanto. Si Mang Ben. Na-miss daw niya. Ikaw, sino ang alarm clock sa bahay ninyo? I-comment mo.
+
+------------------------------------------------------------
+Tip: i-save ang bawat talata bilang ch1.mp3 … ch6.mp3 at i-upload, ako na ang bahala sa animation at captions.

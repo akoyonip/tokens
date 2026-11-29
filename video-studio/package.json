@@ -55,7 +55,10 @@
     "tsinelas:render": "remotion render TsinelasNaLagingIsa out/tsinelas-na-laging-isa.mp4 --crf=16 --image-format=png --pixel-format=yuv420p",
     "shoebox:voice": "python3 shorts/shoebox/build/narration.py",
     "shoebox:audio": "python3 shorts/shoebox/build/audio.py",
-    "shoebox:render": "remotion render ShoeboxLoveStory out/shoebox-love-story.mp4 --crf=16 --image-format=png --pixel-format=yuv420p"
+    "shoebox:render": "remotion render ShoeboxLoveStory out/shoebox-love-story.mp4 --crf=16 --image-format=png --pixel-format=yuv420p",
+    "tandang:voice": "python3 shorts/tandang/build/narration.py",
+    "tandang:audio": "python3 shorts/tandang/build/audio.py",
+    "tandang:render": "remotion render TandangAyawTumilaok out/tandang-ayaw-tumilaok.mp4 --crf=16 --image-format=png --pixel-format=yuv420p"
   },
   "dependencies": {
     "@react-three/drei": "10.7.9",
