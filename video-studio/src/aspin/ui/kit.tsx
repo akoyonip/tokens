@@ -53,7 +53,7 @@ export const Dog: React.FC<{ run?: number | null; wag?: number; wet?: number; lo
   );
 };
 
-export type HumanKind = "ben" | "nena" | "tanod" | "tonton" | "kuya" | "lola" | "ana" | "papa" | "mama" | "lolo" | "liza" | "elena" | "ernie" | "bea" | "mila" | "kid1" | "kid2" | "toto" | "lando" | "paolo" | "totoman" | "coring" | "nonoy" | "islaw" | "yislaw" | "ycoring";
+export type HumanKind = "ben" | "nena" | "tanod" | "tonton" | "kuya" | "lola" | "ana" | "papa" | "mama" | "lolo" | "liza" | "elena" | "ernie" | "bea" | "mila" | "kid1" | "kid2" | "toto" | "lando" | "paolo" | "totoman" | "coring" | "nonoy" | "islaw" | "yislaw" | "ycoring" | "tyrel" | "joana" | "tyrelman" | "joanaw";
 const LOOK: Record<HumanKind, { top: string; pants: string; hair: string; s: number }> = {
   ben: { top: "#c9d6e3", pants: "#5a6472", hair: "#e8e8e8", s: 1 },
   nena: { top: "#f2a65a", pants: "#6a4b8c", hair: "#2a1d16", s: 0.96 },
@@ -81,6 +81,10 @@ const LOOK: Record<HumanKind, { top: string; pants: string; hair: string; s: num
   islaw: { top: "#7fb7a4", pants: "#4a4a52", hair: "#d0d0d0", s: 0.98 },
   yislaw: { top: "#c9c2b0", pants: "#6b5a44", hair: "#1c1712", s: 0.64 },
   ycoring: { top: "#ffffff", pants: "#2f5d9e", hair: "#1c1712", s: 0.64 },
+  tyrel: { top: "#d9cdb4", pants: "#3b4a6b", hair: "#b98a4e", s: 0.64 },
+  joana: { top: "#8e44ad", pants: "#2f3b5c", hair: "#1c1712", s: 0.62 },
+  tyrelman: { top: "#3a6ea5", pants: "#2b2f45", hair: "#a87b45", s: 1 },
+  joanaw: { top: "#f2f2f2", pants: "#2b2f45", hair: "#1c1712", s: 0.93 },
 };
 /** red rose with a white ribbon marked "E.", origin at the bottom of the stem, ~260 px tall */
 export const Rose: React.FC<{ ribbon?: boolean }> = ({ ribbon = true }) => (
@@ -95,7 +99,7 @@ export const Rose: React.FC<{ ribbon?: boolean }> = ({ ribbon = true }) => (
   </g>
 );
 /** flat cartoon human, origin at feet (adult ≈ 560 px) */
-export const Human: React.FC<{ kind: HumanKind; walk?: number | null; face?: "smile" | "happy" | "neutral" | "sad" | "shock"; cane?: boolean; umbrella?: number; book?: boolean; bag?: boolean; armUp?: number; bracelet?: boolean; rose?: boolean; young?: boolean; veil?: boolean; mouth?: boolean; pocket?: number; sign?: number; ears?: boolean; lookSide?: number; mirror?: boolean; glasses?: boolean; feet?: "shoes" | "bare" | "left" | "right"; back?: boolean }> = ({ kind, walk = null, face = "smile", cane, umbrella = 0, book, bag, armUp = 0, bracelet, rose, young, veil, mouth, pocket, sign, ears, lookSide = 0, mirror, glasses, feet = "shoes", back }) => {
+export const Human: React.FC<{ kind: HumanKind; walk?: number | null; face?: "smile" | "happy" | "neutral" | "sad" | "shock"; cane?: boolean; umbrella?: number; book?: boolean; bag?: boolean; armUp?: number; bracelet?: boolean; rose?: boolean; young?: boolean; veil?: boolean; mouth?: boolean; pocket?: number; sign?: number; ears?: boolean; lookSide?: number; mirror?: boolean; glasses?: boolean; feet?: "shoes" | "bare" | "left" | "right"; back?: boolean; cowboy?: boolean; gown?: boolean }> = ({ kind, walk = null, face = "smile", cane, umbrella = 0, book, bag, armUp = 0, bracelet, rose, young, veil, mouth, pocket, sign, ears, lookSide = 0, mirror, glasses, feet = "shoes", back, cowboy, gown }) => {
   const L0 = LOOK[kind]; const L = young ? { ...L0, hair: "#1c1712" } : L0;
   const sw = walk === null ? 0 : Math.sin(walk) * (cane ? 10 : 20);
   return (
@@ -115,6 +119,8 @@ export const Human: React.FC<{ kind: HumanKind; walk?: number | null; face?: "sm
       {kind === "bea" || kind === "kid1" || kind === "kid2" ? <path d="M -20 -405 L 0 -372 L 20 -405" fill={kind === "bea" ? "#3a7bd5" : "#2f5d9e"} stroke={INK} strokeWidth={4} /> : null}
       {kind === "toto" ? <path d="M -100 -230 L 100 -230 L 110 -170 L -110 -170 Z" fill={L.top} stroke={INK} strokeWidth={6} /> : null}
       {kind === "lando" ? <path d="M -60 -380 L -40 -210 M 60 -380 L 40 -210" stroke="#8a4f22" strokeWidth={8} /> : null}
+      {kind === "tyrel" ? <g>{[-300, -270].map((y, i) => <rect key={y} x={-98} y={y} width={196} height={20} fill={["#f2c94c", "#2f5d9e"][i]} />)}</g> : null}
+      {gown ? <path d="M -100 -330 L 100 -330 L 170 0 L -170 0 Z" fill="#ffffff" stroke={INK} strokeWidth={6} /> : null}
       {kind === "liza" ? <path d="M -72 -360 L 72 -360 L 86 -196 L -86 -196 Z" fill="#3f9c6b" stroke={INK} strokeWidth={5} /> : null}
       {kind === "lolo" ? <g>{[-300, -260, -220].map((y) => <circle key={y} cx={0} cy={y} r={6} fill="#cbbf9f" />)}<path d="M -40 -404 L 0 -370 L 40 -404" fill="none" stroke="#cbbf9f" strokeWidth={6} /></g> : null}
       {kind === "elena" ? <path d="M -30 -404 L -30 -200 M 30 -404 L 30 -200" stroke="#6f8fbf" strokeWidth={8} /> : null}
@@ -153,8 +159,10 @@ export const Human: React.FC<{ kind: HumanKind; walk?: number | null; face?: "sm
       <g transform={`translate(${lookSide * 10} -500) rotate(${lookSide * 12})`}>
         {kind === "bea" ? <g><path d="M 70 -40 Q 150 -10 120 90 Q 100 20 60 0 Z" fill={L.hair} stroke={INK} strokeWidth={4} /><circle cx={78} cy={-36} r={14} fill="#3a7bd5" stroke={INK} strokeWidth={4} /></g> : null}
         <circle r={86} fill={SKIN} stroke={INK} strokeWidth={7} />
-        {kind === "nena" || kind === "lola" || kind === "mama" || kind === "liza" || kind === "elena" || kind === "coring" || kind === "ycoring" ? <g><path d="M -90 10 Q -96 -96 0 -96 Q 96 -96 90 10 Q 60 -54 0 -56 Q -60 -54 -90 10 Z" fill={L.hair} /><circle cy={-96} r={34} fill={L.hair} /></g>
+        {kind === "nena" || kind === "lola" || kind === "mama" || kind === "liza" || kind === "elena" || kind === "coring" || kind === "ycoring" || kind === "joana" || kind === "joanaw" ? <g><path d="M -90 10 Q -96 -96 0 -96 Q 96 -96 90 10 Q 60 -54 0 -56 Q -60 -54 -90 10 Z" fill={L.hair} /><circle cy={-96} r={34} fill={L.hair} /></g>
           : <path d="M -86 -6 Q -84 -94 0 -94 Q 84 -94 86 -6 Q 50 -60 0 -56 Q -50 -60 -86 -6 Z" fill={L.hair} />}
+        {kind === "joana" || kind === "joanaw" ? <g><rect x={-96} y={-20} width={34} height={170} rx={16} fill={L.hair} /><rect x={62} y={-20} width={34} height={170} rx={16} fill={L.hair} /></g> : null}
+        {cowboy ? <g><ellipse cx={0} cy={-62} rx={150} ry={26} fill="#8a5a36" stroke={INK} strokeWidth={6} /><path d="M -70 -64 Q -70 -150 0 -150 Q 70 -150 70 -64 Z" fill="#a8703f" stroke={INK} strokeWidth={6} /><rect x={-70} y={-86} width={140} height={14} fill="#5a3f28" /></g> : null}
         {kind === "nonoy" ? <g><path d="M -88 -40 Q 0 -140 88 -40 Z" fill="#d94a3d" stroke={INK} strokeWidth={6} /><path d="M 60 -44 L 140 -34 L 136 -22 L 56 -30 Z" fill="#b03a2f" stroke={INK} strokeWidth={4} /></g> : null}
         {kind === "ycoring" ? <g><path d="M -20 60 Q -30 140 -10 200" fill="none" stroke={L.hair} strokeWidth={26} strokeLinecap="round" /><path d="M -34 150 L -10 136 L 14 150 L -10 164 Z" fill="#ffd23f" stroke={INK} strokeWidth={4} /></g> : null}
         {kind === "lando" ? <path d="M -150 -40 L 0 -150 L 150 -40 Q 0 -20 -150 -40 Z" fill="#d9b26a" stroke={INK} strokeWidth={6} strokeLinejoin="round" /> : null}
