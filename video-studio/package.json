@@ -46,7 +46,10 @@
     "rosas:render": "remotion render IsangRosas out/isang-rosas.mp4 --crf=16 --image-format=png --pixel-format=yuv420p",
     "guwardiya:voice": "python3 shorts/guwardiya/build/narration.py",
     "guwardiya:audio": "python3 shorts/guwardiya/build/audio.py",
-    "guwardiya:render": "remotion render BatangHindiBumabati out/batang-hindi-bumabati.mp4 --crf=16 --image-format=png --pixel-format=yuv420p"
+    "guwardiya:render": "remotion render BatangHindiBumabati out/batang-hindi-bumabati.mp4 --crf=16 --image-format=png --pixel-format=yuv420p",
+    "yelo:voice": "python3 shorts/yelo/build/narration.py",
+    "yelo:audio": "python3 shorts/yelo/build/audio.py",
+    "yelo:render": "remotion render PangalawangBaso out/pangalawang-baso.mp4 --crf=16 --image-format=png --pixel-format=yuv420p"
   },
   "dependencies": {
     "@react-three/drei": "10.7.9",

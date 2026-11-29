@@ -1,0 +1,2636 @@
+{
+ "fps": 30,
+ "totalFrames": 5380,
+ "scenes": [
+  {
+   "id": 1,
+   "from": 0,
+   "frames": 413,
+   "start": 0.0,
+   "duration": 13.766666666666667,
+   "lead": 0.5,
+   "voEnd": 12.574375,
+   "sentences": [
+    {
+     "text": "Tuwing Linggo, may batang nagtitinda ng yelo sa gate ng sementeryo.",
+     "start": 0.5,
+     "end": 5.33,
+     "words": [
+      {
+       "text": "Tuwing",
+       "start": 0.5,
+       "end": 0.837
+      },
+      {
+       "text": "Linggo,",
+       "start": 0.883,
+       "end": 1.522
+      },
+      {
+       "text": "may",
+       "start": 1.591,
+       "end": 1.742
+      },
+      {
+       "text": "batang",
+       "start": 1.812,
+       "end": 2.16
+      },
+      {
+       "text": "nagtitinda",
+       "start": 2.1950000000000003,
+       "end": 2.764
+      },
+      {
+       "text": "ng",
+       "start": 2.822,
+       "end": 2.961
+      },
+      {
+       "text": "yelo",
+       "start": 3.008,
+       "end": 3.298
+      },
+      {
+       "text": "sa",
+       "start": 3.356,
+       "end": 3.461
+      },
+      {
+       "text": "gate",
+       "start": 3.542,
+       "end": 3.809
+      },
+      {
+       "text": "ng",
+       "start": 3.844,
+       "end": 4.0760000000000005
+      },
+      {
+       "text": "sementeryo.",
+       "start": 4.587,
+       "end": 5.33
+      }
+     ]
+    },
+    {
+     "text": "Pero walang bumibili.",
+     "start": 5.353,
+     "end": 6.549,
+     "words": [
+      {
+       "text": "Pero",
+       "start": 5.353,
+       "end": 5.539
+      },
+      {
+       "text": "walang",
+       "start": 5.562,
+       "end": 5.794
+      },
+      {
+       "text": "bumibili.",
+       "start": 5.829,
+       "end": 6.549
+      }
+     ]
+    },
+    {
+     "text": "At hindi rin siya nag-aalok.",
+     "start": 6.7,
+     "end": 8.174,
+     "words": [
+      {
+       "text": "At",
+       "start": 6.7,
+       "end": 6.839
+      },
+      {
+       "text": "hindi",
+       "start": 6.862,
+       "end": 7.071
+      },
+      {
+       "text": "rin",
+       "start": 7.129,
+       "end": 7.234
+      },
+      {
+       "text": "siya",
+       "start": 7.269,
+       "end": 7.373
+      },
+      {
+       "text": "nag-aalok.",
+       "start": 7.408,
+       "end": 8.174
+      }
+     ]
+    },
+    {
+     "text": "Naghihintay lang siya.",
+     "start": 8.347999999999999,
+     "end": 9.358,
+     "words": [
+      {
+       "text": "Naghihintay",
+       "start": 8.347999999999999,
+       "end": 8.94
+      },
+      {
+       "text": "lang",
+       "start": 8.975,
+       "end": 9.115
+      },
+      {
+       "text": "siya.",
+       "start": 9.161,
+       "end": 9.358
+      }
+     ]
+    },
+    {
+     "text": "At laging dalawang baso ang inihahanda niya.",
+     "start": 9.393,
+     "end": 12.574,
+     "words": [
+      {
+       "text": "At",
+       "start": 9.393,
+       "end": 9.544
+      },
+      {
+       "text": "laging",
+       "start": 9.625,
+       "end": 9.939
+      },
+      {
+       "text": "dalawang",
+       "start": 9.985,
+       "end": 10.334
+      },
+      {
+       "text": "baso",
+       "start": 10.392,
+       "end": 10.833
+      },
+      {
+       "text": "ang",
+       "start": 11.007,
+       "end": 11.193
+      },
+      {
+       "text": "inihahanda",
+       "start": 11.262,
+       "end": 11.901
+      },
+      {
+       "text": "niya.",
+       "start": 11.971,
+       "end": 12.574
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "from": 413,
+   "frames": 703,
+   "start": 13.766666666666667,
+   "duration": 23.433333333333334,
+   "lead": 0.4,
+   "voEnd": 21.623041666666666,
+   "sentences": [
+    {
+     "text": "Toto ang pangalan niya, siyam na taong gulang.",
+     "start": 0.4,
+     "end": 3.001,
+     "words": [
+      {
+       "text": "Toto",
+       "start": 0.4,
+       "end": 0.7250000000000001
+      },
+      {
+       "text": "ang",
+       "start": 0.772,
+       "end": 0.841
+      },
+      {
+       "text": "pangalan",
+       "start": 0.888,
+       "end": 1.306
+      },
+      {
+       "text": "niya,",
+       "start": 1.3290000000000002,
+       "end": 1.5379999999999998
+      },
+      {
+       "text": "siyam",
+       "start": 1.584,
+       "end": 1.874
+      },
+      {
+       "text": "na",
+       "start": 1.9329999999999998,
+       "end": 2.0020000000000002
+      },
+      {
+       "text": "taong",
+       "start": 2.049,
+       "end": 2.316
+      },
+      {
+       "text": "gulang.",
+       "start": 2.374,
+       "end": 3.001
+      }
+     ]
+    },
+    {
+     "text": "Ang hinihintay niya: si Mang Lando, isang mangingisda na dumadalaw tuwing Linggo sa puntod ng anak niya.",
+     "start": 3.4419999999999997,
+     "end": 10.315,
+     "words": [
+      {
+       "text": "Ang",
+       "start": 3.4419999999999997,
+       "end": 3.616
+      },
+      {
+       "text": "hinihintay",
+       "start": 3.674,
+       "end": 4.208
+      },
+      {
+       "text": "niya:",
+       "start": 4.255,
+       "end": 4.487
+      },
+      {
+       "text": "si",
+       "start": 4.5680000000000005,
+       "end": 4.696000000000001
+      },
+      {
+       "text": "Mang",
+       "start": 4.777,
+       "end": 4.9510000000000005
+      },
+      {
+       "text": "Lando,",
+       "start": 5.021000000000001,
+       "end": 5.369000000000001
+      },
+      {
+       "text": "isang",
+       "start": 5.404,
+       "end": 5.648000000000001
+      },
+      {
+       "text": "mangingisda",
+       "start": 5.706,
+       "end": 6.263000000000001
+      },
+      {
+       "text": "na",
+       "start": 6.321000000000001,
+       "end": 6.472
+      },
+      {
+       "text": "dumadalaw",
+       "start": 6.716,
+       "end": 7.401000000000001
+      },
+      {
+       "text": "tuwing",
+       "start": 7.470000000000001,
+       "end": 7.714
+      },
+      {
+       "text": "Linggo",
+       "start": 7.761,
+       "end": 8.225
+      },
+      {
+       "text": "sa",
+       "start": 8.736,
+       "end": 8.91
+      },
+      {
+       "text": "puntod",
+       "start": 8.957,
+       "end": 9.351
+      },
+      {
+       "text": "ng",
+       "start": 9.386000000000001,
+       "end": 9.502
+      },
+      {
+       "text": "anak",
+       "start": 9.572000000000001,
+       "end": 9.758000000000001
+      },
+      {
+       "text": "niya.",
+       "start": 9.839,
+       "end": 10.315
+      }
+     ]
+    },
+    {
+     "text": "Tuwing dumarating si Mang Lando, binibigyan siya ni Toto ng yelo.",
+     "start": 10.756,
+     "end": 14.239,
+     "words": [
+      {
+       "text": "Tuwing",
+       "start": 10.756,
+       "end": 11.035
+      },
+      {
+       "text": "dumarating",
+       "start": 11.07,
+       "end": 11.546000000000001
+      },
+      {
+       "text": "si",
+       "start": 11.58,
+       "end": 11.638
+      },
+      {
+       "text": "Mang",
+       "start": 11.696,
+       "end": 11.836
+      },
+      {
+       "text": "Lando,",
+       "start": 11.894,
+       "end": 12.161
+      },
+      {
+       "text": "binibigyan",
+       "start": 12.196,
+       "end": 12.707
+      },
+      {
+       "text": "siya",
+       "start": 12.753,
+       "end": 12.904
+      },
+      {
+       "text": "ni",
+       "start": 12.950000000000001,
+       "end": 13.043000000000001
+      },
+      {
+       "text": "Toto",
+       "start": 13.09,
+       "end": 13.38
+      },
+      {
+       "text": "ng",
+       "start": 13.438,
+       "end": 13.577
+      },
+      {
+       "text": "yelo.",
+       "start": 13.624,
+       "end": 14.239
+      }
+     ]
+    },
+    {
+     "text": "Libre.",
+     "start": 14.68,
+     "end": 15.33,
+     "words": [
+      {
+       "text": "Libre.",
+       "start": 14.68,
+       "end": 15.33
+      }
+     ]
+    },
+    {
+     "text": "At bago umalis, iniaabot ni Mang Lando ang bente pesos.",
+     "start": 15.772,
+     "end": 18.965,
+     "words": [
+      {
+       "text": "At",
+       "start": 15.772,
+       "end": 15.934000000000001
+      },
+      {
+       "text": "bago",
+       "start": 16.003999999999998,
+       "end": 16.282999999999998
+      },
+      {
+       "text": "umalis,",
+       "start": 16.317999999999998,
+       "end": 16.724
+      },
+      {
+       "text": "iniaabot",
+       "start": 16.759,
+       "end": 17.281
+      },
+      {
+       "text": "ni",
+       "start": 17.316,
+       "end": 17.362
+      },
+      {
+       "text": "Mang",
+       "start": 17.409,
+       "end": 17.537
+      },
+      {
+       "text": "Lando",
+       "start": 17.583,
+       "end": 17.837999999999997
+      },
+      {
+       "text": "ang",
+       "start": 17.897,
+       "end": 17.965999999999998
+      },
+      {
+       "text": "bente",
+       "start": 18.023999999999997,
+       "end": 18.314
+      },
+      {
+       "text": "pesos.",
+       "start": 18.360999999999997,
+       "end": 18.965
+      }
+     ]
+    },
+    {
+     "text": "Akala niya, namamalimos ang bata.",
+     "start": 19.29,
+     "end": 21.622999999999998,
+     "words": [
+      {
+       "text": "Akala",
+       "start": 19.29,
+       "end": 19.695999999999998
+      },
+      {
+       "text": "niya,",
+       "start": 19.753999999999998,
+       "end": 19.950999999999997
+      },
+      {
+       "text": "namamalimos",
+       "start": 19.997999999999998,
+       "end": 20.741
+      },
+      {
+       "text": "ang",
+       "start": 20.811,
+       "end": 20.892
+      },
+      {
+       "text": "bata.",
+       "start": 20.938,
+       "end": 21.622999999999998
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "from": 1116,
+   "frames": 626,
+   "start": 37.2,
+   "duration": 20.866666666666667,
+   "lead": 0.4,
+   "voEnd": 18.88308333333333,
+   "sentences": [
+    {
+     "text": "Pero hindi ginagastos ni Toto ang pera.",
+     "start": 0.4,
+     "end": 2.803,
+     "words": [
+      {
+       "text": "Pero",
+       "start": 0.4,
+       "end": 0.679
+      },
+      {
+       "text": "hindi",
+       "start": 0.702,
+       "end": 0.9460000000000001
+      },
+      {
+       "text": "ginagastos",
+       "start": 1.004,
+       "end": 1.642
+      },
+      {
+       "text": "ni",
+       "start": 1.689,
+       "end": 1.7469999999999999
+      },
+      {
+       "text": "Toto",
+       "start": 1.7930000000000001,
+       "end": 2.025
+      },
+      {
+       "text": "ang",
+       "start": 2.083,
+       "end": 2.165
+      },
+      {
+       "text": "pera.",
+       "start": 2.234,
+       "end": 2.803
+      }
+     ]
+    },
+    {
+     "text": "Inilalagay niya ito sa isang garapon, na may nakasulat: \"Kay Kuya Paolo.\"",
+     "start": 3.186,
+     "end": 7.970000000000001,
+     "words": [
+      {
+       "text": "Inilalagay",
+       "start": 3.186,
+       "end": 3.802
+      },
+      {
+       "text": "niya",
+       "start": 3.848,
+       "end": 3.941
+      },
+      {
+       "text": "ito",
+       "start": 3.976,
+       "end": 4.115
+      },
+      {
+       "text": "sa",
+       "start": 4.173,
+       "end": 4.266
+      },
+      {
+       "text": "isang",
+       "start": 4.313,
+       "end": 4.5680000000000005
+      },
+      {
+       "text": "garapon,",
+       "start": 4.638000000000001,
+       "end": 5.346
+      },
+      {
+       "text": "na",
+       "start": 5.6240000000000006,
+       "end": 5.729
+      },
+      {
+       "text": "may",
+       "start": 5.787,
+       "end": 5.892
+      },
+      {
+       "text": "nakasulat:",
+       "start": 5.938000000000001,
+       "end": 6.6000000000000005
+      },
+      {
+       "text": "\"Kay",
+       "start": 6.6690000000000005,
+       "end": 7.006
+      },
+      {
+       "text": "Kuya",
+       "start": 7.099,
+       "end": 7.354
+      },
+      {
+       "text": "Paolo.\"",
+       "start": 7.412,
+       "end": 7.970000000000001
+      }
+     ]
+    },
+    {
+     "text": "Hindi ito mabasa ni Mang Lando.",
+     "start": 8.481,
+     "end": 10.001000000000001,
+     "words": [
+      {
+       "text": "Hindi",
+       "start": 8.481,
+       "end": 8.759
+      },
+      {
+       "text": "ito",
+       "start": 8.782,
+       "end": 8.922
+      },
+      {
+       "text": "mabasa",
+       "start": 8.98,
+       "end": 9.375
+      },
+      {
+       "text": "ni",
+       "start": 9.421000000000001,
+       "end": 9.491
+      },
+      {
+       "text": "Mang",
+       "start": 9.537,
+       "end": 9.676
+      },
+      {
+       "text": "Lando.",
+       "start": 9.723,
+       "end": 10.001000000000001
+      }
+     ]
+    },
+    {
+     "text": "Malabo na ang mata niya.",
+     "start": 10.025,
+     "end": 11.267000000000001,
+     "words": [
+      {
+       "text": "Malabo",
+       "start": 10.025,
+       "end": 10.431000000000001
+      },
+      {
+       "text": "na",
+       "start": 10.477,
+       "end": 10.547
+      },
+      {
+       "text": "ang",
+       "start": 10.57,
+       "end": 10.652000000000001
+      },
+      {
+       "text": "mata",
+       "start": 10.698,
+       "end": 10.895
+      },
+      {
+       "text": "niya.",
+       "start": 10.942,
+       "end": 11.267000000000001
+      }
+     ]
+    },
+    {
+     "text": "Pero iyon ang pangalan sa puntod na dinadalaw niya.",
+     "start": 11.476,
+     "end": 13.972,
+     "words": [
+      {
+       "text": "Pero",
+       "start": 11.476,
+       "end": 11.72
+      },
+      {
+       "text": "iyon",
+       "start": 11.755,
+       "end": 11.929
+      },
+      {
+       "text": "ang",
+       "start": 11.998000000000001,
+       "end": 12.068
+      },
+      {
+       "text": "pangalan",
+       "start": 12.114,
+       "end": 12.498000000000001
+      },
+      {
+       "text": "sa",
+       "start": 12.556000000000001,
+       "end": 12.637
+      },
+      {
+       "text": "puntod",
+       "start": 12.683,
+       "end": 13.043000000000001
+      },
+      {
+       "text": "na",
+       "start": 13.09,
+       "end": 13.148
+      },
+      {
+       "text": "dinadalaw",
+       "start": 13.194,
+       "end": 13.786
+      },
+      {
+       "text": "niya.",
+       "start": 13.833,
+       "end": 13.972
+      }
+     ]
+    },
+    {
+     "text": "Paolo.",
+     "start": 14.018,
+     "end": 14.576,
+     "words": [
+      {
+       "text": "Paolo.",
+       "start": 14.018,
+       "end": 14.576
+      }
+     ]
+    },
+    {
+     "text": "Ang anak niyang nalunod sa ilog, dalawang taon na ang nakalipas.",
+     "start": 15.017000000000001,
+     "end": 18.883,
+     "words": [
+      {
+       "text": "Ang",
+       "start": 15.017000000000001,
+       "end": 15.168000000000001
+      },
+      {
+       "text": "anak",
+       "start": 15.238,
+       "end": 15.412
+      },
+      {
+       "text": "niyang",
+       "start": 15.47,
+       "end": 15.632
+      },
+      {
+       "text": "nalunod",
+       "start": 15.679,
+       "end": 16.143
+      },
+      {
+       "text": "sa",
+       "start": 16.189999999999998,
+       "end": 16.294
+      },
+      {
+       "text": "ilog,",
+       "start": 16.364,
+       "end": 16.828
+      },
+      {
+       "text": "dalawang",
+       "start": 17.037,
+       "end": 17.419999999999998
+      },
+      {
+       "text": "taon",
+       "start": 17.467,
+       "end": 17.651999999999997
+      },
+      {
+       "text": "na",
+       "start": 17.686999999999998,
+       "end": 17.744999999999997
+      },
+      {
+       "text": "ang",
+       "start": 17.779999999999998,
+       "end": 17.860999999999997
+      },
+      {
+       "text": "nakalipas.",
+       "start": 17.895999999999997,
+       "end": 18.883
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "from": 1742,
+   "frames": 617,
+   "start": 58.06666666666667,
+   "duration": 20.566666666666666,
+   "lead": 0.6,
+   "voEnd": 18.57225,
+   "sentences": [
+    {
+     "text": "Ang alam ng lahat, naglalaro si Paolo nang mag-isa.",
+     "start": 0.6,
+     "end": 3.839,
+     "words": [
+      {
+       "text": "Ang",
+       "start": 0.6,
+       "end": 0.763
+      },
+      {
+       "text": "alam",
+       "start": 0.832,
+       "end": 1.076
+      },
+      {
+       "text": "ng",
+       "start": 1.146,
+       "end": 1.262
+      },
+      {
+       "text": "lahat,",
+       "start": 1.297,
+       "end": 1.7029999999999998
+      },
+      {
+       "text": "naglalaro",
+       "start": 1.7959999999999998,
+       "end": 2.434
+      },
+      {
+       "text": "si",
+       "start": 2.492,
+       "end": 2.562
+      },
+      {
+       "text": "Paolo",
+       "start": 2.62,
+       "end": 2.9450000000000003
+      },
+      {
+       "text": "nang",
+       "start": 3.003,
+       "end": 3.154
+      },
+      {
+       "text": "mag-isa.",
+       "start": 3.201,
+       "end": 3.839
+      }
+     ]
+    },
+    {
+     "text": "Pero hindi pala siya nag-iisa.",
+     "start": 4.117999999999999,
+     "end": 5.697,
+     "words": [
+      {
+       "text": "Pero",
+       "start": 4.117999999999999,
+       "end": 4.338
+      },
+      {
+       "text": "hindi",
+       "start": 4.362,
+       "end": 4.571
+      },
+      {
+       "text": "pala",
+       "start": 4.617,
+       "end": 4.7909999999999995
+      },
+      {
+       "text": "siya",
+       "start": 4.826,
+       "end": 4.941999999999999
+      },
+      {
+       "text": "nag-iisa.",
+       "start": 4.965,
+       "end": 5.697
+      }
+     ]
+    },
+    {
+     "text": "Tumalon si Paolo sa ilog para sagipin ang isang batang nalulunod.",
+     "start": 5.906,
+     "end": 9.853,
+     "words": [
+      {
+       "text": "Tumalon",
+       "start": 5.906,
+       "end": 6.3
+      },
+      {
+       "text": "si",
+       "start": 6.3469999999999995,
+       "end": 6.428
+      },
+      {
+       "text": "Paolo",
+       "start": 6.486,
+       "end": 6.776999999999999
+      },
+      {
+       "text": "sa",
+       "start": 6.811,
+       "end": 6.927
+      },
+      {
+       "text": "ilog",
+       "start": 7.0089999999999995,
+       "end": 7.287
+      },
+      {
+       "text": "para",
+       "start": 7.345,
+       "end": 7.531
+      },
+      {
+       "text": "sagipin",
+       "start": 7.577999999999999,
+       "end": 8.054
+      },
+      {
+       "text": "ang",
+       "start": 8.112,
+       "end": 8.181000000000001
+      },
+      {
+       "text": "isang",
+       "start": 8.239,
+       "end": 8.495
+      },
+      {
+       "text": "batang",
+       "start": 8.576,
+       "end": 8.971
+      },
+      {
+       "text": "nalulunod.",
+       "start": 9.017,
+       "end": 9.853
+      }
+     ]
+    },
+    {
+     "text": "Si Toto.",
+     "start": 10.294,
+     "end": 11.084,
+     "words": [
+      {
+       "text": "Si",
+       "start": 10.294,
+       "end": 10.468
+      },
+      {
+       "text": "Toto.",
+       "start": 10.538,
+       "end": 11.084
+      }
+     ]
+    },
+    {
+     "text": "Nakaahon si Toto.",
+     "start": 11.525,
+     "end": 12.686,
+     "words": [
+      {
+       "text": "Nakaahon",
+       "start": 11.525,
+       "end": 12.024
+      },
+      {
+       "text": "si",
+       "start": 12.071,
+       "end": 12.152
+      },
+      {
+       "text": "Toto.",
+       "start": 12.209999999999999,
+       "end": 12.686
+      }
+     ]
+    },
+    {
+     "text": "Si Paolo, hindi na.",
+     "start": 12.895,
+     "end": 14.01,
+     "words": [
+      {
+       "text": "Si",
+       "start": 12.895,
+       "end": 13.033999999999999
+      },
+      {
+       "text": "Paolo,",
+       "start": 13.092,
+       "end": 13.405999999999999
+      },
+      {
+       "text": "hindi",
+       "start": 13.429,
+       "end": 13.638
+      },
+      {
+       "text": "na.",
+       "start": 13.696,
+       "end": 14.01
+      }
+     ]
+    },
+    {
+     "text": "At sa takot na kamuhian siya, hindi ito sinabi ni Toto kahit kanino.",
+     "start": 14.184,
+     "end": 18.572000000000003,
+     "words": [
+      {
+       "text": "At",
+       "start": 14.184,
+       "end": 14.323
+      },
+      {
+       "text": "sa",
+       "start": 14.357999999999999,
+       "end": 14.427
+      },
+      {
+       "text": "takot",
+       "start": 14.485999999999999,
+       "end": 14.799
+      },
+      {
+       "text": "na",
+       "start": 14.844999999999999,
+       "end": 14.892
+      },
+      {
+       "text": "kamuhian",
+       "start": 14.927,
+       "end": 15.426
+      },
+      {
+       "text": "siya,",
+       "start": 15.472,
+       "end": 15.647
+      },
+      {
+       "text": "hindi",
+       "start": 15.67,
+       "end": 15.937
+      },
+      {
+       "text": "ito",
+       "start": 15.982999999999999,
+       "end": 16.123
+      },
+      {
+       "text": "sinabi",
+       "start": 16.169,
+       "end": 16.575
+      },
+      {
+       "text": "ni",
+       "start": 16.610000000000003,
+       "end": 16.668000000000003
+      },
+      {
+       "text": "Toto",
+       "start": 16.715,
+       "end": 17.121000000000002
+      },
+      {
+       "text": "kahit",
+       "start": 17.400000000000002,
+       "end": 17.713
+      },
+      {
+       "text": "kanino.",
+       "start": 17.76,
+       "end": 18.572000000000003
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "from": 2359,
+   "frames": 707,
+   "start": 78.63333333333334,
+   "duration": 23.566666666666666,
+   "lead": 0.4,
+   "voEnd": 21.576625,
+   "sentences": [
+    {
+     "text": "Ang yelo?",
+     "start": 0.4,
+     "end": 1.178,
+     "words": [
+      {
+       "text": "Ang",
+       "start": 0.4,
+       "end": 0.5740000000000001
+      },
+      {
+       "text": "yelo?",
+       "start": 0.632,
+       "end": 1.178
+      }
+     ]
+    },
+    {
+     "text": "Recipe ni Paolo.",
+     "start": 1.6190000000000002,
+     "end": 2.745,
+     "words": [
+      {
+       "text": "Recipe",
+       "start": 1.6190000000000002,
+       "end": 2.037
+      },
+      {
+       "text": "ni",
+       "start": 2.083,
+       "end": 2.141
+      },
+      {
+       "text": "Paolo.",
+       "start": 2.188,
+       "end": 2.745
+      }
+     ]
+    },
+    {
+     "text": "Yelo, gatas, at asukal.",
+     "start": 2.989,
+     "end": 4.696000000000001,
+     "words": [
+      {
+       "text": "Yelo,",
+       "start": 2.989,
+       "end": 3.419
+      },
+      {
+       "text": "gatas,",
+       "start": 3.453,
+       "end": 3.9059999999999997
+      },
+      {
+       "text": "at",
+       "start": 3.929,
+       "end": 4.022
+      },
+      {
+       "text": "asukal.",
+       "start": 4.08,
+       "end": 4.696000000000001
+      }
+     ]
+    },
+    {
+     "text": "Dito rin sa gate na ito nagtitinda si Paolo noon.",
+     "start": 4.905,
+     "end": 7.633,
+     "words": [
+      {
+       "text": "Dito",
+       "start": 4.905,
+       "end": 5.16
+      },
+      {
+       "text": "rin",
+       "start": 5.195,
+       "end": 5.311
+      },
+      {
+       "text": "sa",
+       "start": 5.357,
+       "end": 5.45
+      },
+      {
+       "text": "gate",
+       "start": 5.5200000000000005,
+       "end": 5.7410000000000005
+      },
+      {
+       "text": "na",
+       "start": 5.775,
+       "end": 5.833
+      },
+      {
+       "text": "ito",
+       "start": 5.868,
+       "end": 6.008
+      },
+      {
+       "text": "nagtitinda",
+       "start": 6.054,
+       "end": 6.577
+      },
+      {
+       "text": "si",
+       "start": 6.623,
+       "end": 6.716
+      },
+      {
+       "text": "Paolo",
+       "start": 6.774,
+       "end": 7.099
+      },
+      {
+       "text": "noon.",
+       "start": 7.157,
+       "end": 7.633
+      }
+     ]
+    },
+    {
+     "text": "Nag-iipon siya para sa regalo sa tatay niya: salamin sa mata.",
+     "start": 7.958,
+     "end": 11.987,
+     "words": [
+      {
+       "text": "Nag-iipon",
+       "start": 7.958,
+       "end": 8.631
+      },
+      {
+       "text": "siya",
+       "start": 8.666,
+       "end": 8.806000000000001
+      },
+      {
+       "text": "para",
+       "start": 8.875,
+       "end": 9.084
+      },
+      {
+       "text": "sa",
+       "start": 9.131,
+       "end": 9.212
+      },
+      {
+       "text": "regalo",
+       "start": 9.258000000000001,
+       "end": 9.583
+      },
+      {
+       "text": "sa",
+       "start": 9.63,
+       "end": 9.723
+      },
+      {
+       "text": "tatay",
+       "start": 9.769,
+       "end": 10.059000000000001
+      },
+      {
+       "text": "niya:",
+       "start": 10.094000000000001,
+       "end": 10.454
+      },
+      {
+       "text": "salamin",
+       "start": 10.733,
+       "end": 11.279
+      },
+      {
+       "text": "sa",
+       "start": 11.348,
+       "end": 11.453000000000001
+      },
+      {
+       "text": "mata.",
+       "start": 11.499,
+       "end": 11.987
+      }
+     ]
+    },
+    {
+     "text": "Kaya ang ginagawa ni Toto: tinatapos ang ipon ni Paolo.",
+     "start": 12.231,
+     "end": 15.957,
+     "words": [
+      {
+       "text": "Kaya",
+       "start": 12.231,
+       "end": 12.474
+      },
+      {
+       "text": "ang",
+       "start": 12.498000000000001,
+       "end": 12.579
+      },
+      {
+       "text": "ginagawa",
+       "start": 12.614,
+       "end": 13.09
+      },
+      {
+       "text": "ni",
+       "start": 13.136000000000001,
+       "end": 13.206
+      },
+      {
+       "text": "Toto:",
+       "start": 13.252,
+       "end": 13.775
+      },
+      {
+       "text": "tinatapos",
+       "start": 14.018,
+       "end": 14.738
+      },
+      {
+       "text": "ang",
+       "start": 14.82,
+       "end": 14.912
+      },
+      {
+       "text": "ipon",
+       "start": 14.994,
+       "end": 15.272
+      },
+      {
+       "text": "ni",
+       "start": 15.296000000000001,
+       "end": 15.354000000000001
+      },
+      {
+       "text": "Paolo.",
+       "start": 15.412,
+       "end": 15.957
+      }
+     ]
+    },
+    {
+     "text": "At ang bente pesos ni Mang Lando?",
+     "start": 16.236,
+     "end": 18.058999999999997,
+     "words": [
+      {
+       "text": "At",
+       "start": 16.236,
+       "end": 16.41
+      },
+      {
+       "text": "ang",
+       "start": 16.468,
+       "end": 16.538
+      },
+      {
+       "text": "bente",
+       "start": 16.584999999999997,
+       "end": 16.852
+      },
+      {
+       "text": "pesos",
+       "start": 16.91,
+       "end": 17.235
+      },
+      {
+       "text": "ni",
+       "start": 17.293,
+       "end": 17.339
+      },
+      {
+       "text": "Mang",
+       "start": 17.397,
+       "end": 17.537
+      },
+      {
+       "text": "Lando?",
+       "start": 17.595,
+       "end": 18.058999999999997
+      }
+     ]
+    },
+    {
+     "text": "Siya pala mismo ang nagbabayad sa sarili niyang regalo.",
+     "start": 18.337999999999997,
+     "end": 21.576999999999998,
+     "words": [
+      {
+       "text": "Siya",
+       "start": 18.337999999999997,
+       "end": 18.523999999999997
+      },
+      {
+       "text": "pala",
+       "start": 18.581999999999997,
+       "end": 18.779
+      },
+      {
+       "text": "mismo",
+       "start": 18.837,
+       "end": 19.185
+      },
+      {
+       "text": "ang",
+       "start": 19.22,
+       "end": 19.301
+      },
+      {
+       "text": "nagbabayad",
+       "start": 19.348,
+       "end": 19.916999999999998
+      },
+      {
+       "text": "sa",
+       "start": 19.985999999999997,
+       "end": 20.043999999999997
+      },
+      {
+       "text": "sarili",
+       "start": 20.078999999999997,
+       "end": 20.439
+      },
+      {
+       "text": "niyang",
+       "start": 20.497,
+       "end": 20.66
+      },
+      {
+       "text": "regalo.",
+       "start": 20.706,
+       "end": 21.576999999999998
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "from": 3066,
+   "frames": 695,
+   "start": 102.2,
+   "duration": 23.166666666666668,
+   "lead": 0.4,
+   "voEnd": 21.158666666666665,
+   "sentences": [
+    {
+     "text": "Isang Linggo, nabasag ang garapon.",
+     "start": 0.4,
+     "end": 2.745,
+     "words": [
+      {
+       "text": "Isang",
+       "start": 0.4,
+       "end": 0.7370000000000001
+      },
+      {
+       "text": "Linggo,",
+       "start": 0.783,
+       "end": 1.073
+      },
+      {
+       "text": "nabasag",
+       "start": 1.108,
+       "end": 1.689
+      },
+      {
+       "text": "ang",
+       "start": 1.758,
+       "end": 1.8860000000000001
+      },
+      {
+       "text": "garapon.",
+       "start": 1.956,
+       "end": 2.745
+      }
+     ]
+    },
+    {
+     "text": "Nakita ni Mang Lando ang lumang sulat ni Paolo.",
+     "start": 3.186,
+     "end": 5.799,
+     "words": [
+      {
+       "text": "Nakita",
+       "start": 3.186,
+       "end": 3.546
+      },
+      {
+       "text": "ni",
+       "start": 3.581,
+       "end": 3.639
+      },
+      {
+       "text": "Mang",
+       "start": 3.674,
+       "end": 3.802
+      },
+      {
+       "text": "Lando",
+       "start": 3.848,
+       "end": 4.104
+      },
+      {
+       "text": "ang",
+       "start": 4.162,
+       "end": 4.255
+      },
+      {
+       "text": "lumang",
+       "start": 4.336,
+       "end": 4.707000000000001
+      },
+      {
+       "text": "sulat",
+       "start": 4.777,
+       "end": 5.102
+      },
+      {
+       "text": "ni",
+       "start": 5.148000000000001,
+       "end": 5.218
+      },
+      {
+       "text": "Paolo.",
+       "start": 5.265000000000001,
+       "end": 5.799
+      }
+     ]
+    },
+    {
+     "text": "Akala ni Toto, magagalit siya.",
+     "start": 5.845000000000001,
+     "end": 7.6450000000000005,
+     "words": [
+      {
+       "text": "Akala",
+       "start": 5.845000000000001,
+       "end": 6.228000000000001
+      },
+      {
+       "text": "ni",
+       "start": 6.275,
+       "end": 6.344
+      },
+      {
+       "text": "Toto,",
+       "start": 6.391,
+       "end": 6.646000000000001
+      },
+      {
+       "text": "magagalit",
+       "start": 6.681,
+       "end": 7.203
+      },
+      {
+       "text": "siya.",
+       "start": 7.227,
+       "end": 7.6450000000000005
+      }
+     ]
+    },
+    {
+     "text": "Pero ngumiti si Mang Lando.",
+     "start": 7.923,
+     "end": 9.375,
+     "words": [
+      {
+       "text": "Pero",
+       "start": 7.923,
+       "end": 8.19
+      },
+      {
+       "text": "ngumiti",
+       "start": 8.214,
+       "end": 8.608
+      },
+      {
+       "text": "si",
+       "start": 8.678,
+       "end": 8.782
+      },
+      {
+       "text": "Mang",
+       "start": 8.84,
+       "end": 8.991
+      },
+      {
+       "text": "Lando.",
+       "start": 9.061,
+       "end": 9.375
+      }
+     ]
+    },
+    {
+     "text": "Alam na pala niya, mula pa sa unang Linggo.",
+     "start": 9.409,
+     "end": 12.103,
+     "words": [
+      {
+       "text": "Alam",
+       "start": 9.409,
+       "end": 9.595
+      },
+      {
+       "text": "na",
+       "start": 9.63,
+       "end": 9.688
+      },
+      {
+       "text": "pala",
+       "start": 9.723,
+       "end": 9.909
+      },
+      {
+       "text": "niya,",
+       "start": 9.955,
+       "end": 10.083
+      },
+      {
+       "text": "mula",
+       "start": 10.106,
+       "end": 10.385
+      },
+      {
+       "text": "pa",
+       "start": 10.443,
+       "end": 10.652000000000001
+      },
+      {
+       "text": "sa",
+       "start": 10.895,
+       "end": 11.081
+      },
+      {
+       "text": "unang",
+       "start": 11.197000000000001,
+       "end": 11.453000000000001
+      },
+      {
+       "text": "Linggo.",
+       "start": 11.499,
+       "end": 12.103
+      }
+     ]
+    },
+    {
+     "text": "Nakita niya si Toto sa ilog noong araw na iyon.",
+     "start": 12.381,
+     "end": 15.157,
+     "words": [
+      {
+       "text": "Nakita",
+       "start": 12.381,
+       "end": 12.811
+      },
+      {
+       "text": "niya",
+       "start": 12.857000000000001,
+       "end": 12.950000000000001
+      },
+      {
+       "text": "si",
+       "start": 12.997,
+       "end": 13.078000000000001
+      },
+      {
+       "text": "Toto",
+       "start": 13.125,
+       "end": 13.392000000000001
+      },
+      {
+       "text": "sa",
+       "start": 13.450000000000001,
+       "end": 13.554
+      },
+      {
+       "text": "ilog",
+       "start": 13.635,
+       "end": 13.972
+      },
+      {
+       "text": "noong",
+       "start": 14.123000000000001,
+       "end": 14.344000000000001
+      },
+      {
+       "text": "araw",
+       "start": 14.413,
+       "end": 14.634
+      },
+      {
+       "text": "na",
+       "start": 14.692,
+       "end": 14.762
+      },
+      {
+       "text": "iyon.",
+       "start": 14.785,
+       "end": 15.157
+      }
+     ]
+    },
+    {
+     "text": "Kaya siya bumabalik linggo-linggo.",
+     "start": 15.273,
+     "end": 16.91,
+     "words": [
+      {
+       "text": "Kaya",
+       "start": 15.273,
+       "end": 15.505
+      },
+      {
+       "text": "siya",
+       "start": 15.551,
+       "end": 15.667
+      },
+      {
+       "text": "bumabalik",
+       "start": 15.725,
+       "end": 16.259999999999998
+      },
+      {
+       "text": "linggo-linggo.",
+       "start": 16.317999999999998,
+       "end": 16.91
+      }
+     ]
+    },
+    {
+     "text": "Hindi para bumili.",
+     "start": 16.933,
+     "end": 17.965999999999998,
+     "words": [
+      {
+       "text": "Hindi",
+       "start": 16.933,
+       "end": 17.13
+      },
+      {
+       "text": "para",
+       "start": 17.188,
+       "end": 17.386
+      },
+      {
+       "text": "bumili.",
+       "start": 17.432,
+       "end": 17.965999999999998
+      }
+     ]
+    },
+    {
+     "text": "Para bantayan ang batang iniligtas ng anak niya.",
+     "start": 18.477,
+     "end": 21.159,
+     "words": [
+      {
+       "text": "Para",
+       "start": 18.477,
+       "end": 18.709
+      },
+      {
+       "text": "bantayan",
+       "start": 18.756,
+       "end": 19.116
+      },
+      {
+       "text": "ang",
+       "start": 19.174,
+       "end": 19.243
+      },
+      {
+       "text": "batang",
+       "start": 19.267,
+       "end": 19.602999999999998
+      },
+      {
+       "text": "iniligtas",
+       "start": 19.65,
+       "end": 20.090999999999998
+      },
+      {
+       "text": "ng",
+       "start": 20.16,
+       "end": 20.253
+      },
+      {
+       "text": "anak",
+       "start": 20.299999999999997,
+       "end": 20.509
+      },
+      {
+       "text": "niya.",
+       "start": 20.578,
+       "end": 21.159
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "from": 3761,
+   "frames": 616,
+   "start": 125.36666666666666,
+   "duration": 20.533333333333335,
+   "lead": 0.4,
+   "voEnd": 18.743791666666667,
+   "sentences": [
+    {
+     "text": "Pero may isang tanong pa.",
+     "start": 0.4,
+     "end": 1.8279999999999998,
+     "words": [
+      {
+       "text": "Pero",
+       "start": 0.4,
+       "end": 0.644
+      },
+      {
+       "text": "may",
+       "start": 0.679,
+       "end": 0.76
+      },
+      {
+       "text": "isang",
+       "start": 0.806,
+       "end": 1.0390000000000001
+      },
+      {
+       "text": "tanong",
+       "start": 1.085,
+       "end": 1.3399999999999999
+      },
+      {
+       "text": "pa.",
+       "start": 1.3980000000000001,
+       "end": 1.8279999999999998
+      }
+     ]
+    },
+    {
+     "text": "Bakit laging nasa sementeryo si Toto, kahit gabi?",
+     "start": 2.153,
+     "end": 6.008,
+     "words": [
+      {
+       "text": "Bakit",
+       "start": 2.153,
+       "end": 2.4779999999999998
+      },
+      {
+       "text": "laging",
+       "start": 2.536,
+       "end": 2.826
+      },
+      {
+       "text": "nasa",
+       "start": 2.8609999999999998,
+       "end": 3.082
+      },
+      {
+       "text": "sementeryo",
+       "start": 3.117,
+       "end": 3.709
+      },
+      {
+       "text": "si",
+       "start": 3.7439999999999998,
+       "end": 3.8249999999999997
+      },
+      {
+       "text": "Toto,",
+       "start": 3.871,
+       "end": 4.371
+      },
+      {
+       "text": "kahit",
+       "start": 4.58,
+       "end": 5.148000000000001
+      },
+      {
+       "text": "gabi?",
+       "start": 5.474,
+       "end": 6.008
+      }
+     ]
+    },
+    {
+     "text": "Dahil doon siya nakatira.",
+     "start": 6.518000000000001,
+     "end": 7.912,
+     "words": [
+      {
+       "text": "Dahil",
+       "start": 6.518000000000001,
+       "end": 6.82
+      },
+      {
+       "text": "doon",
+       "start": 6.878,
+       "end": 7.006
+      },
+      {
+       "text": "siya",
+       "start": 7.053,
+       "end": 7.157
+      },
+      {
+       "text": "nakatira.",
+       "start": 7.192,
+       "end": 7.912
+      }
+     ]
+    },
+    {
+     "text": "Sa isang lumang nitso, kasama ang lola niya.",
+     "start": 8.19,
+     "end": 10.942,
+     "words": [
+      {
+       "text": "Sa",
+       "start": 8.19,
+       "end": 8.318
+      },
+      {
+       "text": "isang",
+       "start": 8.353,
+       "end": 8.608
+      },
+      {
+       "text": "lumang",
+       "start": 8.666,
+       "end": 8.98
+      },
+      {
+       "text": "nitso,",
+       "start": 9.026,
+       "end": 9.537
+      },
+      {
+       "text": "kasama",
+       "start": 9.607000000000001,
+       "end": 10.094000000000001
+      },
+      {
+       "text": "ang",
+       "start": 10.129,
+       "end": 10.21
+      },
+      {
+       "text": "lola",
+       "start": 10.257,
+       "end": 10.489
+      },
+      {
+       "text": "niya.",
+       "start": 10.547,
+       "end": 10.942
+      }
+     ]
+    },
+    {
+     "text": "Mula noon, may bagong ruta si Mang Lando tuwing Linggo: ang puntod ni Paolo, tapos ang nitso ni Toto, may dalang bigas.",
+     "start": 11.22,
+     "end": 18.744,
+     "words": [
+      {
+       "text": "Mula",
+       "start": 11.22,
+       "end": 11.522
+      },
+      {
+       "text": "noon,",
+       "start": 11.592,
+       "end": 11.905000000000001
+      },
+      {
+       "text": "may",
+       "start": 11.929,
+       "end": 12.045
+      },
+      {
+       "text": "bagong",
+       "start": 12.114,
+       "end": 12.474
+      },
+      {
+       "text": "ruta",
+       "start": 12.509,
+       "end": 12.788
+      },
+      {
+       "text": "si",
+       "start": 12.834,
+       "end": 12.916
+      },
+      {
+       "text": "Mang",
+       "start": 12.974,
+       "end": 13.125
+      },
+      {
+       "text": "Lando",
+       "start": 13.171000000000001,
+       "end": 13.450000000000001
+      },
+      {
+       "text": "tuwing",
+       "start": 13.519,
+       "end": 13.751000000000001
+      },
+      {
+       "text": "Linggo:",
+       "start": 13.786,
+       "end": 14.344000000000001
+      },
+      {
+       "text": "ang",
+       "start": 14.622,
+       "end": 14.75
+      },
+      {
+       "text": "puntod",
+       "start": 14.808,
+       "end": 15.145
+      },
+      {
+       "text": "ni",
+       "start": 15.191,
+       "end": 15.261000000000001
+      },
+      {
+       "text": "Paolo,",
+       "start": 15.319,
+       "end": 15.714
+      },
+      {
+       "text": "tapos",
+       "start": 15.748000000000001,
+       "end": 16.05
+      },
+      {
+       "text": "ang",
+       "start": 16.131999999999998,
+       "end": 16.224
+      },
+      {
+       "text": "nitso",
+       "start": 16.259,
+       "end": 16.514999999999997
+      },
+      {
+       "text": "ni",
+       "start": 16.561,
+       "end": 16.631
+      },
+      {
+       "text": "Toto,",
+       "start": 16.677,
+       "end": 17.2
+      },
+      {
+       "text": "may",
+       "start": 17.477999999999998,
+       "end": 17.641
+      },
+      {
+       "text": "dalang",
+       "start": 17.698999999999998,
+       "end": 17.942999999999998
+      },
+      {
+       "text": "bigas.",
+       "start": 17.988999999999997,
+       "end": 18.744
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "from": 4377,
+   "frames": 1003,
+   "start": 145.9,
+   "duration": 33.43333333333333,
+   "lead": 0.8,
+   "voEnd": 25.831125,
+   "sentences": [
+    {
+     "text": "Paano ko alam ang lahat ng ito?",
+     "start": 0.8,
+     "end": 2.8899999999999997,
+     "words": [
+      {
+       "text": "Paano",
+       "start": 0.8,
+       "end": 1.241
+      },
+      {
+       "text": "ko",
+       "start": 1.276,
+       "end": 1.3570000000000002
+      },
+      {
+       "text": "alam",
+       "start": 1.415,
+       "end": 1.682
+      },
+      {
+       "text": "ang",
+       "start": 1.74,
+       "end": 1.822
+      },
+      {
+       "text": "lahat",
+       "start": 1.868,
+       "end": 2.124
+      },
+      {
+       "text": "ng",
+       "start": 2.193,
+       "end": 2.309
+      },
+      {
+       "text": "ito?",
+       "start": 2.367,
+       "end": 2.8899999999999997
+      }
+     ]
+    },
+    {
+     "text": "Dahil ako si Toto.",
+     "start": 3.3310000000000004,
+     "end": 4.9799999999999995,
+     "words": [
+      {
+       "text": "Dahil",
+       "start": 3.3310000000000004,
+       "end": 3.668
+      },
+      {
+       "text": "ako",
+       "start": 3.726,
+       "end": 3.9000000000000004
+      },
+      {
+       "text": "si",
+       "start": 4.074,
+       "end": 4.306
+      },
+      {
+       "text": "Toto.",
+       "start": 4.399,
+       "end": 4.9799999999999995
+      }
+     ]
+    },
+    {
+     "text": "Dalawampung taon na ang lumipas.",
+     "start": 5.189,
+     "end": 7.035,
+     "words": [
+      {
+       "text": "Dalawampung",
+       "start": 5.189,
+       "end": 5.734
+      },
+      {
+       "text": "taon",
+       "start": 5.781,
+       "end": 5.978
+      },
+      {
+       "text": "na",
+       "start": 6.0009999999999994,
+       "end": 6.071
+      },
+      {
+       "text": "ang",
+       "start": 6.106,
+       "end": 6.186999999999999
+      },
+      {
+       "text": "lumipas.",
+       "start": 6.233,
+       "end": 7.035
+      }
+     ]
+    },
+    {
+     "text": "Suot ko ngayon ang salamin na binili ng ipon naming dalawa ni Paolo.",
+     "start": 7.104,
+     "end": 11.295,
+     "words": [
+      {
+       "text": "Suot",
+       "start": 7.104,
+       "end": 7.359999999999999
+      },
+      {
+       "text": "ko",
+       "start": 7.418,
+       "end": 7.499
+      },
+      {
+       "text": "ngayon",
+       "start": 7.522,
+       "end": 7.8469999999999995
+      },
+      {
+       "text": "ang",
+       "start": 7.905,
+       "end": 7.975
+      },
+      {
+       "text": "salamin",
+       "start": 8.01,
+       "end": 8.451
+      },
+      {
+       "text": "na",
+       "start": 8.474,
+       "end": 8.66
+      },
+      {
+       "text": "binili",
+       "start": 8.904,
+       "end": 9.275
+      },
+      {
+       "text": "ng",
+       "start": 9.322000000000001,
+       "end": 9.461
+      },
+      {
+       "text": "ipon",
+       "start": 9.531,
+       "end": 9.798
+      },
+      {
+       "text": "naming",
+       "start": 9.821000000000002,
+       "end": 10.111
+      },
+      {
+       "text": "dalawa",
+       "start": 10.169,
+       "end": 10.518
+      },
+      {
+       "text": "ni",
+       "start": 10.576,
+       "end": 10.657
+      },
+      {
+       "text": "Paolo.",
+       "start": 10.703000000000001,
+       "end": 11.295
+      }
+     ]
+    },
+    {
+     "text": "Si Mang Lando, nakahimlay na rin, katabi ng anak niya.",
+     "start": 11.574,
+     "end": 14.477,
+     "words": [
+      {
+       "text": "Si",
+       "start": 11.574,
+       "end": 11.713000000000001
+      },
+      {
+       "text": "Mang",
+       "start": 11.771,
+       "end": 11.911000000000001
+      },
+      {
+       "text": "Lando,",
+       "start": 11.969000000000001,
+       "end": 12.247
+      },
+      {
+       "text": "nakahimlay",
+       "start": 12.282,
+       "end": 12.805000000000001
+      },
+      {
+       "text": "na",
+       "start": 12.863000000000001,
+       "end": 12.932
+      },
+      {
+       "text": "rin,",
+       "start": 12.967,
+       "end": 13.199
+      },
+      {
+       "text": "katabi",
+       "start": 13.257000000000001,
+       "end": 13.629000000000001
+      },
+      {
+       "text": "ng",
+       "start": 13.675,
+       "end": 13.792000000000002
+      },
+      {
+       "text": "anak",
+       "start": 13.838000000000001,
+       "end": 14.024000000000001
+      },
+      {
+       "text": "niya.",
+       "start": 14.093,
+       "end": 14.477
+      }
+     ]
+    },
+    {
+     "text": "Pero tuwing Linggo, dalawang baso pa rin ang dala ko.",
+     "start": 14.755,
+     "end": 17.89,
+     "words": [
+      {
+       "text": "Pero",
+       "start": 14.755,
+       "end": 15.034
+      },
+      {
+       "text": "tuwing",
+       "start": 15.08,
+       "end": 15.347000000000001
+      },
+      {
+       "text": "Linggo,",
+       "start": 15.382000000000001,
+       "end": 15.986
+      },
+      {
+       "text": "dalawang",
+       "start": 16.102,
+       "end": 16.485
+      },
+      {
+       "text": "baso",
+       "start": 16.532,
+       "end": 16.799
+      },
+      {
+       "text": "pa",
+       "start": 16.845000000000002,
+       "end": 16.95
+      },
+      {
+       "text": "rin",
+       "start": 16.973,
+       "end": 17.101
+      },
+      {
+       "text": "ang",
+       "start": 17.147000000000002,
+       "end": 17.217000000000002
+      },
+      {
+       "text": "dala",
+       "start": 17.275000000000002,
+       "end": 17.472
+      },
+      {
+       "text": "ko.",
+       "start": 17.519000000000002,
+       "end": 17.89
+      }
+     ]
+    },
+    {
+     "text": "Isa para sa akin.",
+     "start": 17.936,
+     "end": 19.016000000000002,
+     "words": [
+      {
+       "text": "Isa",
+       "start": 17.936,
+       "end": 18.18
+      },
+      {
+       "text": "para",
+       "start": 18.238,
+       "end": 18.447
+      },
+      {
+       "text": "sa",
+       "start": 18.482,
+       "end": 18.598
+      },
+      {
+       "text": "akin.",
+       "start": 18.621000000000002,
+       "end": 19.016000000000002
+      }
+     ]
+    },
+    {
+     "text": "Isa para kay Paolo.",
+     "start": 19.26,
+     "end": 20.34,
+     "words": [
+      {
+       "text": "Isa",
+       "start": 19.26,
+       "end": 19.55
+      },
+      {
+       "text": "para",
+       "start": 19.608,
+       "end": 19.782
+      },
+      {
+       "text": "kay",
+       "start": 19.817,
+       "end": 19.91
+      },
+      {
+       "text": "Paolo.",
+       "start": 19.968,
+       "end": 20.34
+      }
+     ]
+    },
+    {
+     "text": "At kanina, sa unang pagkakataon sa loob ng dalawampung taon... ubos ang pangalawang baso.",
+     "start": 20.363,
+     "end": 25.831,
+     "words": [
+      {
+       "text": "At",
+       "start": 20.363,
+       "end": 20.456
+      },
+      {
+       "text": "kanina,",
+       "start": 20.514,
+       "end": 20.909000000000002
+      },
+      {
+       "text": "sa",
+       "start": 20.955000000000002,
+       "end": 21.060000000000002
+      },
+      {
+       "text": "unang",
+       "start": 21.141000000000002,
+       "end": 21.536
+      },
+      {
+       "text": "pagkakataon",
+       "start": 21.919,
+       "end": 22.557000000000002
+      },
+      {
+       "text": "sa",
+       "start": 22.627000000000002,
+       "end": 22.697
+      },
+      {
+       "text": "loob",
+       "start": 22.731,
+       "end": 22.894000000000002
+      },
+      {
+       "text": "ng",
+       "start": 22.952,
+       "end": 23.045
+      },
+      {
+       "text": "dalawampung",
+       "start": 23.080000000000002,
+       "end": 23.498
+      },
+      {
+       "text": "taon...",
+       "start": 23.544,
+       "end": 24.067
+      },
+      {
+       "text": "ubos",
+       "start": 24.148,
+       "end": 24.508
+      },
+      {
+       "text": "ang",
+       "start": 24.577,
+       "end": 24.67
+      },
+      {
+       "text": "pangalawang",
+       "start": 24.717000000000002,
+       "end": 25.088
+      },
+      {
+       "text": "baso.",
+       "start": 25.135,
+       "end": 25.831
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "events": {
+  "tw": [
+   [
+    2,
+    3.4419999999999997
+   ],
+   [
+    2,
+    19.29
+   ],
+   [
+    3,
+    0.4
+   ],
+   [
+    3,
+    10.025
+   ],
+   [
+    3,
+    14.018
+   ],
+   [
+    4,
+    4.117999999999999
+   ],
+   [
+    4,
+    10.294
+   ],
+   [
+    4,
+    14.184
+   ],
+   [
+    5,
+    1.6190000000000002
+   ],
+   [
+    5,
+    7.958
+   ],
+   [
+    5,
+    18.337999999999997
+   ],
+   [
+    6,
+    9.409
+   ],
+   [
+    6,
+    18.477
+   ],
+   [
+    7,
+    6.518000000000001
+   ],
+   [
+    8,
+    3.3310000000000004
+   ],
+   [
+    8,
+    26.631125
+   ]
+  ],
+  "s1_cups": 9.393,
+  "s2_lando": 4.442,
+  "s2_coin": 16.972,
+  "s3_jar": 3.186,
+  "s3_blur": 8.481,
+  "s3_tomb": 11.476,
+  "s4_jump": 5.906,
+  "s4_toto": 10.294,
+  "s4_hide": 14.184,
+  "s5_recipe": 1.6190000000000002,
+  "s5_sign": 4.905,
+  "s5_bar": 7.958,
+  "s5_pay": 18.337999999999997,
+  "s6_smash": 0.3,
+  "s6_note": 3.186,
+  "s6_smile": 7.923,
+  "s6_rewind": 12.381,
+  "s7_night": 2.153,
+  "s7_home": 6.518000000000001,
+  "s7_route": 11.22,
+  "s8_man": 3.3310000000000004,
+  "s8_glasses": 7.104,
+  "s8_tombs": 11.574,
+  "s8_cups": 14.755,
+  "s8_montage": 17.936,
+  "s8_empty": 26.631125,
+  "s8_card": 30.431125
+ }
+}
