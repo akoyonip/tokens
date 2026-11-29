@@ -1,0 +1,1410 @@
+{
+ "fps": 30,
+ "totalFrames": 2932,
+ "scenes": [
+  {
+   "id": 1,
+   "from": 0,
+   "frames": 244,
+   "start": 0.0,
+   "duration": 8.133333333333333,
+   "lead": 0.6,
+   "voEnd": 7.519541666666666,
+   "sentences": [
+    {
+     "text": "Tuwing Linggo, alas-otso ng umaga, bumibili si Lolo Andres ng isang pulang rosas.",
+     "start": 0.6,
+     "end": 5.603999999999999,
+     "words": [
+      {
+       "text": "Tuwing",
+       "start": 0.6,
+       "end": 0.937
+      },
+      {
+       "text": "Linggo,",
+       "start": 0.983,
+       "end": 1.6099999999999999
+      },
+      {
+       "text": "alas-otso",
+       "start": 1.819,
+       "end": 2.388
+      },
+      {
+       "text": "ng",
+       "start": 2.434,
+       "end": 2.574
+      },
+      {
+       "text": "umaga,",
+       "start": 2.597,
+       "end": 2.98
+      },
+      {
+       "text": "bumibili",
+       "start": 3.0260000000000002,
+       "end": 3.5260000000000002
+      },
+      {
+       "text": "si",
+       "start": 3.572,
+       "end": 3.653
+      },
+      {
+       "text": "Lolo",
+       "start": 3.7,
+       "end": 3.8970000000000002
+      },
+      {
+       "text": "Andres",
+       "start": 3.944,
+       "end": 4.2459999999999996
+      },
+      {
+       "text": "ng",
+       "start": 4.304,
+       "end": 4.396
+      },
+      {
+       "text": "isang",
+       "start": 4.443,
+       "end": 4.651999999999999
+      },
+      {
+       "text": "pulang",
+       "start": 4.71,
+       "end": 5.0
+      },
+      {
+       "text": "rosas.",
+       "start": 5.047,
+       "end": 5.603999999999999
+      }
+     ]
+    },
+    {
+     "text": "Isa lang.",
+     "start": 5.662,
+     "end": 6.207999999999999,
+     "words": [
+      {
+       "text": "Isa",
+       "start": 5.662,
+       "end": 5.8709999999999996
+      },
+      {
+       "text": "lang.",
+       "start": 5.928999999999999,
+       "end": 6.207999999999999
+      }
+     ]
+    },
+    {
+     "text": "Palagi.",
+     "start": 6.590999999999999,
+     "end": 7.52,
+     "words": [
+      {
+       "text": "Palagi.",
+       "start": 6.590999999999999,
+       "end": 7.52
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "from": 244,
+   "frames": 412,
+   "start": 8.133333333333333,
+   "duration": 13.733333333333333,
+   "lead": 0.5,
+   "voEnd": 13.131666666666666,
+   "sentences": [
+    {
+     "text": "Si Liza ang may-ari ng maliit na flower shop sa kanto.",
+     "start": 0.5,
+     "end": 4.587,
+     "words": [
+      {
+       "text": "Si",
+       "start": 0.5,
+       "end": 0.663
+      },
+      {
+       "text": "Liza",
+       "start": 0.732,
+       "end": 1.034
+      },
+      {
+       "text": "ang",
+       "start": 1.057,
+       "end": 1.15
+      },
+      {
+       "text": "may-ari",
+       "start": 1.208,
+       "end": 1.603
+      },
+      {
+       "text": "ng",
+       "start": 1.673,
+       "end": 1.835
+      },
+      {
+       "text": "maliit",
+       "start": 2.16,
+       "end": 2.694
+      },
+      {
+       "text": "na",
+       "start": 2.752,
+       "end": 2.834
+      },
+      {
+       "text": "flower",
+       "start": 2.892,
+       "end": 3.263
+      },
+      {
+       "text": "shop",
+       "start": 3.321,
+       "end": 3.623
+      },
+      {
+       "text": "sa",
+       "start": 3.832,
+       "end": 3.983
+      },
+      {
+       "text": "kanto.",
+       "start": 4.029,
+       "end": 4.587
+      }
+     ]
+    },
+    {
+     "text": "Limang taon na niyang binebentahan si Lolo.",
+     "start": 5.19,
+     "end": 7.431,
+     "words": [
+      {
+       "text": "Limang",
+       "start": 5.19,
+       "end": 5.492
+      },
+      {
+       "text": "taon",
+       "start": 5.539,
+       "end": 5.736
+      },
+      {
+       "text": "na",
+       "start": 5.759,
+       "end": 5.817
+      },
+      {
+       "text": "niyang",
+       "start": 5.864,
+       "end": 6.026
+      },
+      {
+       "text": "binebentahan",
+       "start": 6.061,
+       "end": 6.735
+      },
+      {
+       "text": "si",
+       "start": 6.793,
+       "end": 6.874
+      },
+      {
+       "text": "Lolo.",
+       "start": 6.944,
+       "end": 7.431
+      }
+     ]
+    },
+    {
+     "text": "Hindi siya nagtatanong.",
+     "start": 7.872,
+     "end": 9.161,
+     "words": [
+      {
+       "text": "Hindi",
+       "start": 7.872,
+       "end": 8.163
+      },
+      {
+       "text": "siya",
+       "start": 8.209,
+       "end": 8.325
+      },
+      {
+       "text": "nagtatanong.",
+       "start": 8.372,
+       "end": 9.161
+      }
+     ]
+    },
+    {
+     "text": "Alam na niya kung para kanino iyon: sa yumaong asawa.",
+     "start": 9.405,
+     "end": 13.132,
+     "words": [
+      {
+       "text": "Alam",
+       "start": 9.405,
+       "end": 9.695
+      },
+      {
+       "text": "na",
+       "start": 9.742,
+       "end": 9.8
+      },
+      {
+       "text": "niya",
+       "start": 9.846,
+       "end": 9.951
+      },
+      {
+       "text": "kung",
+       "start": 9.997,
+       "end": 10.125
+      },
+      {
+       "text": "para",
+       "start": 10.171,
+       "end": 10.38
+      },
+      {
+       "text": "kanino",
+       "start": 10.415,
+       "end": 10.752
+      },
+      {
+       "text": "iyon:",
+       "start": 10.775,
+       "end": 11.158
+      },
+      {
+       "text": "sa",
+       "start": 11.483,
+       "end": 11.622
+      },
+      {
+       "text": "yumaong",
+       "start": 11.692,
+       "end": 12.168
+      },
+      {
+       "text": "asawa.",
+       "start": 12.238,
+       "end": 13.132
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "from": 656,
+   "frames": 441,
+   "start": 21.866666666666667,
+   "duration": 14.7,
+   "lead": 0.5,
+   "voEnd": 14.014,
+   "sentences": [
+    {
+     "text": "Pero may mga bagay na hindi tugma.",
+     "start": 0.5,
+     "end": 2.416,
+     "words": [
+      {
+       "text": "Pero",
+       "start": 0.5,
+       "end": 0.755
+      },
+      {
+       "text": "may",
+       "start": 0.802,
+       "end": 0.883
+      },
+      {
+       "text": "mga",
+       "start": 0.9299999999999999,
+       "end": 1.057
+      },
+      {
+       "text": "bagay",
+       "start": 1.115,
+       "end": 1.429
+      },
+      {
+       "text": "na",
+       "start": 1.475,
+       "end": 1.533
+      },
+      {
+       "text": "hindi",
+       "start": 1.557,
+       "end": 1.777
+      },
+      {
+       "text": "tugma.",
+       "start": 1.824,
+       "end": 2.416
+      }
+     ]
+    },
+    {
+     "text": "Hindi siya bumibili ng kandila.",
+     "start": 2.799,
+     "end": 4.633,
+     "words": [
+      {
+       "text": "Hindi",
+       "start": 2.799,
+       "end": 3.066
+      },
+      {
+       "text": "siya",
+       "start": 3.112,
+       "end": 3.217
+      },
+      {
+       "text": "bumibili",
+       "start": 3.263,
+       "end": 3.716
+      },
+      {
+       "text": "ng",
+       "start": 3.762,
+       "end": 3.902
+      },
+      {
+       "text": "kandila.",
+       "start": 3.937,
+       "end": 4.633
+      }
+     ]
+    },
+    {
+     "text": "Lagi siyang nakaplantsa, mabango, at suklay na suklay ang buhok.",
+     "start": 4.842,
+     "end": 8.325,
+     "words": [
+      {
+       "text": "Lagi",
+       "start": 4.842,
+       "end": 5.167
+      },
+      {
+       "text": "siyang",
+       "start": 5.202,
+       "end": 5.365
+      },
+      {
+       "text": "nakaplantsa,",
+       "start": 5.388,
+       "end": 6.05
+      },
+      {
+       "text": "mabango,",
+       "start": 6.084,
+       "end": 6.618
+      },
+      {
+       "text": "at",
+       "start": 6.642,
+       "end": 6.746
+      },
+      {
+       "text": "suklay",
+       "start": 6.781,
+       "end": 7.106
+      },
+      {
+       "text": "na",
+       "start": 7.153,
+       "end": 7.222
+      },
+      {
+       "text": "suklay",
+       "start": 7.269,
+       "end": 7.617
+      },
+      {
+       "text": "ang",
+       "start": 7.687,
+       "end": 7.779
+      },
+      {
+       "text": "buhok.",
+       "start": 7.826,
+       "end": 8.325
+      }
+     ]
+    },
+    {
+     "text": "At bago umalis, lagi niyang binubulong:",
+     "start": 8.534,
+     "end": 10.844,
+     "words": [
+      {
+       "text": "At",
+       "start": 8.534,
+       "end": 8.708
+      },
+      {
+       "text": "bago",
+       "start": 8.79,
+       "end": 9.08
+      },
+      {
+       "text": "umalis,",
+       "start": 9.115,
+       "end": 9.521
+      },
+      {
+       "text": "lagi",
+       "start": 9.567,
+       "end": 9.823
+      },
+      {
+       "text": "niyang",
+       "start": 9.869,
+       "end": 10.02
+      },
+      {
+       "text": "binubulong:",
+       "start": 10.055,
+       "end": 10.844
+      }
+     ]
+    },
+    {
+     "text": "\"Magandang umaga, binibini. Ako si Andres.\"",
+     "start": 11.228,
+     "end": 14.014,
+     "words": [
+      {
+       "text": "\"Magandang",
+       "start": 11.228,
+       "end": 11.762
+      },
+      {
+       "text": "umaga,",
+       "start": 11.808,
+       "end": 12.203
+      },
+      {
+       "text": "binibini.",
+       "start": 12.238,
+       "end": 12.853
+      },
+      {
+       "text": "Ako",
+       "start": 12.876,
+       "end": 13.062
+      },
+      {
+       "text": "si",
+       "start": 13.108,
+       "end": 13.19
+      },
+      {
+       "text": "Andres.\"",
+       "start": 13.236,
+       "end": 14.014
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "from": 1097,
+   "frames": 369,
+   "start": 36.56666666666667,
+   "duration": 12.3,
+   "lead": 0.5,
+   "voEnd": 11.50625,
+   "sentences": [
+    {
+     "text": "Isang Linggo, naiwan ni Lolo ang wallet niya sa counter.",
+     "start": 0.5,
+     "end": 3.774,
+     "words": [
+      {
+       "text": "Isang",
+       "start": 0.5,
+       "end": 0.848
+      },
+      {
+       "text": "Linggo,",
+       "start": 0.895,
+       "end": 1.475
+      },
+      {
+       "text": "naiwan",
+       "start": 1.684,
+       "end": 2.114
+      },
+      {
+       "text": "ni",
+       "start": 2.137,
+       "end": 2.1950000000000003
+      },
+      {
+       "text": "Lolo",
+       "start": 2.241,
+       "end": 2.4850000000000003
+      },
+      {
+       "text": "ang",
+       "start": 2.532,
+       "end": 2.613
+      },
+      {
+       "text": "wallet",
+       "start": 2.683,
+       "end": 2.961
+      },
+      {
+       "text": "niya",
+       "start": 3.008,
+       "end": 3.101
+      },
+      {
+       "text": "sa",
+       "start": 3.135,
+       "end": 3.217
+      },
+      {
+       "text": "counter.",
+       "start": 3.252,
+       "end": 3.774
+      }
+     ]
+    },
+    {
+     "text": "Hinabol siya ni Liza.",
+     "start": 3.948,
+     "end": 5.225,
+     "words": [
+      {
+       "text": "Hinabol",
+       "start": 3.948,
+       "end": 4.447
+      },
+      {
+       "text": "siya",
+       "start": 4.482,
+       "end": 4.587
+      },
+      {
+       "text": "ni",
+       "start": 4.633,
+       "end": 4.691
+      },
+      {
+       "text": "Liza.",
+       "start": 4.749,
+       "end": 5.225
+      }
+     ]
+    },
+    {
+     "text": "Pero hindi siya papunta sa sementeryo.",
+     "start": 5.469,
+     "end": 7.35,
+     "words": [
+      {
+       "text": "Pero",
+       "start": 5.469,
+       "end": 5.666
+      },
+      {
+       "text": "hindi",
+       "start": 5.69,
+       "end": 5.864
+      },
+      {
+       "text": "siya",
+       "start": 5.91,
+       "end": 6.003
+      },
+      {
+       "text": "papunta",
+       "start": 6.038,
+       "end": 6.398
+      },
+      {
+       "text": "sa",
+       "start": 6.433,
+       "end": 6.502
+      },
+      {
+       "text": "sementeryo.",
+       "start": 6.537,
+       "end": 7.35
+      }
+     ]
+    },
+    {
+     "text": "Pumasok siya sa isang maliit na bahay, na puno ng rosas ang bakod.",
+     "start": 7.559,
+     "end": 11.506,
+     "words": [
+      {
+       "text": "Pumasok",
+       "start": 7.559,
+       "end": 8.07
+      },
+      {
+       "text": "siya",
+       "start": 8.105,
+       "end": 8.209
+      },
+      {
+       "text": "sa",
+       "start": 8.254999999999999,
+       "end": 8.325
+      },
+      {
+       "text": "isang",
+       "start": 8.372,
+       "end": 8.592
+      },
+      {
+       "text": "maliit",
+       "start": 8.639,
+       "end": 8.94
+      },
+      {
+       "text": "na",
+       "start": 8.998,
+       "end": 9.057
+      },
+      {
+       "text": "bahay,",
+       "start": 9.103,
+       "end": 9.428
+      },
+      {
+       "text": "na",
+       "start": 9.451,
+       "end": 9.602
+      },
+      {
+       "text": "puno",
+       "start": 9.672,
+       "end": 9.939
+      },
+      {
+       "text": "ng",
+       "start": 9.997,
+       "end": 10.136
+      },
+      {
+       "text": "rosas",
+       "start": 10.171,
+       "end": 10.531
+      },
+      {
+       "text": "ang",
+       "start": 10.601,
+       "end": 10.705
+      },
+      {
+       "text": "bakod.",
+       "start": 10.763,
+       "end": 11.506
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "from": 1466,
+   "frames": 815,
+   "start": 48.86666666666667,
+   "duration": 27.166666666666668,
+   "lead": 0.6,
+   "voEnd": 24.37725,
+   "sentences": [
+    {
+     "text": "Sa bintana, nakita ni Liza si Lola Elena.",
+     "start": 0.6,
+     "end": 3.3400000000000003,
+     "words": [
+      {
+       "text": "Sa",
+       "start": 0.6,
+       "end": 0.763
+      },
+      {
+       "text": "bintana,",
+       "start": 0.8089999999999999,
+       "end": 1.2730000000000001
+      },
+      {
+       "text": "nakita",
+       "start": 1.297,
+       "end": 1.645
+      },
+      {
+       "text": "ni",
+       "start": 1.6909999999999998,
+       "end": 1.7730000000000001
+      },
+      {
+       "text": "Liza",
+       "start": 1.842,
+       "end": 2.133
+      },
+      {
+       "text": "si",
+       "start": 2.179,
+       "end": 2.272
+      },
+      {
+       "text": "Lola",
+       "start": 2.33,
+       "end": 2.597
+      },
+      {
+       "text": "Elena.",
+       "start": 2.6550000000000002,
+       "end": 3.3400000000000003
+      }
+     ]
+    },
+    {
+     "text": "Buhay.",
+     "start": 3.781,
+     "end": 4.6049999999999995,
+     "words": [
+      {
+       "text": "Buhay.",
+       "start": 3.781,
+       "end": 4.6049999999999995
+      }
+     ]
+    },
+    {
+     "text": "May Alzheimer's siya, at hindi na niya kilala ang sarili niyang asawa.",
+     "start": 4.8839999999999995,
+     "end": 8.75,
+     "words": [
+      {
+       "text": "May",
+       "start": 4.8839999999999995,
+       "end": 5.034999999999999
+      },
+      {
+       "text": "Alzheimer's",
+       "start": 5.1049999999999995,
+       "end": 5.72
+      },
+      {
+       "text": "siya,",
+       "start": 5.742999999999999,
+       "end": 6.0329999999999995
+      },
+      {
+       "text": "at",
+       "start": 6.0569999999999995,
+       "end": 6.218999999999999
+      },
+      {
+       "text": "hindi",
+       "start": 6.254,
+       "end": 6.5089999999999995
+      },
+      {
+       "text": "na",
+       "start": 6.590999999999999,
+       "end": 6.649
+      },
+      {
+       "text": "niya",
+       "start": 6.694999999999999,
+       "end": 6.811
+      },
+      {
+       "text": "kilala",
+       "start": 6.869,
+       "end": 7.287
+      },
+      {
+       "text": "ang",
+       "start": 7.334,
+       "end": 7.415
+      },
+      {
+       "text": "sarili",
+       "start": 7.473,
+       "end": 7.832999999999999
+      },
+      {
+       "text": "niyang",
+       "start": 7.879,
+       "end": 8.03
+      },
+      {
+       "text": "asawa.",
+       "start": 8.088000000000001,
+       "end": 8.75
+      }
+     ]
+    },
+    {
+     "text": "Kaya tuwing Linggo, nagpapakilala si Lolo, na parang unang beses.",
+     "start": 8.994,
+     "end": 14.056,
+     "words": [
+      {
+       "text": "Kaya",
+       "start": 8.994,
+       "end": 9.225999999999999
+      },
+      {
+       "text": "tuwing",
+       "start": 9.296,
+       "end": 9.575
+      },
+      {
+       "text": "Linggo,",
+       "start": 9.621,
+       "end": 10.177999999999999
+      },
+      {
+       "text": "nagpapakilala",
+       "start": 10.387,
+       "end": 11.212
+      },
+      {
+       "text": "si",
+       "start": 11.258,
+       "end": 11.339
+      },
+      {
+       "text": "Lolo,",
+       "start": 11.397,
+       "end": 11.92
+      },
+      {
+       "text": "na",
+       "start": 12.094,
+       "end": 12.198
+      },
+      {
+       "text": "parang",
+       "start": 12.256,
+       "end": 12.616
+      },
+      {
+       "text": "unang",
+       "start": 13.057,
+       "end": 13.359
+      },
+      {
+       "text": "beses.",
+       "start": 13.405999999999999,
+       "end": 14.056
+      }
+     ]
+    },
+    {
+     "text": "\"Magandang umaga, binibini. Ako si Andres. Para sa'yo ito.\"",
+     "start": 14.497,
+     "end": 17.992,
+     "words": [
+      {
+       "text": "\"Magandang",
+       "start": 14.497,
+       "end": 15.008
+      },
+      {
+       "text": "umaga,",
+       "start": 15.043,
+       "end": 15.414
+      },
+      {
+       "text": "binibini.",
+       "start": 15.449,
+       "end": 16.088
+      },
+      {
+       "text": "Ako",
+       "start": 16.123,
+       "end": 16.297
+      },
+      {
+       "text": "si",
+       "start": 16.355,
+       "end": 16.448
+      },
+      {
+       "text": "Andres.",
+       "start": 16.494,
+       "end": 16.854000000000003
+      },
+      {
+       "text": "Para",
+       "start": 16.900000000000002,
+       "end": 17.098000000000003
+      },
+      {
+       "text": "sa'yo",
+       "start": 17.144000000000002,
+       "end": 17.376
+      },
+      {
+       "text": "ito.\"",
+       "start": 17.400000000000002,
+       "end": 17.992
+      }
+     ]
+    },
+    {
+     "text": "Ngumiti si Lola.",
+     "start": 18.166,
+     "end": 19.315,
+     "words": [
+      {
+       "text": "Ngumiti",
+       "start": 18.166,
+       "end": 18.619
+      },
+      {
+       "text": "si",
+       "start": 18.688000000000002,
+       "end": 18.781000000000002
+      },
+      {
+       "text": "Lola.",
+       "start": 18.828000000000003,
+       "end": 19.315
+      }
+     ]
+    },
+    {
+     "text": "\"Ang guwapo mo naman. May asawa ka na ba?\"",
+     "start": 19.524,
+     "end": 21.893,
+     "words": [
+      {
+       "text": "\"Ang",
+       "start": 19.524,
+       "end": 19.71
+      },
+      {
+       "text": "guwapo",
+       "start": 19.745,
+       "end": 20.07
+      },
+      {
+       "text": "mo",
+       "start": 20.116,
+       "end": 20.198
+      },
+      {
+       "text": "naman.",
+       "start": 20.233,
+       "end": 20.592000000000002
+      },
+      {
+       "text": "May",
+       "start": 20.627000000000002,
+       "end": 20.743000000000002
+      },
+      {
+       "text": "asawa",
+       "start": 20.801000000000002,
+       "end": 21.173000000000002
+      },
+      {
+       "text": "ka",
+       "start": 21.196,
+       "end": 21.266000000000002
+      },
+      {
+       "text": "na",
+       "start": 21.312,
+       "end": 21.394000000000002
+      },
+      {
+       "text": "ba?\"",
+       "start": 21.44,
+       "end": 21.893
+      }
+     ]
+    },
+    {
+     "text": "\"Meron,\" sagot ni Lolo.",
+     "start": 22.218,
+     "end": 23.657,
+     "words": [
+      {
+       "text": "\"Meron,\"",
+       "start": 22.218,
+       "end": 22.845000000000002
+      },
+      {
+       "text": "sagot",
+       "start": 22.880000000000003,
+       "end": 23.158
+      },
+      {
+       "text": "ni",
+       "start": 23.205000000000002,
+       "end": 23.263
+      },
+      {
+       "text": "Lolo.",
+       "start": 23.309,
+       "end": 23.657
+      }
+     ]
+    },
+    {
+     "text": "\"Ikaw.\"",
+     "start": 23.681,
+     "end": 24.377000000000002,
+     "words": [
+      {
+       "text": "\"Ikaw.\"",
+       "start": 23.681,
+       "end": 24.377000000000002
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "from": 2281,
+   "frames": 651,
+   "start": 76.03333333333333,
+   "duration": 21.7,
+   "lead": 0.5,
+   "voEnd": 18.10075,
+   "sentences": [
+    {
+     "text": "Limampung taon na silang kasal.",
+     "start": 0.5,
+     "end": 2.311,
+     "words": [
+      {
+       "text": "Limampung",
+       "start": 0.5,
+       "end": 1.08
+      },
+      {
+       "text": "taon",
+       "start": 1.139,
+       "end": 1.3359999999999999
+      },
+      {
+       "text": "na",
+       "start": 1.359,
+       "end": 1.417
+      },
+      {
+       "text": "silang",
+       "start": 1.464,
+       "end": 1.719
+      },
+      {
+       "text": "kasal.",
+       "start": 1.754,
+       "end": 2.311
+      }
+     ]
+    },
+    {
+     "text": "Pero tuwing Linggo, nililigawan siya ulit ni Lolo.",
+     "start": 2.636,
+     "end": 5.574,
+     "words": [
+      {
+       "text": "Pero",
+       "start": 2.636,
+       "end": 2.88
+      },
+      {
+       "text": "tuwing",
+       "start": 2.915,
+       "end": 3.147
+      },
+      {
+       "text": "Linggo,",
+       "start": 3.182,
+       "end": 3.507
+      },
+      {
+       "text": "nililigawan",
+       "start": 3.577,
+       "end": 4.215
+      },
+      {
+       "text": "siya",
+       "start": 4.2620000000000005,
+       "end": 4.388999999999999
+      },
+      {
+       "text": "ulit",
+       "start": 4.413,
+       "end": 4.656
+      },
+      {
+       "text": "ni",
+       "start": 4.714,
+       "end": 4.9
+      },
+      {
+       "text": "Lolo.",
+       "start": 5.051,
+       "end": 5.574
+      }
+     ]
+    },
+    {
+     "text": "At tuwing Linggo, oo ulit ang sagot niya.",
+     "start": 5.748,
+     "end": 7.919,
+     "words": [
+      {
+       "text": "At",
+       "start": 5.748,
+       "end": 5.91
+      },
+      {
+       "text": "tuwing",
+       "start": 5.933,
+       "end": 6.131
+      },
+      {
+       "text": "Linggo,",
+       "start": 6.166,
+       "end": 6.491
+      },
+      {
+       "text": "oo",
+       "start": 6.526,
+       "end": 6.711
+      },
+      {
+       "text": "ulit",
+       "start": 6.746,
+       "end": 7.025
+      },
+      {
+       "text": "ang",
+       "start": 7.094,
+       "end": 7.164
+      },
+      {
+       "text": "sagot",
+       "start": 7.211,
+       "end": 7.489
+      },
+      {
+       "text": "niya.",
+       "start": 7.547,
+       "end": 7.919
+      }
+     ]
+    },
+    {
+     "text": "Ngayon, tuwing Linggo, may nakahanda nang isang rosas sa counter ni Liza.",
+     "start": 8.244,
+     "end": 12.667,
+     "words": [
+      {
+       "text": "Ngayon,",
+       "start": 8.244,
+       "end": 8.662
+      },
+      {
+       "text": "tuwing",
+       "start": 8.685,
+       "end": 8.906
+      },
+      {
+       "text": "Linggo,",
+       "start": 8.94,
+       "end": 9.207
+      },
+      {
+       "text": "may",
+       "start": 9.231,
+       "end": 9.324
+      },
+      {
+       "text": "nakahanda",
+       "start": 9.358,
+       "end": 9.846
+      },
+      {
+       "text": "nang",
+       "start": 9.916,
+       "end": 10.148
+      },
+      {
+       "text": "isang",
+       "start": 10.531,
+       "end": 10.891
+      },
+      {
+       "text": "rosas",
+       "start": 10.961,
+       "end": 11.379
+      },
+      {
+       "text": "sa",
+       "start": 11.402,
+       "end": 11.506
+      },
+      {
+       "text": "counter",
+       "start": 11.564,
+       "end": 11.913
+      },
+      {
+       "text": "ni",
+       "start": 11.971,
+       "end": 12.052
+      },
+      {
+       "text": "Liza.",
+       "start": 12.11,
+       "end": 12.667
+      }
+     ]
+    },
+    {
+     "text": "Libre.",
+     "start": 12.992,
+     "end": 13.55,
+     "words": [
+      {
+       "text": "Libre.",
+       "start": 12.992,
+       "end": 13.55
+      }
+     ]
+    },
+    {
+     "text": "Ikaw, hanggang kailan mo kayang manligaw?",
+     "start": 13.584,
+     "end": 16.417,
+     "words": [
+      {
+       "text": "Ikaw,",
+       "start": 13.584,
+       "end": 13.979
+      },
+      {
+       "text": "hanggang",
+       "start": 14.002,
+       "end": 14.293
+      },
+      {
+       "text": "kailan",
+       "start": 14.327,
+       "end": 14.606
+      },
+      {
+       "text": "mo",
+       "start": 14.653,
+       "end": 14.722
+      },
+      {
+       "text": "kayang",
+       "start": 14.78,
+       "end": 15.175
+      },
+      {
+       "text": "manligaw?",
+       "start": 15.5,
+       "end": 16.417
+      }
+     ]
+    },
+    {
+     "text": "I-comment mo sa ibaba.",
+     "start": 16.475,
+     "end": 18.101,
+     "words": [
+      {
+       "text": "I-comment",
+       "start": 16.475,
+       "end": 16.998
+      },
+      {
+       "text": "mo",
+       "start": 17.056,
+       "end": 17.125
+      },
+      {
+       "text": "sa",
+       "start": 17.172,
+       "end": 17.276
+      },
+      {
+       "text": "ibaba.",
+       "start": 17.311,
+       "end": 18.101
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "events": {
+  "s1_drop": 0.05,
+  "s1_tag": 5.662,
+  "s1_flips": [
+   6.390999999999999,
+   6.610999999999999,
+   6.8309999999999995
+  ],
+  "s1_take": 6.890999999999999,
+  "s2_sign": 0.3,
+  "s2_wrap": 5.19,
+  "s2_shh": 7.872,
+  "s2_thought": 9.405,
+  "s3_card": 0.8,
+  "s3_c1": 2.799,
+  "s3_c2": 5.388,
+  "s3_c3": 6.084,
+  "s3_c4": 6.781,
+  "s3_ribbon": 8.534,
+  "s3_whisper": 11.228,
+  "s4_wallet": 2.683,
+  "s4_run": 3.948,
+  "s4_sign": 5.469,
+  "s4_house": 7.559,
+  "s4_count": 9.672,
+  "s5_alive": 3.781,
+  "s5_fog": 4.8839999999999995,
+  "s5_intro": 8.994,
+  "s5_bow": 14.497,
+  "s5_smile": 18.166,
+  "s5_q": 19.524,
+  "s5_meron": 22.218,
+  "s5_ikaw": 23.681,
+  "s6_then": 2.636,
+  "s6_oo": 5.748,
+  "s6_counter": 8.244,
+  "s6_libre": 12.992,
+  "s6_card": 13.484
+ }
+}

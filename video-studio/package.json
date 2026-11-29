@@ -40,7 +40,10 @@
     "parrot:render": "remotion render ParrotRamon out/parrot-ramon.mp4 --crf=16 --image-format=png --pixel-format=yuv420p",
     "parrot-tl:voice": "python3 shorts/parrot-tl/build/narration.py",
     "parrot-tl:audio": "python3 shorts/parrot-tl/build/audio.py",
-    "parrot-tl:render": "remotion render ParrotRamonTL out/parrot-ramon-tl.mp4 --crf=16 --image-format=png --pixel-format=yuv420p"
+    "parrot-tl:render": "remotion render ParrotRamonTL out/parrot-ramon-tl.mp4 --crf=16 --image-format=png --pixel-format=yuv420p",
+    "rosas:voice": "python3 shorts/rosas/build/narration.py",
+    "rosas:audio": "python3 shorts/rosas/build/audio.py",
+    "rosas:render": "remotion render IsangRosas out/isang-rosas.mp4 --crf=16 --image-format=png --pixel-format=yuv420p"
   },
   "dependencies": {
     "@react-three/drei": "10.7.9",
