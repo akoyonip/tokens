@@ -38,6 +38,8 @@ Installed: remotion 4.0.547, @remotion/three, @remotion/captions, @remotion/medi
 | `out/pnp-sagad-sa-loan.mp4`: Sagad sa Loan, a Patrolman with a wife and child + 3 steps out (Tagalog, flat 2D, 2:40) | `PnpSagadSaLoan` | `src/pnp/`, `shorts/pnp-loan/` | `npm run pnp:voice && npm run pnp:audio && npm run pnp:render` |
 | `out/sangla-atm.mp4`: Sangla-ATM (Tagalog, flat 2D, 2:04) | `SanglaAtm` | `src/sangla/`, `shorts/sangla-atm/` | `npm run sangla:voice && npm run sangla:audio && npm run sangla:render` |
 | `out/aspin-bantay.mp4`: The Aspin Who Waited at the Jeepney Stop (English, ElevenLabs voice, flat 2D) | `AspinBantay` | `src/aspin/`, `shorts/aspin/` | `npm run aspin:voice && npm run aspin:audio && npm run aspin:render` (voice takes come from ElevenLabs; see shorts/aspin/docs) |
+| `out/parrot-ramon.mp4`: The Parrot Who Learned the Wrong Name (English, flat 2D, ElevenLabs voice) | `ParrotRamon` | `src/parrot/`, `shorts/parrot/` | `npm run parrot:voice && npm run parrot:audio && npm run parrot:render` |
+| `out/parrot-ramon-tl.mp4`: Kiko at si Ramon (Tagalog, flat 2D, ElevenLabs voice) | `ParrotRamonTL` | `src/parrot-tl/`, `shorts/parrot-tl/` | `npm run parrot-tl:voice && npm run parrot-tl:audio && npm run parrot-tl:render` |
 
 - Setup: `npm install`. Voice steps need Python with `kokoro-onnx`, `phonemizer`, `espeakng_loader`, `soundfile`, `scipy`, and the Kokoro model files in `~/.entire-history-studio/kokoro/` (`kokoro-v1.0.onnx`, `voices-v1.0.bin`).
 - On machines without a GPU, render 3D compositions with `--gl=swiftshader --concurrency=1 --image-format=png` (`npm run jun:render:cpu`, `scatter:render:cpu`, `payslip:render:cpu`): parallel CPU rendering produced tiled, glitched frames.

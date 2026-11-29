@@ -53,7 +53,7 @@ export const Dog: React.FC<{ run?: number | null; wag?: number; wet?: number; lo
   );
 };
 
-export type HumanKind = "ben" | "nena" | "tanod" | "tonton" | "kuya" | "lola";
+export type HumanKind = "ben" | "nena" | "tanod" | "tonton" | "kuya" | "lola" | "ana" | "papa" | "mama";
 const LOOK: Record<HumanKind, { top: string; pants: string; hair: string; s: number }> = {
   ben: { top: "#c9d6e3", pants: "#5a6472", hair: "#e8e8e8", s: 1 },
   nena: { top: "#f2a65a", pants: "#6a4b8c", hair: "#2a1d16", s: 0.96 },
@@ -61,9 +61,12 @@ const LOOK: Record<HumanKind, { top: string; pants: string; hair: string; s: num
   tonton: { top: "#ffffff", pants: "#2f5d9e", hair: "#1c1712", s: 0.62 },
   kuya: { top: "#4caf7a", pants: "#333a48", hair: "#1c1712", s: 1 },
   lola: { top: "#c77dbb", pants: "#4b3b5c", hair: "#dcdcdc", s: 0.9 },
+  ana: { top: "#ff8fab", pants: "#3d5a99", hair: "#1c1712", s: 0.7 },
+  papa: { top: "#3a7bd5", pants: "#2b2f45", hair: "#1c1712", s: 1 },
+  mama: { top: "#2fb9a0", pants: "#4b3b5c", hair: "#2a1d16", s: 0.95 },
 };
 /** flat cartoon human, origin at feet (adult ≈ 560 px) */
-export const Human: React.FC<{ kind: HumanKind; walk?: number | null; face?: "smile" | "happy" | "neutral" | "sad"; cane?: boolean; umbrella?: number; book?: boolean; bag?: boolean; armUp?: number; bracelet?: boolean }> = ({ kind, walk = null, face = "smile", cane, umbrella = 0, book, bag, armUp = 0, bracelet }) => {
+export const Human: React.FC<{ kind: HumanKind; walk?: number | null; face?: "smile" | "happy" | "neutral" | "sad" | "shock"; cane?: boolean; umbrella?: number; book?: boolean; bag?: boolean; armUp?: number; bracelet?: boolean }> = ({ kind, walk = null, face = "smile", cane, umbrella = 0, book, bag, armUp = 0, bracelet }) => {
   const L = LOOK[kind];
   const sw = walk === null ? 0 : Math.sin(walk) * (cane ? 10 : 20);
   return (
@@ -77,6 +80,7 @@ export const Human: React.FC<{ kind: HumanKind; walk?: number | null; face?: "sm
       <path d="M -95 -400 Q 0 -432 95 -400 L 106 -198 Q 0 -186 -106 -198 Z" fill={L.top} stroke={INK} strokeWidth={7} strokeLinejoin="round" />
       {kind === "nena" ? <path d="M -70 -330 L 70 -330 L 80 -200 L -80 -200 Z" fill="#fff" stroke={INK} strokeWidth={5} /> : null}
       {kind === "tanod" ? <text x={0} y={-300} textAnchor="middle" fontFamily={DISPLAY} fontWeight={800} fontSize={42} fill="#ffe14d">TANOD</text> : null}
+      {kind === "ana" ? <g>{[-1, 1].map((k) => <circle key={k} cx={k * 100} cy={-470} r={30} fill="#1c1712" />)}</g> : null}
       {kind === "tonton" ? <path d="M -20 -405 L 0 -360 L 20 -405" fill="#d94a3d" stroke={INK} strokeWidth={4} /> : null}
       {/* back arm */}
       <g transform={`translate(-92 -388) rotate(${12 - sw * 0.6})`}>
@@ -96,13 +100,13 @@ export const Human: React.FC<{ kind: HumanKind; walk?: number | null; face?: "sm
       {/* head */}
       <g transform="translate(0 -500)">
         <circle r={86} fill={SKIN} stroke={INK} strokeWidth={7} />
-        {kind === "nena" || kind === "lola" ? <g><path d="M -90 10 Q -96 -96 0 -96 Q 96 -96 90 10 Q 60 -54 0 -56 Q -60 -54 -90 10 Z" fill={L.hair} /><circle cy={-96} r={34} fill={L.hair} /></g>
+        {kind === "nena" || kind === "lola" || kind === "mama" ? <g><path d="M -90 10 Q -96 -96 0 -96 Q 96 -96 90 10 Q 60 -54 0 -56 Q -60 -54 -90 10 Z" fill={L.hair} /><circle cy={-96} r={34} fill={L.hair} /></g>
           : <path d="M -86 -6 Q -84 -94 0 -94 Q 84 -94 86 -6 Q 50 -60 0 -56 Q -50 -60 -86 -6 Z" fill={L.hair} />}
         {kind === "ben" || kind === "tanod" ? <g><path d="M -92 -40 Q 0 -146 92 -40 Z" fill={kind === "ben" ? "#8a6d4c" : "#22303f"} stroke={INK} strokeWidth={6} /><path d="M -94 -40 Q 0 -60 118 -34 L 114 -22 Q 0 -44 -94 -28 Z" fill={kind === "ben" ? "#6e5538" : "#1a2533"} stroke={INK} strokeWidth={5} /></g> : null}
         {kind === "ben" || kind === "lola" ? [-30, 30].map((x) => <circle key={x} cx={x} cy={8} r={22} fill="none" stroke={INK} strokeWidth={6} />) : null}
         {[-30, 30].map((x) => <circle key={x} cx={x} cy={8} r={8} fill={INK} />)}
         <circle cx={-52} cy={38} r={12} fill="#f39b9b" opacity={0.5} /><circle cx={52} cy={38} r={12} fill="#f39b9b" opacity={0.5} />
-        {face === "sad" ? <path d="M -18 56 Q 0 42 18 56" fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" />
+        {face === "shock" ? <ellipse cx={0} cy={52} rx={13} ry={18} fill={INK} /> : face === "sad" ? <path d="M -18 56 Q 0 42 18 56" fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" />
           : face === "happy" ? <path d="M -26 40 Q 0 72 26 40 Z" fill={INK} />
           : face === "neutral" ? <line x1={-14} y1={50} x2={14} y2={50} stroke={INK} strokeWidth={6} strokeLinecap="round" />
           : <path d="M -20 44 Q 0 62 20 44" fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" />}

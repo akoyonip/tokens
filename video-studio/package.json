@@ -34,7 +34,13 @@
     "sangla:render": "remotion render SanglaAtm out/sangla-atm.mp4 --crf=16 --image-format=png --pixel-format=yuv420p",
     "aspin:voice": "python3 shorts/aspin/build/narration.py",
     "aspin:audio": "python3 shorts/aspin/build/audio.py",
-    "aspin:render": "remotion render AspinBantay out/aspin-bantay.mp4 --crf=16 --image-format=png --pixel-format=yuv420p"
+    "aspin:render": "remotion render AspinBantay out/aspin-bantay.mp4 --crf=16 --image-format=png --pixel-format=yuv420p",
+    "parrot:voice": "python3 shorts/parrot/build/narration.py",
+    "parrot:audio": "python3 shorts/parrot/build/audio.py",
+    "parrot:render": "remotion render ParrotRamon out/parrot-ramon.mp4 --crf=16 --image-format=png --pixel-format=yuv420p",
+    "parrot-tl:voice": "python3 shorts/parrot-tl/build/narration.py",
+    "parrot-tl:audio": "python3 shorts/parrot-tl/build/audio.py",
+    "parrot-tl:render": "remotion render ParrotRamonTL out/parrot-ramon-tl.mp4 --crf=16 --image-format=png --pixel-format=yuv420p"
   },
   "dependencies": {
     "@react-three/drei": "10.7.9",
