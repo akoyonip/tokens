@@ -1,0 +1,1492 @@
+[
+ {
+  "scene": 1,
+  "duration": 11.424208333333333,
+  "sentences": [
+   {
+    "text": "Tuwing umaga, may isang tsinelas sa pinto ni Aling Coring.",
+    "start": 0.0,
+    "end": 4.145,
+    "words": [
+     {
+      "text": "Tuwing",
+      "start": 0.0,
+      "end": 0.36
+     },
+     {
+      "text": "umaga,",
+      "start": 0.43,
+      "end": 1.219
+     },
+     {
+      "text": "may",
+      "start": 1.498,
+      "end": 1.649
+     },
+     {
+      "text": "isang",
+      "start": 1.695,
+      "end": 1.974
+     },
+     {
+      "text": "tsinelas",
+      "start": 2.009,
+      "end": 2.601
+     },
+     {
+      "text": "sa",
+      "start": 2.635,
+      "end": 2.717
+     },
+     {
+      "text": "pinto",
+      "start": 2.763,
+      "end": 3.123
+     },
+     {
+      "text": "ni",
+      "start": 3.181,
+      "end": 3.251
+     },
+     {
+      "text": "Aling",
+      "start": 3.332,
+      "end": 3.587
+     },
+     {
+      "text": "Coring.",
+      "start": 3.622,
+      "end": 4.145
+     }
+    ]
+   },
+   {
+    "text": "Laging kaliwa.",
+    "start": 4.656,
+    "end": 5.77,
+    "words": [
+     {
+      "text": "Laging",
+      "start": 4.656,
+      "end": 5.074
+     },
+     {
+      "text": "kaliwa.",
+      "start": 5.12,
+      "end": 5.77
+     }
+    ]
+   },
+   {
+    "text": "Laging bago.",
+    "start": 6.281,
+    "end": 7.349,
+    "words": [
+     {
+      "text": "Laging",
+      "start": 6.281,
+      "end": 6.664
+     },
+     {
+      "text": "bago.",
+      "start": 6.722,
+      "end": 7.349
+     }
+    ]
+   },
+   {
+    "text": "At laging may maliit na dilaw na bulaklak sa gilid.",
+    "start": 7.86,
+    "end": 11.424,
+    "words": [
+     {
+      "text": "At",
+      "start": 7.86,
+      "end": 8.046
+     },
+     {
+      "text": "laging",
+      "start": 8.115,
+      "end": 8.487
+     },
+     {
+      "text": "may",
+      "start": 8.545,
+      "end": 8.684
+     },
+     {
+      "text": "maliit",
+      "start": 8.742,
+      "end": 9.137
+     },
+     {
+      "text": "na",
+      "start": 9.195,
+      "end": 9.265
+     },
+     {
+      "text": "dilaw",
+      "start": 9.311,
+      "end": 9.718
+     },
+     {
+      "text": "na",
+      "start": 9.81,
+      "end": 9.903
+     },
+     {
+      "text": "bulaklak",
+      "start": 9.95,
+      "end": 10.449
+     },
+     {
+      "text": "sa",
+      "start": 10.519,
+      "end": 10.6
+     },
+     {
+      "text": "gilid.",
+      "start": 10.646,
+      "end": 11.424
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "scene": 2,
+  "duration": 12.863875,
+  "sentences": [
+   {
+    "text": "Akala niya, naiwan lang.",
+    "start": 0.0,
+    "end": 2.101,
+    "words": [
+     {
+      "text": "Akala",
+      "start": 0.0,
+      "end": 0.43
+     },
+     {
+      "text": "niya,",
+      "start": 0.499,
+      "end": 0.906
+     },
+     {
+      "text": "naiwan",
+      "start": 1.231,
+      "end": 1.649
+     },
+     {
+      "text": "lang.",
+      "start": 1.718,
+      "end": 2.101
+     }
+    ]
+   },
+   {
+    "text": "Pero isang madaling-araw, sumilip siya sa bintana.",
+    "start": 2.914,
+    "end": 6.118,
+    "words": [
+     {
+      "text": "Pero",
+      "start": 2.914,
+      "end": 3.193
+     },
+     {
+      "text": "isang",
+      "start": 3.228,
+      "end": 3.425
+     },
+     {
+      "text": "madaling-araw,",
+      "start": 3.448,
+      "end": 4.458
+     },
+     {
+      "text": "sumilip",
+      "start": 4.632,
+      "end": 5.143
+     },
+     {
+      "text": "siya",
+      "start": 5.19,
+      "end": 5.283
+     },
+     {
+      "text": "sa",
+      "start": 5.317,
+      "end": 5.399
+     },
+     {
+      "text": "bintana.",
+      "start": 5.445,
+      "end": 6.118
+     }
+    ]
+   },
+   {
+    "text": "Si Nonoy pala, ang batang kapitbahay.",
+    "start": 6.815,
+    "end": 9.543,
+    "words": [
+     {
+      "text": "Si",
+      "start": 6.815,
+      "end": 6.966
+     },
+     {
+      "text": "Nonoy",
+      "start": 7.036,
+      "end": 7.338
+     },
+     {
+      "text": "pala,",
+      "start": 7.384,
+      "end": 7.825
+     },
+     {
+      "text": "ang",
+      "start": 7.999,
+      "end": 8.127
+     },
+     {
+      "text": "batang",
+      "start": 8.185,
+      "end": 8.533
+     },
+     {
+      "text": "kapitbahay.",
+      "start": 8.568,
+      "end": 9.543
+     }
+    ]
+   },
+   {
+    "text": "Inilapag ang tsinelas, sabay takbo.",
+    "start": 10.054,
+    "end": 12.864,
+    "words": [
+     {
+      "text": "Inilapag",
+      "start": 10.054,
+      "end": 10.577
+     },
+     {
+      "text": "ang",
+      "start": 10.612,
+      "end": 10.681
+     },
+     {
+      "text": "tsinelas,",
+      "start": 10.704,
+      "end": 11.54
+     },
+     {
+      "text": "sabay",
+      "start": 11.749,
+      "end": 12.051
+     },
+     {
+      "text": "takbo.",
+      "start": 12.109,
+      "end": 12.864
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "duration": 11.888625,
+  "sentences": [
+   {
+    "text": "Pero hindi si Nonoy ang may pakana.",
+    "start": 0.0,
+    "end": 1.997,
+    "words": [
+     {
+      "text": "Pero",
+      "start": 0.0,
+      "end": 0.313
+     },
+     {
+      "text": "hindi",
+      "start": 0.348,
+      "end": 0.604
+     },
+     {
+      "text": "si",
+      "start": 0.662,
+      "end": 0.755
+     },
+     {
+      "text": "Nonoy",
+      "start": 0.801,
+      "end": 1.126
+     },
+     {
+      "text": "ang",
+      "start": 1.173,
+      "end": 1.242
+     },
+     {
+      "text": "may",
+      "start": 1.289,
+      "end": 1.393
+     },
+     {
+      "text": "pakana.",
+      "start": 1.44,
+      "end": 1.997
+     }
+    ]
+   },
+   {
+    "text": "Inuutusan lang siya ng lolo niya, si Mang Islaw.",
+    "start": 2.601,
+    "end": 5.12,
+    "words": [
+     {
+      "text": "Inuutusan",
+      "start": 2.601,
+      "end": 3.204
+     },
+     {
+      "text": "lang",
+      "start": 3.251,
+      "end": 3.367
+     },
+     {
+      "text": "siya",
+      "start": 3.413,
+      "end": 3.553
+     },
+     {
+      "text": "ng",
+      "start": 3.611,
+      "end": 3.727
+     },
+     {
+      "text": "lolo",
+      "start": 3.762,
+      "end": 3.959
+     },
+     {
+      "text": "niya,",
+      "start": 4.005,
+      "end": 4.191
+     },
+     {
+      "text": "si",
+      "start": 4.226,
+      "end": 4.331
+     },
+     {
+      "text": "Mang",
+      "start": 4.389,
+      "end": 4.528
+     },
+     {
+      "text": "Islaw.",
+      "start": 4.598,
+      "end": 5.12
+     }
+    ]
+   },
+   {
+    "text": "Gabi-gabi, nagpipinta ang matanda ng bulaklak.",
+    "start": 5.817,
+    "end": 8.696,
+    "words": [
+     {
+      "text": "Gabi-gabi,",
+      "start": 5.817,
+      "end": 6.513
+     },
+     {
+      "text": "nagpipinta",
+      "start": 6.722,
+      "end": 7.372
+     },
+     {
+      "text": "ang",
+      "start": 7.407,
+      "end": 7.477
+     },
+     {
+      "text": "matanda",
+      "start": 7.512,
+      "end": 7.848
+     },
+     {
+      "text": "ng",
+      "start": 7.895,
+      "end": 8.011
+     },
+     {
+      "text": "bulaklak.",
+      "start": 8.034,
+      "end": 8.696
+     }
+    ]
+   },
+   {
+    "text": "Isang tsinelas bawat gabi.",
+    "start": 9.509,
+    "end": 11.889,
+    "words": [
+     {
+      "text": "Isang",
+      "start": 9.509,
+      "end": 9.799
+     },
+     {
+      "text": "tsinelas",
+      "start": 9.822,
+      "end": 10.495
+     },
+     {
+      "text": "bawat",
+      "start": 10.82,
+      "end": 11.169
+     },
+     {
+      "text": "gabi.",
+      "start": 11.227,
+      "end": 11.889
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "duration": 16.068208333333335,
+  "sentences": [
+   {
+    "text": "Nainis si Aling Coring.",
+    "start": 0.0,
+    "end": 1.509,
+    "words": [
+     {
+      "text": "Nainis",
+      "start": 0.0,
+      "end": 0.476
+     },
+     {
+      "text": "si",
+      "start": 0.499,
+      "end": 0.58
+     },
+     {
+      "text": "Aling",
+      "start": 0.662,
+      "end": 0.894
+     },
+     {
+      "text": "Coring.",
+      "start": 0.929,
+      "end": 1.509
+     }
+    ]
+   },
+   {
+    "text": "\"Isang tsinelas?",
+    "start": 1.892,
+    "end": 3.158,
+    "words": [
+     {
+      "text": "\"Isang",
+      "start": 1.892,
+      "end": 2.276
+     },
+     {
+      "text": "tsinelas?",
+      "start": 2.299,
+      "end": 3.158
+     }
+    ]
+   },
+   {
+    "text": "Biro ba 'to?\"",
+    "start": 3.483,
+    "end": 4.412,
+    "words": [
+     {
+      "text": "Biro",
+      "start": 3.483,
+      "end": 3.773
+     },
+     {
+      "text": "ba",
+      "start": 3.82,
+      "end": 3.913
+     },
+     {
+      "text": "'to?\"",
+      "start": 3.936,
+      "end": 4.412
+     }
+    ]
+   },
+   {
+    "text": "Sinugod niya si Mang Islaw.",
+    "start": 5.016,
+    "end": 6.653,
+    "words": [
+     {
+      "text": "Sinugod",
+      "start": 5.016,
+      "end": 5.468
+     },
+     {
+      "text": "niya",
+      "start": 5.515,
+      "end": 5.666
+     },
+     {
+      "text": "si",
+      "start": 5.712,
+      "end": 5.793
+     },
+     {
+      "text": "Mang",
+      "start": 5.851,
+      "end": 5.991
+     },
+     {
+      "text": "Islaw.",
+      "start": 6.072,
+      "end": 6.653
+     }
+    ]
+   },
+   {
+    "text": "Pero sa mesa ng matanda, may kuwaderno.",
+    "start": 7.256,
+    "end": 9.857,
+    "words": [
+     {
+      "text": "Pero",
+      "start": 7.256,
+      "end": 7.523
+     },
+     {
+      "text": "sa",
+      "start": 7.558,
+      "end": 7.639
+     },
+     {
+      "text": "mesa",
+      "start": 7.697,
+      "end": 7.953
+     },
+     {
+      "text": "ng",
+      "start": 7.999,
+      "end": 8.104
+     },
+     {
+      "text": "matanda,",
+      "start": 8.127,
+      "end": 8.742
+     },
+     {
+      "text": "may",
+      "start": 8.858,
+      "end": 8.975
+     },
+     {
+      "text": "kuwaderno.",
+      "start": 9.021,
+      "end": 9.857
+     }
+    ]
+   },
+   {
+    "text": "Isang libong kahon.",
+    "start": 10.368,
+    "end": 11.564,
+    "words": [
+     {
+      "text": "Isang",
+      "start": 10.368,
+      "end": 10.635
+     },
+     {
+      "text": "libong",
+      "start": 10.693,
+      "end": 10.983
+     },
+     {
+      "text": "kahon.",
+      "start": 11.018,
+      "end": 11.564
+     }
+    ]
+   },
+   {
+    "text": "Siyam na raan at siyamnapu't siyam na ang may tsek.",
+    "start": 12.26,
+    "end": 16.068,
+    "words": [
+     {
+      "text": "Siyam",
+      "start": 12.26,
+      "end": 12.458
+     },
+     {
+      "text": "na",
+      "start": 12.504,
+      "end": 12.562
+     },
+     {
+      "text": "raan",
+      "start": 12.62,
+      "end": 13.003
+     },
+     {
+      "text": "at",
+      "start": 13.444,
+      "end": 13.607
+     },
+     {
+      "text": "siyamnapu't",
+      "start": 13.653,
+      "end": 14.187
+     },
+     {
+      "text": "siyam",
+      "start": 14.245,
+      "end": 14.478
+     },
+     {
+      "text": "na",
+      "start": 14.536,
+      "end": 14.721
+     },
+     {
+      "text": "ang",
+      "start": 14.965,
+      "end": 15.139
+     },
+     {
+      "text": "may",
+      "start": 15.197,
+      "end": 15.348
+     },
+     {
+      "text": "tsek.",
+      "start": 15.418,
+      "end": 16.068
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "duration": 22.198291666666666,
+  "sentences": [
+   {
+    "text": "Umamin si Mang Islaw.",
+    "start": 0.0,
+    "end": 1.428,
+    "words": [
+     {
+      "text": "Umamin",
+      "start": 0.0,
+      "end": 0.476
+     },
+     {
+      "text": "si",
+      "start": 0.522,
+      "end": 0.592
+     },
+     {
+      "text": "Mang",
+      "start": 0.65,
+      "end": 0.766
+     },
+     {
+      "text": "Islaw.",
+      "start": 0.824,
+      "end": 1.428
+     }
+    ]
+   },
+   {
+    "text": "Noong bata siya, nakayapak siyang pumapasok sa eskuwela.",
+    "start": 1.939,
+    "end": 5.422,
+    "words": [
+     {
+      "text": "Noong",
+      "start": 1.939,
+      "end": 2.171
+     },
+     {
+      "text": "bata",
+      "start": 2.218,
+      "end": 2.519
+     },
+     {
+      "text": "siya,",
+      "start": 2.589,
+      "end": 3.077
+     },
+     {
+      "text": "nakayapak",
+      "start": 3.32,
+      "end": 3.831
+     },
+     {
+      "text": "siyang",
+      "start": 3.866,
+      "end": 4.005
+     },
+     {
+      "text": "pumapasok",
+      "start": 4.04,
+      "end": 4.598
+     },
+     {
+      "text": "sa",
+      "start": 4.632,
+      "end": 4.702
+     },
+     {
+      "text": "eskuwela.",
+      "start": 4.737,
+      "end": 5.422
+     }
+    ]
+   },
+   {
+    "text": "Bawal ang walang sapin.",
+    "start": 6.118,
+    "end": 7.535,
+    "words": [
+     {
+      "text": "Bawal",
+      "start": 6.118,
+      "end": 6.525
+     },
+     {
+      "text": "ang",
+      "start": 6.571,
+      "end": 6.653
+     },
+     {
+      "text": "walang",
+      "start": 6.699,
+      "end": 6.943
+     },
+     {
+      "text": "sapin.",
+      "start": 6.989,
+      "end": 7.535
+     }
+    ]
+   },
+   {
+    "text": "Kaya isang umaga, kumuha siya ng isang tsinelas sa gate.",
+    "start": 8.046,
+    "end": 11.691,
+    "words": [
+     {
+      "text": "Kaya",
+      "start": 8.046,
+      "end": 8.313
+     },
+     {
+      "text": "isang",
+      "start": 8.348,
+      "end": 8.568
+     },
+     {
+      "text": "umaga,",
+      "start": 8.626,
+      "end": 9.311
+     },
+     {
+      "text": "kumuha",
+      "start": 9.59,
+      "end": 9.985
+     },
+     {
+      "text": "siya",
+      "start": 10.031,
+      "end": 10.136
+     },
+     {
+      "text": "ng",
+      "start": 10.182,
+      "end": 10.275
+     },
+     {
+      "text": "isang",
+      "start": 10.321,
+      "end": 10.519
+     },
+     {
+      "text": "tsinelas",
+      "start": 10.553,
+      "end": 11.053
+     },
+     {
+      "text": "sa",
+      "start": 11.076,
+      "end": 11.146
+     },
+     {
+      "text": "gate.",
+      "start": 11.204,
+      "end": 11.691
+     }
+    ]
+   },
+   {
+    "text": "Kaliwa.",
+    "start": 11.97,
+    "end": 12.655,
+    "words": [
+     {
+      "text": "Kaliwa.",
+      "start": 11.97,
+      "end": 12.655
+     }
+    ]
+   },
+   {
+    "text": "May dilaw na bulaklak.",
+    "start": 13.259,
+    "end": 14.629,
+    "words": [
+     {
+      "text": "May",
+      "start": 13.259,
+      "end": 13.41
+     },
+     {
+      "text": "dilaw",
+      "start": 13.468,
+      "end": 13.758
+     },
+     {
+      "text": "na",
+      "start": 13.804,
+      "end": 13.874
+     },
+     {
+      "text": "bulaklak.",
+      "start": 13.909,
+      "end": 14.629
+     }
+    ]
+   },
+   {
+    "text": "Isang libong araw niya itong sinuot.",
+    "start": 15.325,
+    "end": 17.264,
+    "words": [
+     {
+      "text": "Isang",
+      "start": 15.325,
+      "end": 15.581
+     },
+     {
+      "text": "libong",
+      "start": 15.639,
+      "end": 15.929
+     },
+     {
+      "text": "araw",
+      "start": 15.999,
+      "end": 16.242
+     },
+     {
+      "text": "niya",
+      "start": 16.289,
+      "end": 16.382
+     },
+     {
+      "text": "itong",
+      "start": 16.405,
+      "end": 16.602
+     },
+     {
+      "text": "sinuot.",
+      "start": 16.637,
+      "end": 17.264
+     }
+    ]
+   },
+   {
+    "text": "Kaya ngayon, isinasauli niya.",
+    "start": 17.775,
+    "end": 20.294,
+    "words": [
+     {
+      "text": "Kaya",
+      "start": 17.775,
+      "end": 18.019
+     },
+     {
+      "text": "ngayon,",
+      "start": 18.054,
+      "end": 18.727
+     },
+     {
+      "text": "isinasauli",
+      "start": 19.052,
+      "end": 19.795
+     },
+     {
+      "text": "niya.",
+      "start": 19.841,
+      "end": 20.294
+     }
+    ]
+   },
+   {
+    "text": "Isa bawat araw.",
+    "start": 20.805,
+    "end": 22.198,
+    "words": [
+     {
+      "text": "Isa",
+      "start": 20.805,
+      "end": 21.026
+     },
+     {
+      "text": "bawat",
+      "start": 21.095,
+      "end": 21.409
+     },
+     {
+      "text": "araw.",
+      "start": 21.478,
+      "end": 22.198
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "duration": 19.226125,
+  "sentences": [
+   {
+    "text": "Pero umiling si Aling Coring.",
+    "start": 0.0,
+    "end": 1.753,
+    "words": [
+     {
+      "text": "Pero",
+      "start": 0.0,
+      "end": 0.348
+     },
+     {
+      "text": "umiling",
+      "start": 0.383,
+      "end": 0.72
+     },
+     {
+      "text": "si",
+      "start": 0.766,
+      "end": 0.836
+     },
+     {
+      "text": "Aling",
+      "start": 0.917,
+      "end": 1.149
+     },
+     {
+      "text": "Coring.",
+      "start": 1.184,
+      "end": 1.753
+     }
+    ]
+   },
+   {
+    "text": "\"Hindi mo 'yon ninakaw.\"",
+    "start": 2.136,
+    "end": 3.622,
+    "words": [
+     {
+      "text": "\"Hindi",
+      "start": 2.136,
+      "end": 2.496
+     },
+     {
+      "text": "mo",
+      "start": 2.554,
+      "end": 2.647
+     },
+     {
+      "text": "'yon",
+      "start": 2.67,
+      "end": 2.833
+     },
+     {
+      "text": "ninakaw.\"",
+      "start": 2.856,
+      "end": 3.622
+     }
+    ]
+   },
+   {
+    "text": "Siya pala ang batang babae.",
+    "start": 4.133,
+    "end": 5.712,
+    "words": [
+     {
+      "text": "Siya",
+      "start": 4.133,
+      "end": 4.284
+     },
+     {
+      "text": "pala",
+      "start": 4.331,
+      "end": 4.54
+     },
+     {
+      "text": "ang",
+      "start": 4.586,
+      "end": 4.667
+     },
+     {
+      "text": "batang",
+      "start": 4.714,
+      "end": 5.016
+     },
+     {
+      "text": "babae.",
+      "start": 5.05,
+      "end": 5.712
+     }
+    ]
+   },
+   {
+    "text": "Nakita niya ang batang umiiyak sa gate, kaya hinubad niya ang kaliwang tsinelas at iniwan doon.",
+    "start": 6.316,
+    "end": 11.947,
+    "words": [
+     {
+      "text": "Nakita",
+      "start": 6.316,
+      "end": 6.734
+     },
+     {
+      "text": "niya",
+      "start": 6.769,
+      "end": 6.896
+     },
+     {
+      "text": "ang",
+      "start": 6.92,
+      "end": 6.989
+     },
+     {
+      "text": "batang",
+      "start": 7.036,
+      "end": 7.338
+     },
+     {
+      "text": "umiiyak",
+      "start": 7.384,
+      "end": 7.744
+     },
+     {
+      "text": "sa",
+      "start": 7.79,
+      "end": 7.86
+     },
+     {
+      "text": "gate,",
+      "start": 7.918,
+      "end": 8.429
+     },
+     {
+      "text": "kaya",
+      "start": 8.673,
+      "end": 8.893
+     },
+     {
+      "text": "hinubad",
+      "start": 8.928,
+      "end": 9.3
+     },
+     {
+      "text": "niya",
+      "start": 9.346,
+      "end": 9.462
+     },
+     {
+      "text": "ang",
+      "start": 9.485,
+      "end": 9.555
+     },
+     {
+      "text": "kaliwang",
+      "start": 9.59,
+      "end": 9.927
+     },
+     {
+      "text": "tsinelas",
+      "start": 9.973,
+      "end": 10.588
+     },
+     {
+      "text": "at",
+      "start": 10.739,
+      "end": 10.89
+     },
+     {
+      "text": "iniwan",
+      "start": 10.96,
+      "end": 11.331
+     },
+     {
+      "text": "doon.",
+      "start": 11.378,
+      "end": 11.947
+     }
+    ]
+   },
+   {
+    "text": "Umuwi siyang isa lang ang sapin.",
+    "start": 12.457,
+    "end": 14.605,
+    "words": [
+     {
+      "text": "Umuwi",
+      "start": 12.457,
+      "end": 12.829
+     },
+     {
+      "text": "siyang",
+      "start": 12.887,
+      "end": 13.096
+     },
+     {
+      "text": "isa",
+      "start": 13.166,
+      "end": 13.34
+     },
+     {
+      "text": "lang",
+      "start": 13.398,
+      "end": 13.665
+     },
+     {
+      "text": "ang",
+      "start": 13.781,
+      "end": 13.967
+     },
+     {
+      "text": "sapin.",
+      "start": 14.036,
+      "end": 14.605
+     }
+    ]
+   },
+   {
+    "text": "At sa loob ng animnapung taon, itinago niya ang kanan.",
+    "start": 15.418,
+    "end": 19.226,
+    "words": [
+     {
+      "text": "At",
+      "start": 15.418,
+      "end": 15.557
+     },
+     {
+      "text": "sa",
+      "start": 15.592,
+      "end": 15.65
+     },
+     {
+      "text": "loob",
+      "start": 15.697,
+      "end": 15.882
+     },
+     {
+      "text": "ng",
+      "start": 15.94,
+      "end": 16.033
+     },
+     {
+      "text": "animnapung",
+      "start": 16.115,
+      "end": 16.672
+     },
+     {
+      "text": "taon,",
+      "start": 16.718,
+      "end": 17.276
+     },
+     {
+      "text": "itinago",
+      "start": 17.601,
+      "end": 18.158
+     },
+     {
+      "text": "niya",
+      "start": 18.204,
+      "end": 18.309
+     },
+     {
+      "text": "ang",
+      "start": 18.332,
+      "end": 18.413
+     },
+     {
+      "text": "kanan.",
+      "start": 18.448,
+      "end": 19.226
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "duration": 19.736958333333334,
+  "sentences": [
+   {
+    "text": "Kinabukasan, ang ika-isang libong tsinelas, hindi na iniwan sa pinto.",
+    "start": 0.0,
+    "end": 5.248,
+    "words": [
+     {
+      "text": "Kinabukasan,",
+      "start": 0.0,
+      "end": 1.126
+     },
+     {
+      "text": "ang",
+      "start": 1.451,
+      "end": 1.579
+     },
+     {
+      "text": "ika-isang",
+      "start": 1.637,
+      "end": 2.043
+     },
+     {
+      "text": "libong",
+      "start": 2.101,
+      "end": 2.403
+     },
+     {
+      "text": "tsinelas,",
+      "start": 2.426,
+      "end": 3.309
+     },
+     {
+      "text": "hindi",
+      "start": 3.553,
+      "end": 3.843
+     },
+     {
+      "text": "na",
+      "start": 3.913,
+      "end": 3.994
+     },
+     {
+      "text": "iniwan",
+      "start": 4.063,
+      "end": 4.54
+     },
+     {
+      "text": "sa",
+      "start": 4.609,
+      "end": 4.69
+     },
+     {
+      "text": "pinto.",
+      "start": 4.725,
+      "end": 5.248
+     }
+    ]
+   },
+   {
+    "text": "Kumatok na si Mang Islaw, dala ang luma at orihinal na kaliwa.",
+    "start": 6.06,
+    "end": 10.321,
+    "words": [
+     {
+      "text": "Kumatok",
+      "start": 6.06,
+      "end": 6.513
+     },
+     {
+      "text": "na",
+      "start": 6.548,
+      "end": 6.606
+     },
+     {
+      "text": "si",
+      "start": 6.641,
+      "end": 6.711
+     },
+     {
+      "text": "Mang",
+      "start": 6.757,
+      "end": 6.873
+     },
+     {
+      "text": "Islaw,",
+      "start": 6.943,
+      "end": 7.57
+     },
+     {
+      "text": "dala",
+      "start": 7.848,
+      "end": 8.115
+     },
+     {
+      "text": "ang",
+      "start": 8.162,
+      "end": 8.231
+     },
+     {
+      "text": "luma",
+      "start": 8.29,
+      "end": 8.719
+     },
+     {
+      "text": "at",
+      "start": 8.835,
+      "end": 8.986
+     },
+     {
+      "text": "orihinal",
+      "start": 9.056,
+      "end": 9.532
+     },
+     {
+      "text": "na",
+      "start": 9.59,
+      "end": 9.66
+     },
+     {
+      "text": "kaliwa.",
+      "start": 9.694,
+      "end": 10.321
+     }
+    ]
+   },
+   {
+    "text": "At sa wakas, nagkapares ulit.",
+    "start": 11.018,
+    "end": 13.607,
+    "words": [
+     {
+      "text": "At",
+      "start": 11.018,
+      "end": 11.18
+     },
+     {
+      "text": "sa",
+      "start": 11.215,
+      "end": 11.285
+     },
+     {
+      "text": "wakas,",
+      "start": 11.343,
+      "end": 12.109
+     },
+     {
+      "text": "nagkapares",
+      "start": 12.434,
+      "end": 13.061
+     },
+     {
+      "text": "ulit.",
+      "start": 13.119,
+      "end": 13.607
+     }
+    ]
+   },
+   {
+    "text": "Ikaw, may naibigay ka na bang hindi mo inasahang babalik?",
+    "start": 14.42,
+    "end": 17.949,
+    "words": [
+     {
+      "text": "Ikaw,",
+      "start": 14.42,
+      "end": 15.035
+     },
+     {
+      "text": "may",
+      "start": 15.314,
+      "end": 15.441
+     },
+     {
+      "text": "naibigay",
+      "start": 15.499,
+      "end": 15.929
+     },
+     {
+      "text": "ka",
+      "start": 15.964,
+      "end": 16.033
+     },
+     {
+      "text": "na",
+      "start": 16.068,
+      "end": 16.126
+     },
+     {
+      "text": "bang",
+      "start": 16.173,
+      "end": 16.312
+     },
+     {
+      "text": "hindi",
+      "start": 16.358,
+      "end": 16.614
+     },
+     {
+      "text": "mo",
+      "start": 16.66,
+      "end": 16.73
+     },
+     {
+      "text": "inasahang",
+      "start": 16.776,
+      "end": 17.241
+     },
+     {
+      "text": "babalik?",
+      "start": 17.276,
+      "end": 17.949
+     }
+    ]
+   },
+   {
+    "text": "I-comment mo.",
+    "start": 18.646,
+    "end": 19.737,
+    "words": [
+     {
+      "text": "I-comment",
+      "start": 18.646,
+      "end": 19.18
+     },
+     {
+      "text": "mo.",
+      "start": 19.238,
+      "end": 19.737
+     }
+    ]
+   }
+  ]
+ }
+]
