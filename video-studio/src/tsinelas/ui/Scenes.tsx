@@ -15,7 +15,7 @@ const Bubble: React.FC<{ t: number; at: number; text: React.ReactNode; style?: R
   t < a || t > until ? null : <div style={{ position: "absolute", transform: `scale(${Math.min(1.08, pop(t, a, 13))}) rotate(-2deg)`, background: "#fff", border: `6px solid ${INK}`, borderRadius: 34, padding: "12px 28px", font: `800 ${size}px/1.15 ${DISPLAY}`, color: INK, boxShadow: "0 8px 0 rgba(0,0,0,.2)", textAlign: "center", whiteSpace: "nowrap", ...style }}>{text}</div>;
 
 /** a flip-flop seen from above; origin centre; side L/R mirrors it; faded = 60 years old */
-const Slipper: React.FC<{ side?: "L" | "R"; faded?: boolean; s?: number; rot?: number }> = ({ side = "L", faded, s = 1, rot = 0 }) => (
+export const Slipper: React.FC<{ side?: "L" | "R"; faded?: boolean; s?: number; rot?: number }> = ({ side = "L", faded, s = 1, rot = 0 }) => (
   <g transform={`rotate(${rot}) scale(${side === "R" ? -s : s} ${s})`}>
     <path d="M -38 -110 Q 10 -130 34 -96 Q 52 -40 40 40 Q 30 112 -6 118 Q -44 112 -46 40 Q -54 -40 -38 -110 Z" fill={faded ? "#9fb6c9" : "#3a7bd5"} stroke={INK} strokeWidth={7} />
     <path d="M -2 -78 L -40 -10 M -2 -78 L 34 -6" stroke={faded ? "#d9cfa8" : "#f2f2f2"} strokeWidth={12} strokeLinecap="round" />

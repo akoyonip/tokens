@@ -12,7 +12,7 @@ const Tag: React.FC<{ t: number; at: number; text: string; style?: React.CSSProp
   t < a || t > until ? null : <div style={{ position: "absolute", transform: `rotate(-3deg) scale(${Math.min(1.08, pop(t, a, 12))})`, background: bg, color, border: `5px solid ${INK}`, borderRadius: 16, padding: "10px 26px", font: `800 ${size}px/1.1 ${DISPLAY}`, whiteSpace: "nowrap", ...style }}>{text}</div>;
 
 /** a glass of yelo (milk ice); origin at the bottom centre */
-const Cup: React.FC<{ empty?: boolean; glow?: number; s?: number }> = ({ empty, glow = 0, s = 1 }) => (
+export const Cup: React.FC<{ empty?: boolean; glow?: number; s?: number }> = ({ empty, glow = 0, s = 1 }) => (
   <g transform={`scale(${s})`}>
     {glow > 0 ? <circle cy={-60} r={95} fill={YEL} opacity={0.45 * glow} /> : null}
     <path d="M -42 -130 L 42 -130 L 32 0 L -32 0 Z" fill="rgba(220,240,255,.55)" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
