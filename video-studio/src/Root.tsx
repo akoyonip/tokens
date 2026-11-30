@@ -30,6 +30,8 @@ import { ShoeboxShort } from "./shoebox/ShoeboxShort";
 import shoeTL from "./shoebox/timeline.json";
 import { TandangShort } from "./tandang/TandangShort";
 import tandTL from "./tandang/timeline.json";
+import { SantaPamasko } from "./santa/SantaPamasko";
+import santaTL from "./santa/timeline.json";
 import parrotTL from "./parrot/timeline.json";
 
 export const RemotionRoot: React.FC = () => {
@@ -43,6 +45,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TsinelasNaLagingIsa" component={TsinelasShort} durationInFrames={tsinTL.totalFrames} fps={tsinTL.fps} width={1080} height={1920} />
       <Composition id="ShoeboxLoveStory" component={ShoeboxShort} durationInFrames={shoeTL.totalFrames} fps={shoeTL.fps} width={1080} height={1920} />
       <Composition id="TandangAyawTumilaok" component={TandangShort} durationInFrames={tandTL.totalFrames} fps={tandTL.fps} width={1080} height={1920} />
+      <Composition id="SantaPamasko" component={SantaPamasko} durationInFrames={santaTL.totalFrames} fps={santaTL.fps} width={1080} height={1920} />
       <Composition id="PageCover" component={PageCover} durationInFrames={1} fps={30} width={1640} height={624} />
       <Composition id="PageAvatar" component={PageAvatar} durationInFrames={1} fps={30} width={720} height={720} />
       <Composition id="AspinBantay" component={AspinShort} durationInFrames={aspinTL.totalFrames} fps={aspinTL.fps} width={1080} height={1920} />
