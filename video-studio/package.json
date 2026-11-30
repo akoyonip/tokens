@@ -60,7 +60,9 @@
     "tandang:audio": "python3 shorts/tandang/build/audio.py",
     "tandang:render": "remotion render TandangAyawTumilaok out/tandang-ayaw-tumilaok.mp4 --crf=16 --image-format=png --pixel-format=yuv420p",
     "santa:build": "python3 shorts/santa/build/build.py",
-    "santa:render": "remotion render SantaPamasko out/santa-pamasko.mp4 --gl=swiftshader --concurrency=1 --crf=16 --image-format=png --pixel-format=yuv420p"
+    "santa:render": "remotion render SantaPamasko out/santa-pamasko.mp4 --gl=swiftshader --concurrency=1 --crf=16 --image-format=png --pixel-format=yuv420p",
+    "countries:build": "python3 shorts/countries/build/sim.py 11 && python3 shorts/countries/build/audio.py",
+    "countries:render": "remotion render CountrySurvival out/aling-bansa-ang-mananalo.mp4 --concurrency=4 --crf=16 --image-format=png --pixel-format=yuv420p"
   },
   "dependencies": {
     "@react-three/drei": "10.7.9",

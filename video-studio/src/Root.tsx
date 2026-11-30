@@ -1,3 +1,4 @@
+import { CountrySurvival, COUNTRY_FPS, COUNTRY_FRAMES } from "./countries/CountrySurvival";
 import { Composition } from "remotion";
 import { Scene3D, scene3DSchema } from "./Scene3D";
 import { JunShort } from "./jun/JunShort";
@@ -86,6 +87,7 @@ export const RemotionRoot: React.FC = () => {
           audioFile: "music.mp3",
         }}
       />
+      <Composition id="CountrySurvival" component={CountrySurvival} durationInFrames={COUNTRY_FRAMES} fps={COUNTRY_FPS} width={1080} height={1920} />
     </>
   );
 };

@@ -53,3 +53,4 @@ Installed: remotion 4.0.547, @remotion/three, @remotion/captions, @remotion/medi
 - `scripts/find_tiled.py <video>` scans a render for that glitch (very dark frames can be false positives).
 - Fonts: Inter, Poppins and JetBrains Mono (SIL Open Font License); FreeSerif (GPL with font exception).
 - Before publishing: confirm the 1553 helpline is still free and 24/7, and fact-check the claims listed in each `shorts/*/script.md`.
+| `out/aling-bansa-ang-mananalo.mp4`: Aling Bansa ang Mananalo? (original country-ball ring elimination simulation, 176 UN members, 80 s; flags: flag-icons MIT) | `CountrySurvival` | `src/countries/`, `shorts/countries/` | `npm run countries:build && npm run countries:render` |
