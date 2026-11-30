@@ -1,0 +1,105 @@
+"""One signature festival per province, in camera order (Batanes -> Sulu archipelago).
+(province name as in the PSGC map, festival label, town / city, tts text)
+tts: how Kokoro should say it (Tagalog-ish spelling; [brackets] = English phonemes).
+None festival = no reliable source found -> the video asks viewers instead.
+Sources checked are listed in shorts/fiesta/script.md.
+"""
+
+F = [
+    # --- Northern Luzon
+    ("Batanes", "Vakul-Kanayi Festival", "Sabtang", "Vakul Kanayi"),
+    ("Ilocos Norte", "Pamulinawen Festival", "Laoag", "Pamulinawen"),
+    ("Cagayan", "Aggao Nac Cagayan", "Tuguegarao", "Aggaw nak Kagayan"),
+    ("Apayao", "Say-am Festival", "Apayao", "Say am"),
+    ("Abra", "Arya! Abra Festival", "Bangued", "Arya Abra"),
+    ("Kalinga", "Bodong Festival", "Tabuk", "Bodong"),
+    ("Ilocos Sur", "Binatbatan Festival", "Vigan", "Binatbatan"),
+    ("Isabela", "Bambanti Festival", "Ilagan", "Bambanti"),
+    ("Mountain Province", "Lang-ay Festival", "Bontoc", "Lang ay"),
+    ("Ifugao", "Imbayah Festival", "Banaue", "Imbaya"),
+    ("La Union", "Sillag Festival", "San Fernando", "Silyag"),
+    ("Benguet", "Panagbenga Festival", "Baguio", "Panagbenga"),
+    ("Nueva Vizcaya", "Panagyaman Festival", "Bayombong", "Panagyaman"),
+    ("Quirino", "Panagdadapun Festival", "Cabarroguis", "Panagdadapun"),
+    ("Pangasinan", "Bangus Festival", "Dagupan", "Bangus"),
+    ("Aurora", "Sabutan Festival", "San Luis", "Sabutan"),
+    # --- Central Luzon, NCR, CALABARZON
+    ("Nueva Ecija", "Taong Putik Festival", "Aliaga", "Taong Putik"),
+    ("Tarlac", "Belenismo sa Tarlac", "Tarlac", "Belenismo"),
+    ("Zambales", "Dinamulag Festival", "Iba", "Dinamulag"),
+    ("Pampanga", "Giant Lantern Festival", "San Fernando", "[Giant Lantern]"),
+    ("Bulacan", "Singkaban Festival", "Malolos", "Singkaban"),
+    ("Bataan", "Pawikan Festival", "Bataan", "Pawikan"),
+    ("NCR", "Pista ng Itim na Nazareno", "Quiapo, Manila", "Pista nang Itim na Nasareno"),
+    ("Rizal", "Higantes Festival", "Angono", "Higantes"),
+    ("Cavite", "Regada Festival", "Cavite City", "Regada"),
+    ("Laguna", "Turumba Festival", "Pakil", "Turumba"),
+    ("Batangas", "Parada ng Lechon", "Balayan", "Parada nang Letson"),
+    ("Quezon", "Pahiyas Festival", "Lucban", "Pahiyas"),
+    # --- MIMAROPA
+    ("Marinduque", "Moriones Festival", "Boac", "Moryones"),
+    ("Oriental Mindoro", "Pandang Gitab", "Calapan", "Pandang Gitab"),
+    ("Occidental Mindoro", "Dugoy Festival", "Sablayan", "Dugoy"),
+    ("Palawan", "Baragatan Festival", "Puerto Princesa", "Baragatan"),
+    ("Romblon", "Biniray Festival", "Romblon", "Biniray"),
+    # --- Bicol
+    ("Camarines Norte", "Bantayog Festival", "Daet", "Bantayog"),
+    ("Camarines Sur", "Peñafrancia Festival", "Naga", "Penyafransya"),
+    ("Catanduanes", "Abaca Festival", "Virac", "Abaka"),
+    ("Albay", "Magayon Festival", "Legazpi", "Magayon"),
+    ("Sorsogon", "Kasanggayahan Festival", "Sorsogon City", "Kasanggayahan"),
+    ("Masbate", "Rodeo Masbateño", "Masbate City", "Rodeo Masbatenyo"),
+    # --- Western & Central Visayas
+    ("Aklan", "Ati-Atihan", "Kalibo", "Ati Atihan"),
+    ("Capiz", "Sinadya sa Halaran", "Roxas City", "Sinadya sa Halaran"),
+    ("Antique", "Binirayan Festival", "San Jose de Buenavista", "Binirayan"),
+    ("Iloilo", "Dinagyang Festival", "Iloilo City", "Dinagyang"),
+    ("Guimaras", "Manggahan Festival", "Jordan", "Manggahan"),
+    ("Negros Occidental", "MassKara Festival", "Bacolod", "Maskara"),
+    ("Negros Oriental", "Buglasan Festival", "Dumaguete", "Buglasan"),
+    ("Siquijor", "Ayuquitan Festival", "Lazi", "Ayukitan"),
+    ("Cebu", "Sinulog Festival", "Cebu City", "Sinulog"),
+    ("Bohol", "Sandugo Festival", "Tagbilaran", "Sandugo"),
+    # --- Eastern Visayas
+    ("Southern Leyte", "Sinugdan Festival", "Limasawa", "Sinugdan"),
+    ("Leyte", "Pintados-Kasadyaan", "Tacloban", "Pintados Kasadyaan"),
+    ("Biliran", "Hudyaka Festival", "Naval", "Hudyaka"),
+    ("Northern Samar", "Manoglaya Festival", "San Antonio", "Manoglaya"),
+    ("Samar", "Manaragat Festival", "Catbalogan", "Manaragat"),
+    ("Eastern Samar", "Karayapan Festival", "Guiuan", "Karayapan"),
+    # --- Mindanao (loop: Caraga -> Davao -> SOCCSKSARGEN -> Northern Mindanao -> Zamboanga -> Sulu archipelago)
+    ("Dinagat Islands", "Bugkosan Festival", "Dinagat Islands", "Bugkosan"),
+    ("Surigao del Norte", "Bonok-Bonok Festival", "Surigao City", "Bonok Bonok"),
+    ("Surigao del Sur", "Kaliguan Festival", "Cagwait", "Kaliguan"),
+    ("Agusan del Norte", "Balangay Festival", "Butuan", "Balangay"),
+    ("Agusan del Sur", "Naliyagan Festival", "Prosperidad", "Naliyagan"),
+    ("Davao de Oro", "Kaimonan Festival", "Maco", "Kaimonan"),
+    ("Davao Oriental", "Sambuokan Festival", "Mati", "Sambuokan"),
+    ("Davao del Norte", "Musikahan sa Tagum", "Tagum", "Musikahan sa Tagum"),
+    ("Davao del Sur", "Kadayawan Festival", "Davao City", "Kadayawan"),
+    ("Davao Occidental", None, None, "Davao Oksidental?"),
+    ("Sarangani", "Sarangani Bay Festival", "Glan", "Sarangani [Bay]"),
+    ("South Cotabato", "T'nalak Festival", "Koronadal", "Tinalak"),
+    ("Sultan Kudarat", "Kalimudan Festival", "Isulan", "Kalimudan"),
+    ("Maguindanao del Sur", "Inaul Festival", "Maguindanao", "Inaul"),
+    ("Cotabato", "Kalivungan Festival", "Kidapawan", "Kalivungan"),
+    ("Maguindanao del Norte", "Meguyaya Festival", "Upi", "Meguyaya"),
+    ("Lanao del Sur", None, None, "Lanaw del Sur?"),
+    ("Bukidnon", "Kaamulan Festival", "Malaybalay", "Kaamulan"),
+    ("Misamis Oriental", "Kagay-an Festival", "Cagayan de Oro", "Kagayan"),
+    ("Camiguin", "Lanzones Festival", "Mambajao", "Lansones"),
+    ("Lanao del Norte", "Diyandi Festival", "Iligan", "Diyandi"),
+    ("Misamis Occidental", "Perangat Festival", "Misamis Occidental", "Perangat"),
+    ("Zamboanga del Norte", "Saulog Festival", "Dipolog", "Saulog"),
+    ("Zamboanga Sibugay", "Sibug-Sibug Festival", "Ipil", "Sibug Sibug"),
+    ("Zamboanga del Sur", "Hermosa Festival", "Zamboanga City", "Ermosa"),
+    ("Basilan", "Lami-Lamihan Festival", "Lamitan", "Lami Lamihan"),
+    ("Sulu", "Rajah Baguinda Festival", "Jolo", "Raha Baginda"),
+    ("Tawi-Tawi", "Agal-Agal Festival", "Bongao", "Agal Agal"),
+]
+
+# map features that light up together with a listed province
+JOIN = {
+    "Special Geographic Area": "Cotabato",
+    "City of Isabela (Not a Province)": "Basilan",
+}

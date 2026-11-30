@@ -1,3 +1,4 @@
+import { FiestaMap, FIESTA_FPS, FIESTA_FRAMES } from "./fiesta/FiestaMap";
 import { CountrySurvival, COUNTRY_FPS, COUNTRY_FRAMES } from "./countries/CountrySurvival";
 import { Composition } from "remotion";
 import { Scene3D, scene3DSchema } from "./Scene3D";
@@ -88,6 +89,7 @@ export const RemotionRoot: React.FC = () => {
         }}
       />
       <Composition id="CountrySurvival" component={CountrySurvival} durationInFrames={COUNTRY_FRAMES} fps={COUNTRY_FPS} width={1080} height={1920} />
+      <Composition id="FiestaMap" component={FiestaMap} durationInFrames={FIESTA_FRAMES} fps={FIESTA_FPS} width={1080} height={1920} />
     </>
   );
 };
