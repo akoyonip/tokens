@@ -1,0 +1,1846 @@
+diff --git a/app/Http/Controllers/Api/N8nController.php b/app/Http/Controllers/Api/N8nController.php
+index 7d65745..00138d8 100644
+--- a/app/Http/Controllers/Api/N8nController.php
++++ b/app/Http/Controllers/Api/N8nController.php
+@@ -4,338 +4,135 @@
+ 
+ use App\Http\Controllers\Controller;
+ use App\Models\Video;
+-use App\Models\User;
+-use Illuminate\Http\Request;
+ use Illuminate\Http\JsonResponse;
++use Illuminate\Http\Request;
+ use Illuminate\Support\Facades\Http;
+ use Illuminate\Support\Facades\Log;
+ 
++/**
++ * Callbacks used by the n8n workflow (docker/n8n/workflows/complete-video-generator.json).
++ * Script: Gemini (OpenAI-compatible endpoint, Bearer key). Images: Wikimedia Commons (free, no key).
++ */
+ class N8nController extends Controller
+ {
+-    /**
+-     * Generate script using Gemini AI
+-     */
+-    public function generateScript(Request $request, $videoId): JsonResponse
+-    {
+-        try {
+-            $video = Video::findOrFail($videoId);
+-
+-            $prompt = "Create an engaging YouTube script about: {$request->topic}. Target duration: {$request->duration} minutes. Include: 1) Catchy intro hook, 2) Clear structure with 3-5 main points, 3) Engaging examples and stories, 4) Strong conclusion with call-to-action. Write in conversational, enthusiastic tone. Make it informative yet entertaining.";
+-
+-            $response = Http::timeout(30)->post('https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent', [
+-                'contents' => [
+-                    [
+-                        'parts' => [
+-                            ['text' => $prompt]
+-                        ]
+-                    ]
+-                ]
+-            ], [
+-                'key' => config('services.gemini.api_key')
+-            ]);
+-
+-            if ($response->successful()) {
+-                $script = $response->json()['candidates'][0]['content']['parts'][0]['text'];
+-
+-                $video->update([
+-                    'script' => $script,
+-                    'status' => 'script_generated'
+-                ]);
++    private const STATUSES = ['draft', 'generating_script', 'fetching_visuals', 'generating_voiceover', 'assembling_video', 'ready', 'uploading', 'uploaded', 'failed'];
+ 
+-                return response()->json([
+-                    'success' => true,
+-                    'script' => $script,
+-                    'video_id' => $videoId
+-                ]);
+-            }
+-
+-            throw new \Exception('Failed to generate script');
+-
+-        } catch (\Exception $e) {
+-            Log::error('Script generation failed', ['error' => $e->getMessage(), 'video_id' => $videoId]);
+-
+-            return response()->json([
+-                'success' => false,
+-                'message' => 'Failed to generate script',
+-                'error' => $e->getMessage()
+-            ], 500);
+-        }
++    public function getVideoDetails(Video $video): JsonResponse
++    {
++        return response()->json(['success' => true, 'video' => $video]);
+     }
+ 
+-    /**
+-     * Fetch media from Pixabay and Unsplash
+-     */
+-    public function fetchMedia(Request $request, $videoId): JsonResponse
++    public function updateVideoStatus(Request $request, Video $video): JsonResponse
+     {
+-        try {
+-            $video = Video::findOrFail($videoId);
+-            $topic = $request->topic;
+-            $mediaList = [];
+-
+-            // Fetch videos from Pixabay
+-            $pixabayResponse = Http::get('https://pixabay.com/api/videos/', [
+-                'key' => config('services.pixabay.api_key'),
+-                'q' => str_replace(' ', '+', $topic),
+-                'video_type' => 'film',
+-                'category' => 'backgrounds',
+-                'min_duration' => 20,
+-                'per_page' => 8,
+-                'safesearch' => 'true'
+-            ]);
+-
+-            if ($pixabayResponse->successful()) {
+-                $videos = $pixabayResponse->json()['hits'] ?? [];
+-                foreach (array_slice($videos, 0, 3) as $video) {
+-                    $videoUrl = $video['videos']['medium']['url'] ?? $video['videos']['small']['url'] ?? null;
+-                    if ($videoUrl) {
+-                        $mediaList[] = [
+-                            'type' => 'video',
+-                            'url' => $videoUrl,
+-                            'duration' => $video['duration'] ?? 30
+-                        ];
+-                    }
+-                }
+-            }
+-
+-            // Fetch images from Unsplash
+-            $unsplashResponse = Http::withHeaders([
+-                'Authorization' => 'Client-ID ' . config('services.unsplash.access_key')
+-            ])->get('https://api.unsplash.com/search/photos', [
+-                'query' => $topic,
+-                'per_page' => 10,
+-                'orientation' => 'landscape'
+-            ]);
+-
+-            if ($unsplashResponse->successful()) {
+-                $images = $unsplashResponse->json()['results'] ?? [];
+-                foreach (array_slice($images, 0, 5) as $image) {
+-                    if ($image['urls']['regular']) {
+-                        $mediaList[] = [
+-                            'type' => 'image',
+-                            'url' => $image['urls']['regular']
+-                        ];
+-                    }
+-                }
+-            }
+-
+-            $video->update([
+-                'status' => 'media_fetched'
+-            ]);
+-
+-            return response()->json([
+-                'success' => true,
+-                'media_list' => $mediaList,
+-                'video_id' => $videoId
+-            ]);
+-
+-        } catch (\Exception $e) {
+-            Log::error('Media fetch failed', ['error' => $e->getMessage(), 'video_id' => $videoId]);
+-
+-            return response()->json([
+-                'success' => false,
+-                'message' => 'Failed to fetch media',
+-                'error' => $e->getMessage()
+-            ], 500);
+-        }
++        $data = $request->validate([
++            'status' => 'required|in:' . implode(',', self::STATUSES),
++            'final_video_path' => 'nullable|string',
++            'voiceover_file_path' => 'nullable|string',
++            'duration_seconds' => 'nullable|integer',
++            'failure_reason' => 'nullable|string|max:2000',
++        ]);
++        $video->update(array_filter($data, fn ($v) => $v !== null));
++        return response()->json(['success' => true, 'video' => $video->fresh()]);
+     }
+ 
+-    /**
+-     * Upload video to YouTube using user's OAuth token
+-     */
+-    public function uploadToYoutube(Request $request, $videoId): JsonResponse
++    public function generateScript(Request $request, Video $video): JsonResponse
+     {
+-        try {
+-            $video = Video::with('user')->findOrFail($videoId);
++        // Re-run with an existing (or hand-written) script: skip Gemini
++        if ($request->boolean('reuse_script') && !empty($video->scenes)) {
++            return response()->json(['success' => true, 'title' => $video->title, 'scenes' => $video->scenes, 'reused' => true]);
++        }
++        $seconds = (int) ($request->input('duration') ?: 60);
++        $words = max(60, (int) round($seconds * 2.4));
++        $prompt = "Write a narrated YouTube video about: {$video->topic}.\n"
++            . "Return ONLY JSON: {\"title\": string (max 90 chars), \"description\": string (2-3 sentences), "
++            . "\"tags\": [5-8 strings], \"scenes\": [{\"narration\": string, \"image_query\": string}]}.\n"
++            . "Rules: about {$words} words of narration in total, 6-10 scenes, a strong hook in the first scene, "
++            . "a call to action in the last. Narration is read aloud by a voice, so no stage directions, emojis or markdown. "
++            . "image_query is 2-4 plain English words that a free photo archive (Wikimedia Commons) would match. "
++            . "Only state facts you are confident are true.";
+ 
+-            // Check if user has YouTube OAuth token
+-            if (!$video->user->youtube_access_token) {
+-                return response()->json([
+-                    'success' => false,
+-                    'message' => 'User has not connected YouTube account'
+-                ], 400);
++        try {
++            $key = config('services.gemini.api_key') ?: 'proxy-injected';
++            $res = Http::timeout(90)->withToken($key)->post(
++                'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
++                [
++                    'model' => config('services.gemini.model'),
++                    'messages' => [['role' => 'user', 'content' => $prompt]],
++                    'response_format' => ['type' => 'json_object'],
++                ]
++            );
++            if (!$res->successful()) {
++                throw new \RuntimeException('Gemini HTTP ' . $res->status() . ': ' . substr($res->body(), 0, 300));
+             }
+-
+-            // Refresh token if needed
+-            if ($video->user->youtube_token_expires_at && $video->user->youtube_token_expires_at->isPast()) {
+-                $this->refreshYouTubeToken($video->user);
++            $raw = $res->json('choices.0.message.content');
++            $raw = preg_replace('/^```(?:json)?\s*|\s*```$/', '', trim((string) $raw));
++            $out = json_decode($raw, true);
++            if (!is_array($out) || empty($out['scenes'])) {
++                throw new \RuntimeException('Gemini returned no scenes');
+             }
++            $scenes = array_values(array_filter(array_map(fn ($s) => [
++                'narration' => trim((string) ($s['narration'] ?? '')),
++                'image_query' => trim((string) ($s['image_query'] ?? $video->topic)),
++            ], $out['scenes']), fn ($s) => $s['narration'] !== ''));
+ 
+-            // Upload to YouTube
+-            $youtubeResponse = Http::withHeaders([
+-                'Authorization' => 'Bearer ' . $video->user->youtube_access_token,
+-                'Content-Type' => 'application/json'
+-            ])->post('https://www.googleapis.com/upload/youtube/v3/videos?part=snippet,status&uploadType=resumable', [
+-                'snippet' => [
+-                    'title' => $video->title ?: ($request->topic . ' - AI Generated Video'),
+-                    'description' => $video->description ?: "This video was automatically generated using AI.\n\nScript generated by Google Gemini AI\nMedia from Pixabay and Unsplash\nVoiceover by Google Text-to-Speech\n\n#AI #{$request->topic} #AutoGenerated",
+-                    'tags' => explode(',', $video->tags ?: 'AI,Automated,Technology'),
+-                    'categoryId' => '28'
+-                ],
+-                'status' => [
+-                    'privacyStatus' => 'public'
+-                ]
++            $video->update([
++                'title' => $video->title ?: mb_substr((string) ($out['title'] ?? $video->topic), 0, 250),
++                'description' => $video->description ?: ($out['description'] ?? null),
++                'generated_script' => implode("\n\n", array_column($scenes, 'narration')),
++                'scenes' => $scenes,
+             ]);
+ 
+-            if ($youtubeResponse->successful()) {
+-                $youtubeVideoId = $youtubeResponse->json()['id'];
+-                $youtubeUrl = "https://www.youtube.com/watch?v={$youtubeVideoId}";
+-
+-                $video->update([
+-                    'youtube_video_id' => $youtubeVideoId,
+-                    'youtube_url' => $youtubeUrl,
+-                    'status' => 'uploaded'
+-                ]);
+-
+-                return response()->json([
+-                    'success' => true,
+-                    'youtube_video_id' => $youtubeVideoId,
+-                    'youtube_url' => $youtubeUrl
+-                ]);
+-            }
+-
+-            throw new \Exception('YouTube upload failed');
+-
+-        } catch (\Exception $e) {
+-            Log::error('YouTube upload failed', ['error' => $e->getMessage(), 'video_id' => $videoId]);
+-
+-            return response()->json([
+-                'success' => false,
+-                'message' => 'Failed to upload to YouTube',
+-                'error' => $e->getMessage()
+-            ], 500);
++            return response()->json(['success' => true, 'title' => $video->title, 'scenes' => $scenes, 'tags' => $out['tags'] ?? []]);
++        } catch (\Throwable $e) {
++            Log::error('Script generation failed', ['error' => $e->getMessage(), 'video_id' => $video->id]);
++            $video->update(['status' => 'failed', 'failure_reason' => 'Script: ' . $e->getMessage()]);
++            return response()->json(['success' => false, 'error' => $e->getMessage()], 502);
+         }
+     }
+ 
+-    /**
+-     * Refresh YouTube OAuth token
+-     */
+-    private function refreshYouTubeToken(User $user): void
++    /** One freely licensed image per scene from Wikimedia Commons (with attribution). */
++    public function fetchMedia(Request $request, Video $video): JsonResponse
+     {
+-        $response = Http::post('https://oauth2.googleapis.com/token', [
+-            'client_id' => config('services.google.client_id'),
+-            'client_secret' => config('services.google.client_secret'),
+-            'refresh_token' => $user->youtube_refresh_token,
+-            'grant_type' => 'refresh_token'
+-        ]);
+-
+-        if ($response->successful()) {
+-            $data = $response->json();
+-            $user->update([
+-                'youtube_access_token' => $data['access_token'],
+-                'youtube_token_expires_at' => now()->addSeconds($data['expires_in'])
+-            ]);
++        $scenes = $video->scenes ?? [];
++        $media = [];
++        $used = [];
++        foreach ($scenes as $i => $scene) {
++            $item = $this->commonsImage($scene['image_query'] ?? $video->topic, $used)
++                ?? $this->commonsImage($video->topic, $used);
++            $media[] = $item ? $item + ['scene' => $i] : ['scene' => $i, 'url' => null];
++            if ($item) $used[] = $item['url'];
++            usleep(400000); // be polite to the Wikimedia API
+         }
++        $video->update(['pexels_videos' => $media]); // existing JSON column, reused for the media list
++        $found = count(array_filter($media, fn ($m) => $m['url']));
++        return response()->json(['success' => $found > 0, 'media_list' => $media, 'found' => $found], $found ? 200 : 502);
+     }
+-    /**
+-     * Get video details for n8n workflow
+-     */
+-    public function getVideoDetails(Request $request, $videoId): JsonResponse
+-    {
+-        $video = Video::with('user')->findOrFail($videoId);
+ 
+-        return response()->json([
+-            'id' => $video->id,
+-            'title' => $video->title,
+-            'description' => $video->description,
+-            'tags' => explode(',', $video->tags ?? ''),
+-            'script' => $video->script,
+-            'status' => $video->status,
+-            'user_id' => $video->user_id,
+-            'api_token' => $video->user->createToken('n8n-api')->plainTextToken
+-        ]);
+-    }
+-
+-    /**
+-     * Update video status from n8n
+-     */
+-    public function updateVideoStatus(Request $request, $videoId): JsonResponse
++    private function commonsImage(string $query, array $exclude): ?array
+     {
+-        $video = Video::findOrFail($videoId);
+-
+-        $video->update([
+-            'status' => $request->status,
+-            'file_path' => $request->file_path,
+-            'script' => $request->script ?? $video->script,
+-        ]);
+-
+-        return response()->json([
+-            'success' => true,
+-            'message' => 'Video status updated',
+-            'video' => $video
+-        ]);
+-    }
+-
+-    /**
+-     * Mark video as uploaded to YouTube
+-     */
+-    public function markAsUploaded(Request $request, $videoId): JsonResponse
+-    {
+-        $video = Video::findOrFail($videoId);
+-
+-        $video->update([
+-            'status' => 'uploaded',
+-            'youtube_video_id' => $request->youtube_video_id,
+-            'youtube_url' => $request->youtube_url,
+-            'uploaded_at' => now()
+-        ]);
+-
+-        return response()->json([
+-            'success' => true,
+-            'message' => 'Video marked as uploaded',
+-            'video' => $video
+-        ]);
+-    }
+-
+-    /**
+-     * Get scheduled topics for autopilot
+-     */
+-    public function getScheduledTopics(Request $request): JsonResponse
+-    {
+-        // Get videos that are scheduled for today and haven't been processed
+-        $scheduledVideos = Video::where('status', 'scheduled')
+-            ->whereDate('scheduled_at', today())
+-            ->with('user')
+-            ->get();
+-
+-        $topics = $scheduledVideos->map(function ($video) {
++        $res = Http::timeout(20)->retry(3, 1500, throw: false)->withHeaders(['User-Agent' => 'VideoGenius/1.0 (self-hosted video generator)'])
++            ->get('https://commons.wikimedia.org/w/api.php', [
++                'action' => 'query', 'format' => 'json', 'generator' => 'search',
++                'gsrsearch' => $query, 'gsrnamespace' => 6, 'gsrlimit' => 12,
++                'prop' => 'imageinfo', 'iiprop' => 'url|extmetadata|size|mime', 'iiurlwidth' => 1920,
++            ]);
++        if (!$res->successful() || !is_array($res->json())) return null;
++        $pages = collect($res->json('query.pages') ?? [])->sortBy('index');
++        foreach ($pages as $p) {
++            $info = $p['imageinfo'][0] ?? null;
++            if (!$info || ($info['width'] ?? 0) < 900 || !in_array($info['mime'] ?? '', ['image/jpeg', 'image/png'], true)) continue;
++            // thumbnails are also served from upload.wikimedia.org (the host this network allows)
++            $url = str_replace('//thumb.wikimedia.org/', '//upload.wikimedia.org/', $info['thumburl'] ?? $info['url']);
++            if (in_array($url, $exclude, true)) continue;
++            $meta = $info['extmetadata'] ?? [];
+             return [
+-                'video_id' => $video->id,
+-                'topic' => $video->title,
+-                'duration' => $video->duration ?? 5,
+-                'api_token' => $video->user->createToken('autopilot-api')->plainTextToken,
+-                'youtube_access_token' => $video->user->google_access_token,
+-                'youtube_api_key' => config('services.google.api_key')
++                'type' => 'image',
++                'url' => $url,
++                'source' => $info['descriptionurl'] ?? null,
++                'license' => strip_tags($meta['LicenseShortName']['value'] ?? ''),
++                'artist' => trim(strip_tags($meta['Artist']['value'] ?? '')),
+             ];
+-        });
+-
+-        return response()->json($topics);
+-    }
+-
+-    /**
+-     * Create a new video request from n8n
+-     */
+-    public function createVideoRequest(Request $request): JsonResponse
+-    {
+-        $request->validate([
+-            'user_id' => 'required|exists:users,id',
+-            'title' => 'required|string|max:255',
+-            'description' => 'nullable|string',
+-            'duration' => 'nullable|integer|min:1|max:60'
+-        ]);
+-
+-        $video = Video::create([
+-            'user_id' => $request->user_id,
+-            'title' => $request->title,
+-            'description' => $request->description,
+-            'duration' => $request->duration ?? 5,
+-            'status' => 'processing',
+-            'created_at' => now()
+-        ]);
+-
+-        return response()->json([
+-            'success' => true,
+-            'video_id' => $video->id,
+-            'message' => 'Video request created'
+-        ], 201);
++        }
++        return null;
+     }
+ }
+diff --git a/app/Http/Controllers/VideoController.php b/app/Http/Controllers/VideoController.php
+index 3022e27..6edcd99 100644
+--- a/app/Http/Controllers/VideoController.php
++++ b/app/Http/Controllers/VideoController.php
+@@ -21,8 +21,8 @@ public function index(Request $request): Response
+             ->videos()
+             ->with('youtubeChannel')
+             ->orderBy('created_at', 'desc')
+-            ->paginate(15)
+-            ->withQueryString();
++            ->limit(200)
++            ->get(); // the page filters client-side and expects a plain array
+ 
+         return Inertia::render('Videos/Index', [
+             'videos' => $videos
+@@ -45,8 +45,11 @@ public function store(Request $request): RedirectResponse
+     {
+         $request->validate([
+             'topic' => 'required|string|max:255',
++            'title' => 'nullable|string|max:255',
++            'description' => 'nullable|string|max:5000',
+             'youtube_channel_id' => 'nullable|exists:youtube_channels,id',
+-            'duration' => 'nullable|integer|min:30|max:600', // 30 seconds to 10 minutes
++            'target_duration' => 'nullable|integer|min:30|max:600', // 30 seconds to 10 minutes
++            'voice_type' => 'nullable|in:female,male',
+         ]);
+ 
+         $user = $request->user();
+@@ -61,7 +64,8 @@ public function store(Request $request): RedirectResponse
+             'user_id' => $user->id,
+             'youtube_channel_id' => $request->youtube_channel_id,
+             'topic' => $request->topic,
+-            'title' => '', // Will be generated
++            'title' => (string) $request->title, // empty = generated by the script step
++            'description' => $request->description,
+             'status' => 'draft',
+         ]);
+ 
+@@ -73,13 +77,24 @@ public function store(Request $request): RedirectResponse
+             'job_id' => $jobId,
+             'topic' => $request->topic,
+             'parameters' => [
+-                'duration' => $request->duration ?? 60,
++                'duration' => (int) ($request->target_duration ?? 60),
+                 'style' => 'informative', // Default style
+             ]
+         ]);
+ 
+-        // Dispatch video generation job (will be implemented later)
+-        // GenerateVideoJob::dispatch($video, $jobId);
++        // Hand the job to the n8n workflow (it answers immediately and works in the background)
++        try {
++            \Illuminate\Support\Facades\Http::timeout(10)->post(config('services.pipeline.n8n_webhook'), [
++                'video_id' => $video->id,
++                'topic' => $video->topic,
++                'duration' => (int) ($request->target_duration ?? 60),
++                'job_id' => (string) $jobId,
++                'voice' => $request->voice_type ?: 'female',
++            ])->throw();
++        } catch (\Throwable $e) {
++            $video->update(['status' => 'failed', 'failure_reason' => 'Could not reach n8n: ' . $e->getMessage()]);
++            return redirect()->route('videos.show', $video)->with('error', 'The n8n workflow is not reachable. Is n8n running and the workflow active?');
++        }
+ 
+         // Update user's monthly count
+         $user->increment('videos_generated_this_month');
+diff --git a/app/Http/Middleware/HandleInertiaRequests.php b/app/Http/Middleware/HandleInertiaRequests.php
+new file mode 100644
+index 0000000..e3c6969
+--- /dev/null
++++ b/app/Http/Middleware/HandleInertiaRequests.php
+@@ -0,0 +1,22 @@
++<?php
++
++namespace App\Http\Middleware;
++
++use Illuminate\Http\Request;
++use Inertia\Middleware;
++
++class HandleInertiaRequests extends Middleware
++{
++    protected $rootView = 'app';
++
++    public function share(Request $request): array
++    {
++        return array_merge(parent::share($request), [
++            'auth' => ['user' => $request->user()],
++            'flash' => [
++                'success' => fn () => $request->session()->get('success'),
++                'error' => fn () => $request->session()->get('error'),
++            ],
++        ]);
++    }
++}
+diff --git a/app/Http/Middleware/VerifyPipelineToken.php b/app/Http/Middleware/VerifyPipelineToken.php
+new file mode 100644
+index 0000000..9b766cd
+--- /dev/null
++++ b/app/Http/Middleware/VerifyPipelineToken.php
+@@ -0,0 +1,19 @@
++<?php
++
++namespace App\Http\Middleware;
++
++use Closure;
++use Illuminate\Http\Request;
++
++/** Only the n8n pipeline (holding PIPELINE_TOKEN) may call the /api/videos/* callbacks. */
++class VerifyPipelineToken
++{
++    public function handle(Request $request, Closure $next)
++    {
++        $expected = config('services.pipeline.token');
++        if (!$expected || !hash_equals($expected, (string) $request->bearerToken())) {
++            return response()->json(['message' => 'Unauthorized'], 401);
++        }
++        return $next($request);
++    }
++}
+diff --git a/app/Models/Video.php b/app/Models/Video.php
+index e941c0a..5711b43 100644
+--- a/app/Models/Video.php
++++ b/app/Models/Video.php
+@@ -33,6 +33,18 @@ class Video extends Model
+         'processing_log',
+     ];
+ 
++    protected $appends = ['video_url'];
++
++    /** Public URL of the finished MP4 (served from storage/app/public via the storage link). */
++    public function getVideoUrlAttribute(): ?string
++    {
++        if (!$this->final_video_path || !is_file($this->final_video_path)) return null;
++        $public = storage_path('app/public') . '/';
++        return str_starts_with($this->final_video_path, $public)
++            ? asset('storage/' . substr($this->final_video_path, strlen($public)))
++            : null;
++    }
++
+     protected $casts = [
+         'scenes' => 'array',
+         'pexels_videos' => 'array',
+diff --git a/app/Models/VideoGeneration.php b/app/Models/VideoGeneration.php
+index 14ea6db..8ae547c 100644
+--- a/app/Models/VideoGeneration.php
++++ b/app/Models/VideoGeneration.php
+@@ -3,8 +3,29 @@
+ namespace App\Models;
+ 
+ use Illuminate\Database\Eloquent\Model;
++use Illuminate\Database\Eloquent\Relations\BelongsTo;
+ 
+ class VideoGeneration extends Model
+ {
+-    //
++    protected $fillable = [
++        'user_id', 'video_id', 'job_id', 'topic', 'parameters', 'status',
++        'error_message', 'progress_log', 'started_at', 'completed_at', 'processing_time_seconds',
++    ];
++
++    protected $casts = [
++        'parameters' => 'array',
++        'progress_log' => 'array',
++        'started_at' => 'datetime',
++        'completed_at' => 'datetime',
++    ];
++
++    public function video(): BelongsTo
++    {
++        return $this->belongsTo(Video::class);
++    }
++
++    public function user(): BelongsTo
++    {
++        return $this->belongsTo(User::class);
++    }
+ }
+diff --git a/bootstrap/app.php b/bootstrap/app.php
+index 8d62621..470e207 100644
+--- a/bootstrap/app.php
++++ b/bootstrap/app.php
+@@ -7,6 +7,7 @@
+ return Application::configure(basePath: dirname(__DIR__))
+     ->withRouting(
+         web: __DIR__.'/../routes/web.php',
++        api: __DIR__.'/../routes/api.php',
+         commands: __DIR__.'/../routes/console.php',
+         health: '/up',
+     )
+@@ -14,11 +15,13 @@
+         // Enable CORS for web routes
+         $middleware->web(append: [
+             \Illuminate\Http\Middleware\HandleCors::class,
++            \App\Http\Middleware\HandleInertiaRequests::class,
+         ]);
+ 
+         $middleware->alias([
+             'check.video.quota' => \App\Http\Middleware\CheckVideoQuota::class,
+             'cors' => \App\Http\Middleware\CorsMiddleware::class,
++            'pipeline' => \App\Http\Middleware\VerifyPipelineToken::class,
+         ]);
+     })
+     ->withExceptions(function (Exceptions $exceptions): void {
+diff --git a/config/services.php b/config/services.php
+index 2f52417..11075d6 100644
+--- a/config/services.php
++++ b/config/services.php
+@@ -44,6 +44,13 @@
+     // Free AI/Media Service APIs
+     'gemini' => [
+         'api_key' => env('GEMINI_API_KEY'),
++        'model' => env('GEMINI_MODEL', 'gemini-2.5-flash'),
++    ],
++
++    'pipeline' => [
++        'token' => env('PIPELINE_TOKEN'),
++        'n8n_webhook' => env('N8N_WEBHOOK_URL', 'http://127.0.0.1:5678') . '/webhook/generate-complete-video',
++        'output_dir' => env('PIPELINE_OUTPUT_DIR', storage_path('app/public/videos')),
+     ],
+ 
+     'pixabay' => [
+diff --git a/database/migrations/2025_08_03_000000_add_quota_columns_to_users_table.php b/database/migrations/2025_08_03_000000_add_quota_columns_to_users_table.php
+new file mode 100644
+index 0000000..489dcd8
+--- /dev/null
++++ b/database/migrations/2025_08_03_000000_add_quota_columns_to_users_table.php
+@@ -0,0 +1,24 @@
++<?php
++
++use Illuminate\Database\Migrations\Migration;
++use Illuminate\Database\Schema\Blueprint;
++use Illuminate\Support\Facades\Schema;
++
++return new class extends Migration
++{
++    public function up(): void
++    {
++        Schema::table('users', function (Blueprint $table) {
++            if (!Schema::hasColumn('users', 'monthly_video_quota')) $table->unsignedInteger('monthly_video_quota')->default(10);
++            if (!Schema::hasColumn('users', 'videos_generated_this_month')) $table->unsignedInteger('videos_generated_this_month')->default(0);
++            if (!Schema::hasColumn('users', 'quota_reset_at')) $table->timestamp('quota_reset_at')->nullable();
++        });
++    }
++
++    public function down(): void
++    {
++        Schema::table('users', function (Blueprint $table) {
++            $table->dropColumn(['monthly_video_quota', 'videos_generated_this_month', 'quota_reset_at']);
++        });
++    }
++};
+diff --git a/docker/n8n/workflows/complete-video-generator.json b/docker/n8n/workflows/complete-video-generator.json
+index 9dd4079..1f83170 100644
+--- a/docker/n8n/workflows/complete-video-generator.json
++++ b/docker/n8n/workflows/complete-video-generator.json
+@@ -1,493 +1,173 @@
+ {
+-  "name": "Complete YouTube Video Generator (All-in-One)",
++  "name": "VideoGenius - Complete Video Generator",
+   "nodes": [
+     {
+       "parameters": {
+         "httpMethod": "POST",
+         "path": "generate-complete-video",
+-        "responseMode": "responseNode",
++        "responseMode": "onReceived",
+         "options": {}
+       },
+-      "id": "webhook-start",
+       "name": "Start Video Generation",
+       "type": "n8n-nodes-base.webhook",
+-      "typeVersion": 1,
+-      "position": [240, 300],
+-      "webhookId": "complete-video-webhook"
+-    },
+-    {
+-      "parameters": {
+-        "jsCode": "// Setup workflow data - NO API keys stored here!\nreturn {\n  json: {\n    // Input data from webhook\n    topic: $input.item.json.topic || 'Technology Trends',\n    duration: $input.item.json.duration || 5,\n    user_id: $input.item.json.user_id,\n    video_id: $input.item.json.video_id || Date.now().toString(),\n    \n    // Laravel API token for authentication\n    api_token: $input.item.json.api_token || \"default-token\",\n    \n    // Laravel base URL\n    laravel_url: \"http://app:8000\"\n  }\n};"
+-      },
+-      "id": "setup-config",
+-      "name": "Setup Configuration",
+-      "type": "n8n-nodes-base.code",
+       "typeVersion": 2,
+-      "position": [460, 300]
++      "position": [
++        0,
++        300
++      ],
++      "webhookId": "generate-complete-video"
+     },
+     {
+       "parameters": {
+-        "url": "http://app:8000/api/videos/{{ $json.video_id }}/status",
++        "method": "POST",
++        "url": "={{ $env.LARAVEL_URL }}/api/videos/{{ $('Start Video Generation').item.json.body.video_id }}/status",
+         "sendHeaders": true,
+         "headerParameters": {
+           "parameters": [
+             {
+               "name": "Authorization",
+-              "value": "Bearer {{ $json.api_token }}"
++              "value": "=Bearer {{ $env.PIPELINE_TOKEN }}"
+             },
+             {
+-              "name": "Content-Type",
++              "name": "Accept",
+               "value": "application/json"
+             }
+           ]
+         },
+         "sendBody": true,
+-        "bodyParameters": {
+-          "parameters": [
+-            {
+-              "name": "status",
+-              "value": "generating_script"
+-            },
+-            {
+-              "name": "progress",
+-              "value": 10
+-            }
+-          ]
+-        },
+-        "options": {
+-          "timeout": 10000
+-        }
+-      },
+-      "id": "update-status-script",
+-      "name": "Update Status: Generating Script",
+-      "type": "n8n-nodes-base.httpRequest",
+-      "typeVersion": 4.1,
+-      "position": [680, 300]
+-    },
+-    {
+-      "parameters": {
+-        "url": "http://app:8000/api/videos/{{ $('Setup Configuration').item.json.video_id }}/generate-script",
+-        "sendHeaders": true,
+-        "headerParameters": {
+-          "parameters": [
+-            {
+-              "name": "Authorization",
+-              "value": "Bearer {{ $('Setup Configuration').item.json.api_token }}"
+-            },
+-            {
+-              "name": "Content-Type",
+-              "value": "application/json"
+-            }
+-          ]
+-        },
+-        "sendBody": true,
+-        "bodyParameters": {
+-          "parameters": [
+-            {
+-              "name": "topic",
+-              "value": "{{ $('Setup Configuration').item.json.topic }}"
+-            },
+-            {
+-              "name": "duration",
+-              "value": "{{ $('Setup Configuration').item.json.duration }}"
+-            },
+-            {
+-              "name": "user_id",
+-              "value": "{{ $('Setup Configuration').item.json.user_id }}"
+-            }
+-          ]
+-        },
++        "specifyBody": "json",
++        "jsonBody": "={ \"status\": \"generating_script\" }",
+         "options": {
+           "timeout": 30000
+         }
+       },
+-      "id": "generate-script",
+-      "name": "Generate Script via Laravel",
++      "name": "Status: Generating Script",
+       "type": "n8n-nodes-base.httpRequest",
+-      "typeVersion": 4.1,
+-      "position": [900, 300]
++      "typeVersion": 4.2,
++      "position": [
++        220,
++        300
++      ]
+     },
+     {
+       "parameters": {
+-        "url": "http://app:8000/api/videos/{{ $('Setup Configuration').item.json.video_id }}/status",
++        "method": "POST",
++        "url": "={{ $env.LARAVEL_URL }}/api/videos/{{ $('Start Video Generation').item.json.body.video_id }}/generate-script",
+         "sendHeaders": true,
+         "headerParameters": {
+           "parameters": [
+             {
+               "name": "Authorization",
+-              "value": "Bearer {{ $('Setup Configuration').item.json.api_token }}"
++              "value": "=Bearer {{ $env.PIPELINE_TOKEN }}"
+             },
+             {
+-              "name": "Content-Type",
++              "name": "Accept",
+               "value": "application/json"
+             }
+           ]
+         },
+         "sendBody": true,
+-        "bodyParameters": {
+-          "parameters": [
+-            {
+-              "name": "status",
+-              "value": "fetching_media"
+-            },
+-            {
+-              "name": "progress",
+-              "value": 30
+-            },
+-            {
+-              "name": "script",
+-              "value": "{{ $json.script }}"
+-            }
+-          ]
++        "specifyBody": "json",
++        "jsonBody": "={ \"duration\": {{ $('Start Video Generation').item.json.body.duration || 60 }}, \"reuse_script\": {{ $('Start Video Generation').item.json.body.reuse_script ? true : false }} }",
++        "options": {
++          "timeout": 120000
+         }
+       },
+-      "id": "update-status-media",
+-      "name": "Update Status: Fetching Media",
++      "name": "Generate Script (Gemini)",
+       "type": "n8n-nodes-base.httpRequest",
+-      "typeVersion": 4.1,
+-      "position": [1120, 300]
++      "typeVersion": 4.2,
++      "position": [
++        440,
++        300
++      ]
+     },
+     {
+       "parameters": {
+-        "url": "http://app:8000/api/videos/{{ $('Setup Configuration').item.json.video_id }}/fetch-media",
++        "method": "POST",
++        "url": "={{ $env.LARAVEL_URL }}/api/videos/{{ $('Start Video Generation').item.json.body.video_id }}/status",
+         "sendHeaders": true,
+         "headerParameters": {
+           "parameters": [
+             {
+               "name": "Authorization",
+-              "value": "Bearer {{ $('Setup Configuration').item.json.api_token }}"
++              "value": "=Bearer {{ $env.PIPELINE_TOKEN }}"
+             },
+             {
+-              "name": "Content-Type",
++              "name": "Accept",
+               "value": "application/json"
+             }
+           ]
+         },
+         "sendBody": true,
+-        "bodyParameters": {
+-          "parameters": [
+-            {
+-              "name": "topic",
+-              "value": "{{ $('Setup Configuration').item.json.topic }}"
+-            },
+-            {
+-              "name": "user_id",
+-              "value": "{{ $('Setup Configuration').item.json.user_id }}"
+-            }
+-          ]
++        "specifyBody": "json",
++        "jsonBody": "={ \"status\": \"fetching_visuals\" }",
++        "options": {
++          "timeout": 30000
+         }
+       },
+-      "id": "fetch-media",
+-      "name": "Fetch Media via Laravel",
++      "name": "Status: Fetching Visuals",
+       "type": "n8n-nodes-base.httpRequest",
+-      "typeVersion": 4.1,
+-      "position": [1340, 300]
++      "typeVersion": 4.2,
++      "position": [
++        660,
++        300
++      ]
+     },
+     {
+       "parameters": {
+-        "url": "http://app:8000/api/videos/{{ $('Setup Configuration').item.json.video_id }}/status",
++        "method": "POST",
++        "url": "={{ $env.LARAVEL_URL }}/api/videos/{{ $('Start Video Generation').item.json.body.video_id }}/fetch-media",
+         "sendHeaders": true,
+         "headerParameters": {
+           "parameters": [
+             {
+               "name": "Authorization",
+-              "value": "Bearer {{ $('Setup Configuration').item.json.api_token }}"
++              "value": "=Bearer {{ $env.PIPELINE_TOKEN }}"
+             },
+             {
+-              "name": "Content-Type",
++              "name": "Accept",
+               "value": "application/json"
+             }
+           ]
+         },
+         "sendBody": true,
+-        "bodyParameters": {
+-          "parameters": [
+-            {
+-              "name": "status",
+-              "value": "creating_voiceover"
+-            },
+-            {
+-              "name": "progress",
+-              "value": 50
+-            }
+-          ]
++        "specifyBody": "json",
++        "jsonBody": "={}",
++        "options": {
++          "timeout": 120000
+         }
+       },
+-      "id": "update-status-voice",
+-      "name": "Update Status: Creating Voiceover",
++      "name": "Fetch Images (Wikimedia Commons)",
+       "type": "n8n-nodes-base.httpRequest",
+-      "typeVersion": 4.1,
+-      "position": [1560, 300]
++      "typeVersion": 4.2,
++      "position": [
++        880,
++        300
++      ]
+     },
+     {
+       "parameters": {
+-        "command": "python3",
+-        "parameters": "/app/scripts/gtts_client.py \"{{ $('Generate Script via Laravel').item.json.script }}\" \"/tmp/voiceover_{{ $('Setup Configuration').item.json.video_id }}.mp3\" \"en\" \"false\""
++        "command": "=cd \"{{ $env.PIPELINE_SCRIPTS }}\" && python3 voiceover.py {{ $('Start Video Generation').item.json.body.video_id }} {{ $('Start Video Generation').item.json.body.voice || 'female' }}"
+       },
+-      "id": "create-voiceover",
+-      "name": "Create Voiceover with gTTS",
++      "name": "Voiceover (Kokoro)",
+       "type": "n8n-nodes-base.executeCommand",
+       "typeVersion": 1,
+-      "position": [1780, 300]
+-    },
+-    {
+-      "parameters": {
+-        "url": "http://app:8000/api/videos/{{ $('Setup Configuration').item.json.video_id }}/status",
+-        "sendHeaders": true,
+-        "headerParameters": {
+-          "parameters": [
+-            {
+-              "name": "Authorization",
+-              "value": "Bearer {{ $('Setup Configuration').item.json.api_token }}"
+-            },
+-            {
+-              "name": "Content-Type",
+-              "value": "application/json"
+-            }
+-          ]
+-        },
+-        "sendBody": true,
+-        "bodyParameters": {
+-          "parameters": [
+-            {
+-              "name": "status",
+-              "value": "assembling_video"
+-            },
+-            {
+-              "name": "progress",
+-              "value": 70
+-            }
+-          ]
+-        }
+-      },
+-      "id": "update-status-assembly",
+-      "name": "Update Status: Assembling Video",
+-      "type": "n8n-nodes-base.httpRequest",
+-      "typeVersion": 4.1,
+-      "position": [2000, 300]
+-    },
+-    {
+-      "parameters": {
+-        "jsCode": "// Prepare data for video assembly\nconst videoId = $('Setup Configuration').item.json.video_id;\nconst mediaList = $('Fetch Media via Laravel').item.json.media_list || [];\n\n// Create assembly data\nconst assemblyData = {\n  video_id: videoId,\n  media_list: mediaList,\n  voiceover_path: `/tmp/voiceover_${videoId}.mp3`\n};\n\nreturn {\n  json: {\n    assembly_data: JSON.stringify(assemblyData),\n    video_id: videoId\n  }\n};"
+-      },
+-      "id": "prepare-assembly",
+-      "name": "Prepare Video Assembly Data",
+-      "type": "n8n-nodes-base.code",
+-      "typeVersion": 2,
+-      "position": [2220, 300]
++      "position": [
++        1100,
++        300
++      ]
+     },
+     {
+       "parameters": {
+-        "command": "python3",
+-        "parameters": "/app/scripts/create_video.py '{{ $json.assembly_data }}'"
++        "command": "=cd \"{{ $env.PIPELINE_SCRIPTS }}\" && python3 assemble.py {{ $('Start Video Generation').item.json.body.video_id }}"
+       },
+-      "id": "assemble-video",
+-      "name": "Assemble Final Video",
++      "name": "Assemble Video (FFmpeg)",
+       "type": "n8n-nodes-base.executeCommand",
+       "typeVersion": 1,
+-      "position": [2440, 300]
+-    },
+-    {
+-      "parameters": {
+-        "conditions": {
+-          "options": {
+-            "caseSensitive": true,
+-            "leftValue": "",
+-            "typeValidation": "strict"
+-          },
+-          "conditions": [
+-            {
+-              "leftValue": "={{ $('Setup Configuration').item.json.youtube_access_token }}",
+-              "rightValue": "",
+-              "operator": {
+-                "type": "string",
+-                "operation": "notEmpty"
+-              }
+-            }
+-          ],
+-          "combinator": "and"
+-        },
+-        "options": {}
+-      },
+-      "id": "check-youtube-auth",
+-      "name": "Check YouTube Auth",
+-      "type": "n8n-nodes-base.if",
+-      "typeVersion": 2,
+-      "position": [2660, 300]
+-    },
+-    {
+-      "parameters": {
+-        "url": "http://app:8000/api/videos/{{ $('Setup Configuration').item.json.video_id }}/status",
+-        "sendHeaders": true,
+-        "headerParameters": {
+-          "parameters": [
+-            {
+-              "name": "Authorization",
+-              "value": "Bearer {{ $('Setup Configuration').item.json.api_token }}"
+-            },
+-            {
+-              "name": "Content-Type",
+-              "value": "application/json"
+-            }
+-          ]
+-        },
+-        "sendBody": true,
+-        "bodyParameters": {
+-          "parameters": [
+-            {
+-              "name": "status",
+-              "value": "uploading_youtube"
+-            },
+-            {
+-              "name": "progress",
+-              "value": 90
+-            }
+-          ]
+-        }
+-      },
+-      "id": "update-status-upload",
+-      "name": "Update Status: Uploading",
+-      "type": "n8n-nodes-base.httpRequest",
+-      "typeVersion": 4.1,
+-      "position": [2880, 200]
+-    },
+-    {
+-      "parameters": {
+-        "url": "https://www.googleapis.com/upload/youtube/v3/videos?part=snippet,status&uploadType=resumable",
+-        "sendHeaders": true,
+-        "headerParameters": {
+-          "parameters": [
+-            {
+-              "name": "Authorization",
+-              "value": "Bearer {{ $('Setup Configuration').item.json.youtube_access_token }}"
+-            },
+-            {
+-              "name": "Content-Type",
+-              "value": "application/json"
+-            }
+-          ]
+-        },
+-        "sendBody": true,
+-        "bodyParameters": {
+-          "parameters": [
+-            {
+-              "name": "snippet",
+-              "value": {
+-                "title": "{{ $('Setup Configuration').item.json.topic }} - AI Generated Video",
+-                "description": "This video was automatically generated using AI.\\n\\nScript generated by Google Gemini AI\\nMedia from Pixabay and Unsplash\\nVoiceover by Google Text-to-Speech\\n\\n#AI #{{ $('Setup Configuration').item.json.topic.replace(' ', '') }} #AutoGenerated",
+-                "tags": ["AI", "{{ $('Setup Configuration').item.json.topic }}", "Automated", "Technology"],
+-                "categoryId": "28"
+-              }
+-            },
+-            {
+-              "name": "status",
+-              "value": {
+-                "privacyStatus": "public"
+-              }
+-            }
+-          ]
+-        }
+-      },
+-      "id": "upload-youtube",
+-      "name": "Upload to YouTube",
+-      "type": "n8n-nodes-base.httpRequest",
+-      "typeVersion": 4.1,
+-      "position": [3100, 200]
+-    },
+-    {
+-      "parameters": {
+-        "url": "http://app:8000/api/videos/{{ $('Setup Configuration').item.json.video_id }}/youtube-uploaded",
+-        "sendHeaders": true,
+-        "headerParameters": {
+-          "parameters": [
+-            {
+-              "name": "Authorization",
+-              "value": "Bearer {{ $('Setup Configuration').item.json.api_token }}"
+-            },
+-            {
+-              "name": "Content-Type",
+-              "value": "application/json"
+-            }
+-          ]
+-        },
+-        "sendBody": true,
+-        "bodyParameters": {
+-          "parameters": [
+-            {
+-              "name": "youtube_video_id",
+-              "value": "={{ $json.id }}"
+-            },
+-            {
+-              "name": "youtube_url",
+-              "value": "=https://www.youtube.com/watch?v={{ $json.id }}"
+-            },
+-            {
+-              "name": "status",
+-              "value": "completed"
+-            },
+-            {
+-              "name": "progress",
+-              "value": 100
+-            }
+-          ]
+-        }
+-      },
+-      "id": "update-youtube-success",
+-      "name": "Update YouTube Success",
+-      "type": "n8n-nodes-base.httpRequest",
+-      "typeVersion": 4.1,
+-      "position": [3320, 200]
+-    },
+-    {
+-      "parameters": {
+-        "url": "http://app:8000/api/videos/{{ $('Setup Configuration').item.json.video_id }}/status",
+-        "sendHeaders": true,
+-        "headerParameters": {
+-          "parameters": [
+-            {
+-              "name": "Authorization",
+-              "value": "Bearer {{ $('Setup Configuration').item.json.api_token }}"
+-            },
+-            {
+-              "name": "Content-Type",
+-              "value": "application/json"
+-            }
+-          ]
+-        },
+-        "sendBody": true,
+-        "bodyParameters": {
+-          "parameters": [
+-            {
+-              "name": "status",
+-              "value": "completed"
+-            },
+-            {
+-              "name": "progress",
+-              "value": 100
+-            },
+-            {
+-              "name": "file_path",
+-              "value": "/tmp/final_video_{{ $('Setup Configuration').item.json.video_id }}.mp4"
+-            }
+-          ]
+-        }
+-      },
+-      "id": "update-completed",
+-      "name": "Update Status: Completed",
+-      "type": "n8n-nodes-base.httpRequest",
+-      "typeVersion": 4.1,
+-      "position": [2880, 400]
+-    },
+-    {
+-      "parameters": {
+-        "respondWith": "json",
+-        "responseBody": "={{ \n  $('Check YouTube Auth').item.json && $('Upload to YouTube') ? \n  {\n    \"success\": true,\n    \"message\": \"Video generated and uploaded to YouTube successfully!\",\n    \"video_id\": $('Setup Configuration').item.json.video_id,\n    \"youtube_url\": \"https://www.youtube.com/watch?v=\" + $('Upload to YouTube').item.json.id,\n    \"local_path\": \"/tmp/final_video_\" + $('Setup Configuration').item.json.video_id + \".mp4\"\n  } : \n  {\n    \"success\": true,\n    \"message\": \"Video generated successfully! (No YouTube upload - missing auth)\",\n    \"video_id\": $('Setup Configuration').item.json.video_id,\n    \"local_path\": \"/tmp/final_video_\" + $('Setup Configuration').item.json.video_id + \".mp4\",\n    \"note\": \"Provide youtube_access_token to enable YouTube upload\"\n  }\n}}"
+-      },
+-      "id": "final-response",
+-      "name": "Final Response",
+-      "type": "n8n-nodes-base.respondToWebhook",
+-      "typeVersion": 1,
+-      "position": [3540, 300]
++      "position": [
++        1320,
++        300
++      ]
+     }
+   ],
+   "connections": {
+@@ -495,179 +175,62 @@
+       "main": [
+         [
+           {
+-            "node": "Setup Configuration",
+-            "type": "main",
+-            "index": 0
+-          }
+-        ]
+-      ]
+-    },
+-    "Setup Configuration": {
+-      "main": [
+-        [
+-          {
+-            "node": "Update Status: Generating Script",
+-            "type": "main",
+-            "index": 0
+-          }
+-        ]
+-      ]
+-    },
+-    "Update Status: Generating Script": {
+-      "main": [
+-        [
+-          {
+-            "node": "Generate Script via Laravel",
++            "node": "Status: Generating Script",
+             "type": "main",
+             "index": 0
+           }
+         ]
+       ]
+     },
+-    "Generate Script via Laravel": {
++    "Status: Generating Script": {
+       "main": [
+         [
+           {
+-            "node": "Update Status: Fetching Media",
+-            "type": "main",
+-            "index": 0
+-          }
+-        ]
+-      ]
+-    },
+-    "Update Status: Fetching Media": {
+-      "main": [
+-        [
+-          {
+-            "node": "Fetch Media via Laravel",
+-            "type": "main",
+-            "index": 0
+-          }
+-        ]
+-      ]
+-    },
+-    "Fetch Media via Laravel": {
+-      "main": [
+-        [
+-          {
+-            "node": "Update Status: Creating Voiceover",
+-            "type": "main",
+-            "index": 0
+-          }
+-        ]
+-      ]
+-    },
+-    "Update Status: Creating Voiceover": {
+-      "main": [
+-        [
+-          {
+-            "node": "Create Voiceover with gTTS",
+-            "type": "main",
+-            "index": 0
+-          }
+-        ]
+-      ]
+-    },
+-    "Create Voiceover with gTTS": {
+-      "main": [
+-        [
+-          {
+-            "node": "Update Status: Assembling Video",
+-            "type": "main",
+-            "index": 0
+-          }
+-        ]
+-      ]
+-    },
+-    "Update Status: Assembling Video": {
+-      "main": [
+-        [
+-          {
+-            "node": "Prepare Video Assembly Data",
+-            "type": "main",
+-            "index": 0
+-          }
+-        ]
+-      ]
+-    },
+-    "Prepare Video Assembly Data": {
+-      "main": [
+-        [
+-          {
+-            "node": "Assemble Final Video",
+-            "type": "main",
+-            "index": 0
+-          }
+-        ]
+-      ]
+-    },
+-    "Assemble Final Video": {
+-      "main": [
+-        [
+-          {
+-            "node": "Check YouTube Auth",
+-            "type": "main",
+-            "index": 0
+-          }
+-        ]
+-      ]
+-    },
+-    "Check YouTube Auth": {
+-      "main": [
+-        [
+-          {
+-            "node": "Update Status: Uploading",
+-            "type": "main",
+-            "index": 0
+-          }
+-        ],
+-        [
+-          {
+-            "node": "Update Status: Completed",
++            "node": "Generate Script (Gemini)",
+             "type": "main",
+             "index": 0
+           }
+         ]
+       ]
+     },
+-    "Update Status: Uploading": {
++    "Generate Script (Gemini)": {
+       "main": [
+         [
+           {
+-            "node": "Upload to YouTube",
++            "node": "Status: Fetching Visuals",
+             "type": "main",
+             "index": 0
+           }
+         ]
+       ]
+     },
+-    "Upload to YouTube": {
++    "Status: Fetching Visuals": {
+       "main": [
+         [
+           {
+-            "node": "Update YouTube Success",
++            "node": "Fetch Images (Wikimedia Commons)",
+             "type": "main",
+             "index": 0
+           }
+         ]
+       ]
+     },
+-    "Update YouTube Success": {
++    "Fetch Images (Wikimedia Commons)": {
+       "main": [
+         [
+           {
+-            "node": "Final Response",
++            "node": "Voiceover (Kokoro)",
+             "type": "main",
+             "index": 0
+           }
+         ]
+       ]
+     },
+-    "Update Status: Completed": {
++    "Voiceover (Kokoro)": {
+       "main": [
+         [
+           {
+-            "node": "Final Response",
++            "node": "Assemble Video (FFmpeg)",
+             "type": "main",
+             "index": 0
+           }
+@@ -675,11 +238,10 @@
+       ]
+     }
+   },
+-  "active": true,
++  "active": false,
+   "settings": {
+-    "timezone": "UTC"
++    "executionOrder": "v1"
+   },
+-  "createdAt": "2025-01-01T00:00:00.000Z",
+-  "updatedAt": "2025-01-01T00:00:00.000Z",
+-  "id": "complete-workflow"
+-}
++  "id": "vgCompleteVideo01",
++  "versionId": "c31f9092-49d0-5ecb-8862-6accd8c7c1b8"
++}
+\ No newline at end of file
+diff --git a/public/info.php b/public/info.php
+deleted file mode 100644
+index 61ace19..0000000
+--- a/public/info.php
++++ /dev/null
+@@ -1,2 +0,0 @@
+-<?php
+-phpinfo();
+diff --git a/resources/js/Pages/Videos/Create.vue b/resources/js/Pages/Videos/Create.vue
+index 82929a1..0d3f0e4 100644
+--- a/resources/js/Pages/Videos/Create.vue
++++ b/resources/js/Pages/Videos/Create.vue
+@@ -284,7 +284,7 @@
+ </template>
+ 
+ <script setup>
+-import { ref } from 'vue'
++import { ref, computed } from 'vue'
+ import { useForm, Link } from '@inertiajs/vue3'
+ import AuthenticatedLayout from '@/Layouts/AuthenticatedLayout.vue'
+ 
+@@ -297,7 +297,7 @@ const props = defineProps({
+ 
+ const showAdvanced = ref(false)
+ 
+-const { data: form, post, processing, errors } = useForm({
++const form = useForm({
+   topic: '',
+   title: '',
+   description: '',
+@@ -310,7 +310,10 @@ const { data: form, post, processing, errors } = useForm({
+   keywords: ''
+ })
+ 
++const errors = computed(() => form.errors)
++const processing = computed(() => form.processing)
++
+ const submit = () => {
+-  post(route('videos.store'))
++  form.post(route('videos.store'))
+ }
+ </script>
+diff --git a/routes/api.php b/routes/api.php
+index 0d4a6b2..10f4cdd 100644
+--- a/routes/api.php
++++ b/routes/api.php
+@@ -1,31 +1,14 @@
+ <?php
+ 
+ use App\Http\Controllers\Api\N8nController;
+-use Illuminate\Http\Request;
+ use Illuminate\Support\Facades\Route;
+ 
+ /*
+-|--------------------------------------------------------------------------
+-| API Routes
+-|--------------------------------------------------------------------------
++| n8n pipeline callbacks. Every route needs "Authorization: Bearer <PIPELINE_TOKEN>".
+ */
+-
+-Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
+-    return $request->user();
+-});
+-
+-// n8n Integration Routes
+-Route::prefix('videos')->group(function () {
++Route::middleware('pipeline')->prefix('videos')->group(function () {
+     Route::get('{video}/details', [N8nController::class, 'getVideoDetails']);
+     Route::post('{video}/status', [N8nController::class, 'updateVideoStatus']);
+     Route::post('{video}/generate-script', [N8nController::class, 'generateScript']);
+     Route::post('{video}/fetch-media', [N8nController::class, 'fetchMedia']);
+-    Route::post('{video}/upload-youtube', [N8nController::class, 'uploadToYoutube']);
+-    Route::post('{video}/youtube-uploaded', [N8nController::class, 'markAsUploaded']);
+ });
+-
+-Route::prefix('autopilot')->group(function () {
+-    Route::get('topics', [N8nController::class, 'getScheduledTopics']);
+-});
+-
+-Route::post('video-requests', [N8nController::class, 'createVideoRequest']);
+diff --git a/scripts/assemble.py b/scripts/assemble.py
+new file mode 100644
+index 0000000..8b27dff
+--- /dev/null
++++ b/scripts/assemble.py
+@@ -0,0 +1,171 @@
++#!/usr/bin/env python3
++"""Assembly step: one Wikimedia Commons image per scene with a slow Ken Burns move, burned-in
++subtitles timed to the voice, a closing image-credits card (CC licences require attribution),
++loudness -14 LUFS. 1920x1080, 30 fps, H.264.
++Usage: assemble.py VIDEO_ID
++"""
++import json, os, shutil, subprocess, sys, textwrap, time, urllib.request
++from PIL import Image, ImageDraw, ImageFont, ImageFilter
++from pipeline_common import video, status, workdir, fail, OUT
++
++W, H, FPS = 1920, 1080, 30
++FONT = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
++UA = "VideoGenius/1.0 (self-hosted video generator)"
++
++
++def run(cmd):
++    p = subprocess.run(cmd, capture_output=True, text=True)
++    if p.returncode:
++        raise RuntimeError(p.stderr[-800:])
++
++
++def font(size):
++    try:
++        return ImageFont.truetype(FONT, size)
++    except OSError:
++        return ImageFont.load_default()
++
++
++def fit_cover(img):
++    """Blurred fill + the whole photo on top, so nothing important is cropped."""
++    img = img.convert("RGB")
++    bg = img.copy(); bg_ratio = max(W / bg.width, H / bg.height)
++    bg = bg.resize((int(bg.width * bg_ratio) + 1, int(bg.height * bg_ratio) + 1)).filter(ImageFilter.GaussianBlur(30))
++    bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H))
++    r = min(W / img.width, H / img.height)
++    if r > 0.85:  # close to full frame: just cover
++        r = max(W / img.width, H / img.height)
++        im = img.resize((int(img.width * r) + 1, int(img.height * r) + 1))
++        return im.crop(((im.width - W) // 2, (im.height - H) // 2, (im.width - W) // 2 + W, (im.height - H) // 2 + H))
++    im = img.resize((int(img.width * r), int(img.height * r)))
++    bg.paste(im, ((W - im.width) // 2, (H - im.height) // 2))
++    return bg
++
++
++def placeholder(text):
++    im = Image.new("RGB", (W, H), (24, 20, 48)); d = ImageDraw.Draw(im)
++    lines = textwrap.wrap(text, 28)[:4]; f = font(84)
++    y = H // 2 - len(lines) * 50
++    for ln in lines:
++        w = d.textlength(ln, font=f); d.text(((W - w) / 2, y), ln, font=f, fill="white"); y += 100
++    return im
++
++
++def credits_card(media, title):
++    im = Image.new("RGB", (W, H), (16, 14, 30)); d = ImageDraw.Draw(im)
++    d.text((120, 90), "Image credits (Wikimedia Commons)", font=font(56), fill=(255, 210, 63))
++    y = 200; f = font(30)
++    seen = set()
++    for m in media:
++        if not m.get("url") or m["url"] in seen:
++            continue
++        seen.add(m["url"])
++        name = os.path.basename(m.get("source") or m["url"]).replace("File:", "").replace("_", " ")[:70]
++        line = f"{name} - {m.get('artist') or 'unknown author'} - {m.get('license') or 'see source'}"
++        for ln in textwrap.wrap(line, 95)[:2]:
++            d.text((120, y), ln, font=f, fill=(230, 230, 240)); y += 42
++        y += 10
++        if y > H - 120:
++            break
++    return im
++
++
++def download(url, path, tries=4):
++    """Wikimedia throttles bursts (HTTP 429), so back off and retry."""
++    for k in range(tries):
++        try:
++            req = urllib.request.Request(url, headers={"User-Agent": UA})
++            with urllib.request.urlopen(req, timeout=60) as r, open(path, "wb") as f:
++                shutil.copyfileobj(r, f)
++            return
++        except Exception as e:
++            err = e
++            time.sleep(2 + 3 * k)
++    raise err
++
++
++def ass_time(t):
++    h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
++    return f"{h}:{m:02d}:{s:05.2f}"
++
++
++def main():
++    vid = int(sys.argv[1])
++    v = video(vid)
++    d = workdir(vid)
++    timing = json.load(open(os.path.join(d, "timing.json")))
++    media = v.get("pexels_videos") or []
++    scenes = v.get("scenes") or []
++    status(vid, "assembling_video")
++
++    # scene windows from the voice timing
++    total = timing[-1]["end"] + 0.8
++    starts = {}
++    for t in timing:
++        starts.setdefault(t["scene"], t["start"])
++    order = sorted(starts)
++    windows = []
++    for i, s in enumerate(order):
++        a = 0.0 if i == 0 else starts[s] - 0.15
++        b = total if i == len(order) - 1 else starts[order[i + 1]] - 0.15
++        windows.append((s, a, b))
++
++    # one still per scene
++    stills = []
++    for s, a, b in windows:
++        m = next((x for x in media if x.get("scene") == s), {})
++        path = os.path.join(d, f"scene_{s:02d}.jpg")
++        try:
++            if not m.get("url"):
++                raise ValueError("no image")
++            raw = os.path.join(d, f"raw_{s:02d}")
++            download(m["url"], raw)
++            fit_cover(Image.open(raw)).save(path, quality=92)
++        except Exception:
++            placeholder(scenes[s]["image_query"] if s < len(scenes) else v["topic"]).save(path, quality=92)
++        stills.append((path, b - a))
++    cred = os.path.join(d, "credits.jpg"); credits_card(media, v.get("title") or v["topic"]).save(cred, quality=92)
++
++    # Ken Burns clip per scene (alternating zoom in / out), then concat
++    clips = []
++    for i, (path, dur) in enumerate(stills + [(cred, 4.0)]):
++        n = max(1, int(round(dur * FPS)))
++        z = "min(1.0+0.08*on/{n},1.08)".format(n=n) if i % 2 == 0 else "max(1.08-0.08*on/{n},1.0)".format(n=n)
++        if path == cred:
++            z = "1.0"
++        clip = os.path.join(d, f"clip_{i:02d}.mp4")
++        run(["ffmpeg", "-y", "-loop", "1", "-i", path, "-vf",
++             f"scale={W*2}:{H*2},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s={W}x{H}:fps={FPS},format=yuv420p",
++             "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", clip])
++        clips.append(clip)
++    lst = os.path.join(d, "clips.txt")
++    open(lst, "w").write("".join(f"file '{c}'\n" for c in clips))
++
++    # subtitles (ASS) timed per sentence
++    ass = os.path.join(d, "subs.ass")
++    with open(ass, "w") as f:
++        f.write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1920\nPlayResY: 1080\n\n[V4+ Styles]\n"
++                "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV\n"
++                "Style: Default,Inter,54,&H00FFFFFF,&H00000000,&H80000000,1,1,4,1,2,160,160,70\n\n"
++                "[Events]\nFormat: Layer, Start, End, Style, Text\n")
++        for t in timing:
++            txt = "\\N".join(textwrap.wrap(t["text"], 52)[:3])
++            f.write(f"Dialogue: 0,{ass_time(t['start'])},{ass_time(t['end'] + 0.15)},Default,{txt}\n")
++
++    os.makedirs(OUT, exist_ok=True)
++    final = os.path.join(OUT, f"video_{vid}.mp4")
++    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-i", os.path.join(d, "voice.wav"),
++         "-vf", f"subtitles={ass}", "-af", "apad,loudnorm=I=-14:TP=-1.5:LRA=11",
++         "-map", "0:v", "-map", "1:a", "-shortest", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
++         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", final])
++    status(vid, "ready", final_video_path=final, duration_seconds=int(round(total + 4)))
++    print(json.dumps({"ok": True, "file": final}))
++
++
++if __name__ == "__main__":
++    try:
++        main()
++    except SystemExit:
++        raise
++    except Exception as e:
++        fail(int(sys.argv[1]), f"Assembly: {e}")
+diff --git a/scripts/pipeline_common.py b/scripts/pipeline_common.py
+new file mode 100644
+index 0000000..8924a2d
+--- /dev/null
++++ b/scripts/pipeline_common.py
+@@ -0,0 +1,46 @@
++"""Shared helpers for the n8n pipeline scripts.
++
++Env (inherited from the n8n process):
++  LARAVEL_URL     e.g. http://127.0.0.1:8000
++  PIPELINE_TOKEN  same value as PIPELINE_TOKEN in Laravel's .env
++  PIPELINE_WORK   working dir for per-video files (default: <repo>/storage/app/pipeline)
++  PIPELINE_OUT    where finished MP4s go (default: <repo>/storage/app/public/videos)
++"""
++import json, os, urllib.request
++
++REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
++LARAVEL = os.environ.get("LARAVEL_URL", "http://127.0.0.1:8000").rstrip("/")
++TOKEN = os.environ.get("PIPELINE_TOKEN", "")
++WORK = os.environ.get("PIPELINE_WORK", os.path.join(REPO, "storage/app/pipeline"))
++OUT = os.environ.get("PIPELINE_OUT", os.path.join(REPO, "storage/app/public/videos"))
++
++
++def api(method, path, body=None):
++    req = urllib.request.Request(
++        f"{LARAVEL}/api/videos/{path}", method=method,
++        data=json.dumps(body).encode() if body is not None else None,
++        headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json", "Accept": "application/json"},
++    )
++    with urllib.request.urlopen(req, timeout=60) as r:
++        return json.loads(r.read())
++
++
++def video(video_id):
++    return api("GET", f"{video_id}/details")["video"]
++
++
++def status(video_id, status, **extra):
++    return api("POST", f"{video_id}/status", {"status": status, **extra})
++
++
++def workdir(video_id):
++    d = os.path.join(WORK, str(video_id))
++    os.makedirs(d, exist_ok=True)
++    return d
++
++
++def fail(video_id, msg):
++    try:
++        status(video_id, "failed", failure_reason=msg[:1900])
++    finally:
++        raise SystemExit(msg)
+diff --git a/scripts/voiceover.py b/scripts/voiceover.py
+new file mode 100644
+index 0000000..e9c76c0
+--- /dev/null
++++ b/scripts/voiceover.py
+@@ -0,0 +1,56 @@
++#!/usr/bin/env python3
++"""Voiceover step: Kokoro TTS (free, offline), one sentence at a time so subtitles can be timed.
++Usage: voiceover.py VIDEO_ID [female|male]
++Writes <work>/voice.wav and <work>/timing.json  [{scene, text, start, end}]
++"""
++import json, os, re, sys
++import numpy as np, soundfile as sf
++from pipeline_common import video, status, workdir, fail
++
++VOICES = {"female": "af_heart", "male": "am_michael"}
++KOKORO = os.environ.get("KOKORO_DIR", os.path.expanduser("~/.entire-history-studio/kokoro"))
++SR = 24000
++
++
++def sentences(text):
++    parts = re.split(r"(?<=[.!?])\s+", text.strip())
++    return [p.strip() for p in parts if p.strip()]
++
++
++def main():
++    vid = int(sys.argv[1])
++    voice = VOICES.get(sys.argv[2] if len(sys.argv) > 2 else "female", "af_heart")
++    v = video(vid)
++    scenes = v.get("scenes") or []
++    if not scenes:
++        fail(vid, "Voiceover: no scenes in the script")
++    status(vid, "generating_voiceover")
++    try:
++        from kokoro_onnx import Kokoro
++        k = Kokoro(os.path.join(KOKORO, "kokoro-v1.0.onnx"), os.path.join(KOKORO, "voices-v1.0.bin"))
++    except Exception as e:
++        fail(vid, f"Voiceover: Kokoro not available ({e})")
++
++    out, timing, t = [], [], 0.0
++    lead = np.zeros(int(0.4 * SR), np.float32)
++    out.append(lead); t += len(lead) / SR
++    for si, sc in enumerate(scenes):
++        for s in sentences(sc["narration"]):
++            audio, sr = k.create(s, voice=voice, speed=1.0, lang="en-us")
++            audio = audio.astype(np.float32)
++            timing.append({"scene": si, "text": s, "start": round(t, 3), "end": round(t + len(audio) / SR, 3)})
++            gap = np.zeros(int(0.25 * SR), np.float32)
++            out += [audio, gap]; t += (len(audio) + len(gap)) / SR
++        pause = np.zeros(int(0.35 * SR), np.float32)
++        out.append(pause); t += len(pause) / SR
++    wav = np.concatenate(out)
++    wav = wav / max(1e-6, np.abs(wav).max()) * 0.9
++    d = workdir(vid)
++    sf.write(os.path.join(d, "voice.wav"), wav, SR)
++    json.dump(timing, open(os.path.join(d, "timing.json"), "w"), indent=1)
++    status(vid, "generating_voiceover", voiceover_file_path=os.path.join(d, "voice.wav"), duration_seconds=int(round(t)))
++    print(json.dumps({"ok": True, "seconds": round(t, 1), "sentences": len(timing)}))
++
++
++if __name__ == "__main__":
++    main()
