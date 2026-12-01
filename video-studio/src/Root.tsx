@@ -1,3 +1,5 @@
+import { PhNews24, PH24_FPS, PH24_FRAMES } from "./ph24/PhNews24";
+import { AgentExplainer, AG_FPS, AG_FRAMES } from "./agents/AgentExplainer";
 import { FiestaMap, FIESTA_FPS, FIESTA_FRAMES } from "./fiesta/FiestaMap";
 import { CountrySurvival, COUNTRY_FPS, COUNTRY_FRAMES } from "./countries/CountrySurvival";
 import { Composition } from "remotion";
@@ -90,6 +92,8 @@ export const RemotionRoot: React.FC = () => {
       />
       <Composition id="CountrySurvival" component={CountrySurvival} durationInFrames={COUNTRY_FRAMES} fps={COUNTRY_FPS} width={1080} height={1920} />
       <Composition id="FiestaMap" component={FiestaMap} durationInFrames={FIESTA_FRAMES} fps={FIESTA_FPS} width={1080} height={1920} />
+      <Composition id="AgentExplainer" component={AgentExplainer} durationInFrames={AG_FRAMES} fps={AG_FPS} width={1080} height={1920} />
+      <Composition id="PhNews24" component={PhNews24} durationInFrames={PH24_FRAMES} fps={PH24_FPS} width={1080} height={1920} />
     </>
   );
 };

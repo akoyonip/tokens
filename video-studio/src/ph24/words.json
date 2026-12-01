@@ -1,0 +1,1418 @@
+[
+{
+"line": "intro",
+"word": "What",
+"start": 0.25,
+"end": 0.39
+},
+{
+"line": "intro",
+"word": "happened",
+"start": 0.39,
+"end": 0.71
+},
+{
+"line": "intro",
+"word": "in",
+"start": 0.71,
+"end": 0.89
+},
+{
+"line": "intro",
+"word": "the",
+"start": 0.89,
+"end": 0.99
+},
+{
+"line": "intro",
+"word": "Philippines",
+"start": 0.99,
+"end": 1.39
+},
+{
+"line": "intro",
+"word": "in",
+"start": 1.39,
+"end": 1.73
+},
+{
+"line": "intro",
+"word": "the",
+"start": 1.73,
+"end": 1.83
+},
+{
+"line": "intro",
+"word": "last",
+"start": 1.83,
+"end": 2.09
+},
+{
+"line": "intro",
+"word": "twenty",
+"start": 2.09,
+"end": 2.39
+},
+{
+"line": "intro",
+"word": "four",
+"start": 2.39,
+"end": 2.61
+},
+{
+"line": "intro",
+"word": "hours.",
+"start": 2.61,
+"end": 3.37
+},
+{
+"line": "icc",
+"word": "Rodrigo",
+"start": 3.69,
+"end": 4.25
+},
+{
+"line": "icc",
+"word": "Duterte",
+"start": 4.25,
+"end": 4.59
+},
+{
+"line": "icc",
+"word": "pleaded",
+"start": 4.59,
+"end": 5.05
+},
+{
+"line": "icc",
+"word": "not",
+"start": 5.05,
+"end": 5.33
+},
+{
+"line": "icc",
+"word": "guilty",
+"start": 5.33,
+"end": 5.73
+},
+{
+"line": "icc",
+"word": "as",
+"start": 5.73,
+"end": 6.35
+},
+{
+"line": "icc",
+"word": "his",
+"start": 6.35,
+"end": 6.47
+},
+{
+"line": "icc",
+"word": "ICC",
+"start": 6.47,
+"end": 6.99
+},
+{
+"line": "icc",
+"word": "trial",
+"start": 6.99,
+"end": 7.49
+},
+{
+"line": "icc",
+"word": "opened.",
+"start": 7.49,
+"end": 8.23
+},
+{
+"line": "amihan",
+"word": "Up",
+"start": 8.373,
+"end": 8.553
+},
+{
+"line": "amihan",
+"word": "north,",
+"start": 8.553,
+"end": 9.013
+},
+{
+"line": "amihan",
+"word": "the",
+"start": 9.013,
+"end": 9.133
+},
+{
+"line": "amihan",
+"word": "amihan",
+"start": 9.133,
+"end": 9.653
+},
+{
+"line": "amihan",
+"word": "brings",
+"start": 9.653,
+"end": 9.973
+},
+{
+"line": "amihan",
+"word": "rain",
+"start": 9.973,
+"end": 10.233
+},
+{
+"line": "amihan",
+"word": "to",
+"start": 10.233,
+"end": 10.413
+},
+{
+"line": "amihan",
+"word": "Batanes,",
+"start": 10.413,
+"end": 11.433
+},
+{
+"line": "amihan",
+"word": "Cagayan",
+"start": 11.433,
+"end": 12.333
+},
+{
+"line": "amihan",
+"word": "and",
+"start": 12.333,
+"end": 12.393
+},
+{
+"line": "amihan",
+"word": "Isabela.",
+"start": 12.393,
+"end": 13.193
+},
+{
+"line": "pangasinan",
+"word": "A",
+"start": 13.334,
+"end": 13.538
+},
+{
+"line": "pangasinan",
+"word": "Pangasinan",
+"start": 13.538,
+"end": 14.474
+},
+{
+"line": "pangasinan",
+"word": "university",
+"start": 14.474,
+"end": 15.494
+},
+{
+"line": "pangasinan",
+"word": "opened",
+"start": 15.494,
+"end": 15.854
+},
+{
+"line": "pangasinan",
+"word": "four",
+"start": 15.854,
+"end": 16.274
+},
+{
+"line": "pangasinan",
+"word": "centers",
+"start": 16.274,
+"end": 16.654
+},
+{
+"line": "pangasinan",
+"word": "to",
+"start": 16.654,
+"end": 16.954
+},
+{
+"line": "pangasinan",
+"word": "preserve",
+"start": 16.954,
+"end": 17.354
+},
+{
+"line": "pangasinan",
+"word": "local",
+"start": 17.354,
+"end": 17.654
+},
+{
+"line": "pangasinan",
+"word": "languages.",
+"start": 17.654,
+"end": 18.534
+},
+{
+"line": "clark",
+"word": "Activists",
+"start": 18.675,
+"end": 19.235
+},
+{
+"line": "clark",
+"word": "slammed",
+"start": 19.235,
+"end": 19.615
+},
+{
+"line": "clark",
+"word": "the",
+"start": 19.615,
+"end": 19.815
+},
+{
+"line": "clark",
+"word": "proposed",
+"start": 19.815,
+"end": 20.215
+},
+{
+"line": "clark",
+"word": "Clark",
+"start": 20.215,
+"end": 20.595
+},
+{
+"line": "clark",
+"word": "manufacturing",
+"start": 20.595,
+"end": 21.415
+},
+{
+"line": "clark",
+"word": "park",
+"start": 21.415,
+"end": 21.695
+},
+{
+"line": "clark",
+"word": "on",
+"start": 21.695,
+"end": 22.115
+},
+{
+"line": "clark",
+"word": "Bonifacio",
+"start": 22.115,
+"end": 22.735
+},
+{
+"line": "clark",
+"word": "Day.",
+"start": 22.735,
+"end": 23.275
+},
+{
+"line": "shear",
+"word": "A",
+"start": 23.428,
+"end": 23.608
+},
+{
+"line": "shear",
+"word": "shear",
+"start": 23.608,
+"end": 23.728
+},
+{
+"line": "shear",
+"word": "line",
+"start": 23.728,
+"end": 24.068
+},
+{
+"line": "shear",
+"word": "soaks",
+"start": 24.068,
+"end": 24.508
+},
+{
+"line": "shear",
+"word": "southern",
+"start": 24.508,
+"end": 24.788
+},
+{
+"line": "shear",
+"word": "Luzon.",
+"start": 24.788,
+"end": 25.608
+},
+{
+"line": "shear",
+"word": "Flash",
+"start": 25.608,
+"end": 25.988
+},
+{
+"line": "shear",
+"word": "floods",
+"start": 25.988,
+"end": 26.348
+},
+{
+"line": "shear",
+"word": "are",
+"start": 26.348,
+"end": 26.548
+},
+{
+"line": "shear",
+"word": "possible.",
+"start": 26.548,
+"end": 27.188
+},
+{
+"line": "heroism",
+"word": "President",
+"start": 27.33,
+"end": 27.69
+},
+{
+"line": "heroism",
+"word": "Marcos",
+"start": 27.69,
+"end": 28.13
+},
+{
+"line": "heroism",
+"word": "urged",
+"start": 28.13,
+"end": 28.73
+},
+{
+"line": "heroism",
+"word": "Filipinos",
+"start": 28.73,
+"end": 29.37
+},
+{
+"line": "heroism",
+"word": "to",
+"start": 29.37,
+"end": 29.61
+},
+{
+"line": "heroism",
+"word": "practice",
+"start": 29.61,
+"end": 29.93
+},
+{
+"line": "heroism",
+"word": "everyday",
+"start": 29.93,
+"end": 30.47
+},
+{
+"line": "heroism",
+"word": "heroism.",
+"start": 30.47,
+"end": 31.33
+},
+{
+"line": "protest",
+"word": "At",
+"start": 31.488,
+"end": 31.648
+},
+{
+"line": "protest",
+"word": "Liwasang",
+"start": 31.648,
+"end": 32.368
+},
+{
+"line": "protest",
+"word": "Bonifacio,",
+"start": 32.368,
+"end": 33.528
+},
+{
+"line": "protest",
+"word": "protesters",
+"start": 33.528,
+"end": 33.908
+},
+{
+"line": "protest",
+"word": "demanded",
+"start": 33.908,
+"end": 34.528
+},
+{
+"line": "protest",
+"word": "higher",
+"start": 34.528,
+"end": 34.928
+},
+{
+"line": "protest",
+"word": "wages",
+"start": 34.928,
+"end": 35.428
+},
+{
+"line": "protest",
+"word": "and",
+"start": 35.428,
+"end": 35.768
+},
+{
+"line": "protest",
+"word": "an",
+"start": 35.768,
+"end": 35.868
+},
+{
+"line": "protest",
+"word": "end",
+"start": 35.868,
+"end": 36.128
+},
+{
+"line": "protest",
+"word": "to",
+"start": 36.128,
+"end": 36.248
+},
+{
+"line": "protest",
+"word": "corruption.",
+"start": 36.248,
+"end": 36.888
+},
+{
+"line": "fuel",
+"word": "Fuel",
+"start": 37.037,
+"end": 37.257
+},
+{
+"line": "fuel",
+"word": "prices",
+"start": 37.257,
+"end": 37.677
+},
+{
+"line": "fuel",
+"word": "dropped",
+"start": 37.677,
+"end": 38.037
+},
+{
+"line": "fuel",
+"word": "for",
+"start": 38.037,
+"end": 38.297
+},
+{
+"line": "fuel",
+"word": "a",
+"start": 38.297,
+"end": 38.417
+},
+{
+"line": "fuel",
+"word": "fourth",
+"start": 38.417,
+"end": 38.597
+},
+{
+"line": "fuel",
+"word": "straight",
+"start": 38.597,
+"end": 38.977
+},
+{
+"line": "fuel",
+"word": "week.",
+"start": 38.977,
+"end": 39.717
+},
+{
+"line": "fuel",
+"word": "Gasoline",
+"start": 39.957,
+"end": 40.277
+},
+{
+"line": "fuel",
+"word": "is",
+"start": 40.277,
+"end": 40.537
+},
+{
+"line": "fuel",
+"word": "down",
+"start": 40.537,
+"end": 40.797
+},
+{
+"line": "fuel",
+"word": "two",
+"start": 40.797,
+"end": 41.051
+},
+{
+"line": "fuel",
+"word": "forty",
+"start": 41.051,
+"end": 41.417
+},
+{
+"line": "fuel",
+"word": "a",
+"start": 41.417,
+"end": 41.657
+},
+{
+"line": "fuel",
+"word": "liter.",
+"start": 41.657,
+"end": 42.057
+},
+{
+"line": "edsa",
+"word": "EDSA",
+"start": 42.211,
+"end": 43.511
+},
+{
+"line": "edsa",
+"word": "road",
+"start": 43.511,
+"end": 43.751
+},
+{
+"line": "edsa",
+"word": "works",
+"start": 43.751,
+"end": 44.131
+},
+{
+"line": "edsa",
+"word": "are",
+"start": 44.131,
+"end": 44.251
+},
+{
+"line": "edsa",
+"word": "now",
+"start": 44.251,
+"end": 44.431
+},
+{
+"line": "edsa",
+"word": "night-only",
+"start": 44.431,
+"end": 45.071
+},
+{
+"line": "edsa",
+"word": "until",
+"start": 45.071,
+"end": 45.351
+},
+{
+"line": "edsa",
+"word": "December",
+"start": 45.351,
+"end": 45.671
+},
+{
+"line": "edsa",
+"word": "twenty",
+"start": 45.671,
+"end": 46.156
+},
+{
+"line": "edsa",
+"word": "four.",
+"start": 46.156,
+"end": 46.511
+},
+{
+"line": "qc",
+"word": "In",
+"start": 46.654,
+"end": 46.794
+},
+{
+"line": "qc",
+"word": "Quezon",
+"start": 46.794,
+"end": 47.114
+},
+{
+"line": "qc",
+"word": "City,",
+"start": 47.114,
+"end": 47.814
+},
+{
+"line": "qc",
+"word": "firefighters",
+"start": 47.814,
+"end": 48.374
+},
+{
+"line": "qc",
+"word": "helped",
+"start": 48.374,
+"end": 48.774
+},
+{
+"line": "qc",
+"word": "police",
+"start": 48.774,
+"end": 49.134
+},
+{
+"line": "qc",
+"word": "catch",
+"start": 49.134,
+"end": 49.394
+},
+{
+"line": "qc",
+"word": "holdup",
+"start": 49.394,
+"end": 49.954
+},
+{
+"line": "qc",
+"word": "suspects.",
+"start": 49.954,
+"end": 50.654
+},
+{
+"line": "senate",
+"word": "Sara",
+"start": 50.814,
+"end": 51.094
+},
+{
+"line": "senate",
+"word": "Duterte's",
+"start": 51.094,
+"end": 51.674
+},
+{
+"line": "senate",
+"word": "impeachment",
+"start": 51.674,
+"end": 52.074
+},
+{
+"line": "senate",
+"word": "trial",
+"start": 52.074,
+"end": 52.554
+},
+{
+"line": "senate",
+"word": "resumed.",
+"start": 52.554,
+"end": 53.614
+},
+{
+"line": "senate",
+"word": "She",
+"start": 53.614,
+"end": 53.754
+},
+{
+"line": "senate",
+"word": "testifies",
+"start": 53.754,
+"end": 54.374
+},
+{
+"line": "senate",
+"word": "December",
+"start": 54.374,
+"end": 54.754
+},
+{
+"line": "senate",
+"word": "fourth.",
+"start": 54.754,
+"end": 55.274
+},
+{
+"line": "russia",
+"word": "The",
+"start": 55.426,
+"end": 55.546
+},
+{
+"line": "russia",
+"word": "Palace",
+"start": 55.546,
+"end": 55.806
+},
+{
+"line": "russia",
+"word": "says",
+"start": 55.806,
+"end": 56.166
+},
+{
+"line": "russia",
+"word": "thirty",
+"start": 56.166,
+"end": 56.666
+},
+{
+"line": "russia",
+"word": "Filipinos",
+"start": 56.666,
+"end": 57.326
+},
+{
+"line": "russia",
+"word": "tricked",
+"start": 57.326,
+"end": 57.606
+},
+{
+"line": "russia",
+"word": "into",
+"start": 57.606,
+"end": 57.886
+},
+{
+"line": "russia",
+"word": "Russian",
+"start": 57.886,
+"end": 58.226
+},
+{
+"line": "russia",
+"word": "military",
+"start": 58.226,
+"end": 58.626
+},
+{
+"line": "russia",
+"word": "training",
+"start": 58.626,
+"end": 59.186
+},
+{
+"line": "russia",
+"word": "were",
+"start": 59.186,
+"end": 59.586
+},
+{
+"line": "russia",
+"word": "located.",
+"start": 59.586,
+"end": 60.206
+},
+{
+"line": "tsunami",
+"word": "Phivolcs",
+"start": 60.359,
+"end": 60.839
+},
+{
+"line": "tsunami",
+"word": "says",
+"start": 60.839,
+"end": 61.019
+},
+{
+"line": "tsunami",
+"word": "no",
+"start": 61.019,
+"end": 61.319
+},
+{
+"line": "tsunami",
+"word": "tsunami",
+"start": 61.319,
+"end": 61.699
+},
+{
+"line": "tsunami",
+"word": "threat",
+"start": 61.699,
+"end": 62.139
+},
+{
+"line": "tsunami",
+"word": "after",
+"start": 62.139,
+"end": 62.739
+},
+{
+"line": "tsunami",
+"word": "a",
+"start": 62.739,
+"end": 62.899
+},
+{
+"line": "tsunami",
+"word": "magnitude",
+"start": 62.899,
+"end": 63.259
+},
+{
+"line": "tsunami",
+"word": "seven",
+"start": 63.259,
+"end": 63.681
+},
+{
+"line": "tsunami",
+"word": "point",
+"start": 63.681,
+"end": 64.102
+},
+{
+"line": "tsunami",
+"word": "five",
+"start": 64.102,
+"end": 64.459
+},
+{
+"line": "tsunami",
+"word": "quake",
+"start": 64.459,
+"end": 64.819
+},
+{
+"line": "tsunami",
+"word": "in",
+"start": 64.819,
+"end": 64.999
+},
+{
+"line": "tsunami",
+"word": "Alaska.",
+"start": 64.999,
+"end": 65.619
+},
+{
+"line": "heat",
+"word": "The",
+"start": 65.764,
+"end": 65.924
+},
+{
+"line": "heat",
+"word": "Visayas",
+"start": 65.924,
+"end": 66.324
+},
+{
+"line": "heat",
+"word": "stays",
+"start": 66.324,
+"end": 66.744
+},
+{
+"line": "heat",
+"word": "dry,",
+"start": 66.744,
+"end": 67.444
+},
+{
+"line": "heat",
+"word": "but",
+"start": 67.444,
+"end": 67.764
+},
+{
+"line": "heat",
+"word": "the",
+"start": 67.764,
+"end": 67.884
+},
+{
+"line": "heat",
+"word": "heat",
+"start": 67.884,
+"end": 68.104
+},
+{
+"line": "heat",
+"word": "index",
+"start": 68.104,
+"end": 68.364
+},
+{
+"line": "heat",
+"word": "may",
+"start": 68.364,
+"end": 68.624
+},
+{
+"line": "heat",
+"word": "hit",
+"start": 68.624,
+"end": 68.824
+},
+{
+"line": "heat",
+"word": "forty",
+"start": 68.824,
+"end": 69.119
+},
+{
+"line": "heat",
+"word": "one",
+"start": 69.119,
+"end": 69.324
+},
+{
+"line": "heat",
+"word": "degrees.",
+"start": 69.324,
+"end": 70.084
+},
+{
+"line": "cebu",
+"word": "Cebu",
+"start": 70.238,
+"end": 70.538
+},
+{
+"line": "cebu",
+"word": "City",
+"start": 70.538,
+"end": 70.838
+},
+{
+"line": "cebu",
+"word": "cut",
+"start": 70.838,
+"end": 71.098
+},
+{
+"line": "cebu",
+"word": "twenty",
+"start": 71.098,
+"end": 71.386
+},
+{
+"line": "cebu",
+"word": "five",
+"start": 71.386,
+"end": 71.598
+},
+{
+"line": "cebu",
+"word": "million",
+"start": 71.598,
+"end": 72.058
+},
+{
+"line": "cebu",
+"word": "pesos",
+"start": 72.058,
+"end": 72.498
+},
+{
+"line": "cebu",
+"word": "from",
+"start": 72.498,
+"end": 72.998
+},
+{
+"line": "cebu",
+"word": "its",
+"start": 72.998,
+"end": 73.118
+},
+{
+"line": "cebu",
+"word": "garbage",
+"start": 73.118,
+"end": 73.498
+},
+{
+"line": "cebu",
+"word": "hauling",
+"start": 73.498,
+"end": 74.058
+},
+{
+"line": "cebu",
+"word": "fund.",
+"start": 74.058,
+"end": 74.578
+},
+{
+"line": "bohol",
+"word": "In",
+"start": 74.721,
+"end": 74.861
+},
+{
+"line": "bohol",
+"word": "Bohol,",
+"start": 74.861,
+"end": 75.441
+},
+{
+"line": "bohol",
+"word": "a",
+"start": 75.441,
+"end": 75.521
+},
+{
+"line": "bohol",
+"word": "ferry's",
+"start": 75.521,
+"end": 75.721
+},
+{
+"line": "bohol",
+"word": "steering",
+"start": 75.721,
+"end": 76.101
+},
+{
+"line": "bohol",
+"word": "failed",
+"start": 76.101,
+"end": 76.501
+},
+{
+"line": "bohol",
+"word": "with",
+"start": 76.501,
+"end": 76.721
+},
+{
+"line": "bohol",
+"word": "sixty",
+"start": 76.721,
+"end": 76.969
+},
+{
+"line": "bohol",
+"word": "two",
+"start": 76.969,
+"end": 77.141
+},
+{
+"line": "bohol",
+"word": "passengers.",
+"start": 77.141,
+"end": 78.201
+},
+{
+"line": "bohol",
+"word": "All",
+"start": 78.321,
+"end": 78.441
+},
+{
+"line": "bohol",
+"word": "are",
+"start": 78.441,
+"end": 78.601
+},
+{
+"line": "bohol",
+"word": "safe.",
+"start": 78.601,
+"end": 79.181
+},
+{
+"line": "agarwood",
+"word": "In",
+"start": 79.326,
+"end": 79.466
+},
+{
+"line": "agarwood",
+"word": "Misamis",
+"start": 79.466,
+"end": 79.946
+},
+{
+"line": "agarwood",
+"word": "Oriental,",
+"start": 79.946,
+"end": 80.986
+},
+{
+"line": "agarwood",
+"word": "locals",
+"start": 80.986,
+"end": 81.306
+},
+{
+"line": "agarwood",
+"word": "trained",
+"start": 81.306,
+"end": 81.786
+},
+{
+"line": "agarwood",
+"word": "to",
+"start": 81.786,
+"end": 81.966
+},
+{
+"line": "agarwood",
+"word": "distill",
+"start": 81.966,
+"end": 82.206
+},
+{
+"line": "agarwood",
+"word": "agarwood",
+"start": 82.206,
+"end": 82.986
+},
+{
+"line": "agarwood",
+"word": "oil.",
+"start": 82.986,
+"end": 83.406
+},
+{
+"line": "freedom",
+"word": "In",
+"start": 83.554,
+"end": 83.734
+},
+{
+"line": "freedom",
+"word": "Davao",
+"start": 83.734,
+"end": 84.154
+},
+{
+"line": "freedom",
+"word": "City,",
+"start": 84.154,
+"end": 84.834
+},
+{
+"line": "freedom",
+"word": "two",
+"start": 84.834,
+"end": 84.938
+},
+{
+"line": "freedom",
+"word": "hundred",
+"start": 84.938,
+"end": 85.134
+},
+{
+"line": "freedom",
+"word": "activists",
+"start": 85.134,
+"end": 85.714
+},
+{
+"line": "freedom",
+"word": "rallied",
+"start": 85.714,
+"end": 86.314
+},
+{
+"line": "freedom",
+"word": "at",
+"start": 86.314,
+"end": 86.414
+},
+{
+"line": "freedom",
+"word": "Freedom",
+"start": 86.414,
+"end": 86.694
+},
+{
+"line": "freedom",
+"word": "Park.",
+"start": 86.694,
+"end": 87.314
+},
+{
+"line": "norally",
+"word": "But",
+"start": 87.47,
+"end": 87.63
+},
+{
+"line": "norally",
+"word": "Duterte",
+"start": 87.63,
+"end": 87.93
+},
+{
+"line": "norally",
+"word": "supporters",
+"start": 87.93,
+"end": 88.33
+},
+{
+"line": "norally",
+"word": "held",
+"start": 88.33,
+"end": 88.87
+},
+{
+"line": "norally",
+"word": "no",
+"start": 88.87,
+"end": 89.19
+},
+{
+"line": "norally",
+"word": "massive",
+"start": 89.19,
+"end": 89.59
+},
+{
+"line": "norally",
+"word": "rally",
+"start": 89.59,
+"end": 89.97
+},
+{
+"line": "norally",
+"word": "in",
+"start": 89.97,
+"end": 90.23
+},
+{
+"line": "norally",
+"word": "his",
+"start": 90.23,
+"end": 90.37
+},
+{
+"line": "norally",
+"word": "home",
+"start": 90.37,
+"end": 90.59
+},
+{
+"line": "norally",
+"word": "city.",
+"start": 90.59,
+"end": 91.07
+},
+{
+"line": "pasko",
+"word": "And",
+"start": 91.225,
+"end": 91.385
+},
+{
+"line": "pasko",
+"word": "Davao",
+"start": 91.385,
+"end": 91.845
+},
+{
+"line": "pasko",
+"word": "deployed",
+"start": 91.845,
+"end": 92.365
+},
+{
+"line": "pasko",
+"word": "over",
+"start": 92.365,
+"end": 92.645
+},
+{
+"line": "pasko",
+"word": "six",
+"start": 92.645,
+"end": 92.857
+},
+{
+"line": "pasko",
+"word": "thousand",
+"start": 92.857,
+"end": 93.305
+},
+{
+"line": "pasko",
+"word": "personnel",
+"start": 93.305,
+"end": 93.805
+},
+{
+"line": "pasko",
+"word": "for",
+"start": 93.805,
+"end": 94.065
+},
+{
+"line": "pasko",
+"word": "its",
+"start": 94.065,
+"end": 94.185
+},
+{
+"line": "pasko",
+"word": "Pasko",
+"start": 94.185,
+"end": 94.685
+},
+{
+"line": "pasko",
+"word": "Fiesta.",
+"start": 94.685,
+"end": 95.365
+},
+{
+"line": "outro",
+"word": "Follow",
+"start": 95.509,
+"end": 95.829
+},
+{
+"line": "outro",
+"word": "for",
+"start": 95.829,
+"end": 96.049
+},
+{
+"line": "outro",
+"word": "your",
+"start": 96.049,
+"end": 96.169
+},
+{
+"line": "outro",
+"word": "daily",
+"start": 96.169,
+"end": 96.409
+},
+{
+"line": "outro",
+"word": "Philippine",
+"start": 96.409,
+"end": 97.029
+},
+{
+"line": "outro",
+"word": "news.",
+"start": 97.029,
+"end": 97.609
+}
+]

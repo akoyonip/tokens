@@ -1,0 +1,134 @@
+[
+ {
+  "id": "intro",
+  "text": "What happened in the Philippines in the last twenty four hours.",
+  "start": 0.3,
+  "end": 3.29
+ },
+ {
+  "id": "icc",
+  "text": "Rodrigo Duterte pleaded not guilty as his ICC trial opened.",
+  "start": 3.74,
+  "end": 8.143
+ },
+ {
+  "id": "amihan",
+  "text": "Up north, the amihan brings rain to Batanes, Cagayan and Isabela.",
+  "start": 8.423,
+  "end": 13.104
+ },
+ {
+  "id": "pangasinan",
+  "text": "A Pangasinan university opened four centers to preserve local languages.",
+  "start": 13.384,
+  "end": 18.445
+ },
+ {
+  "id": "clark",
+  "text": "Activists slammed the proposed Clark manufacturing park on Bonifacio Day.",
+  "start": 18.725,
+  "end": 23.198
+ },
+ {
+  "id": "shear",
+  "text": "A shear line soaks southern Luzon. Flash floods are possible.",
+  "start": 23.478,
+  "end": 27.1
+ },
+ {
+  "id": "heroism",
+  "text": "President Marcos urged Filipinos to practice everyday heroism.",
+  "start": 27.38,
+  "end": 31.258
+ },
+ {
+  "id": "protest",
+  "text": "At Liwasang Bonifacio, protesters demanded higher wages and an end to corruption.",
+  "start": 31.538,
+  "end": 36.806
+ },
+ {
+  "id": "fuel",
+  "text": "Fuel prices dropped for a fourth straight week. Gasoline is down two forty a liter.",
+  "start": 37.087,
+  "end": 41.981
+ },
+ {
+  "id": "edsa",
+  "text": "EDSA road works are now night-only until December twenty four.",
+  "start": 42.261,
+  "end": 46.424
+ },
+ {
+  "id": "qc",
+  "text": "In Quezon City, firefighters helped police catch holdup suspects.",
+  "start": 46.704,
+  "end": 50.584
+ },
+ {
+  "id": "senate",
+  "text": "Sara Duterte's impeachment trial resumed. She testifies December fourth.",
+  "start": 50.864,
+  "end": 55.196
+ },
+ {
+  "id": "russia",
+  "text": "The Palace says thirty Filipinos tricked into Russian military training were located.",
+  "start": 55.476,
+  "end": 60.129
+ },
+ {
+  "id": "tsunami",
+  "text": "Phivolcs says no tsunami threat after a magnitude seven point five quake in Alaska.",
+  "start": 60.409,
+  "end": 65.534
+ },
+ {
+  "id": "heat",
+  "text": "The Visayas stays dry, but the heat index may hit forty one degrees.",
+  "start": 65.814,
+  "end": 70.008
+ },
+ {
+  "id": "cebu",
+  "text": "Cebu City cut twenty five million pesos from its garbage hauling fund.",
+  "start": 70.288,
+  "end": 74.491
+ },
+ {
+  "id": "bohol",
+  "text": "In Bohol, a ferry's steering failed with sixty two passengers. All are safe.",
+  "start": 74.771,
+  "end": 79.096
+ },
+ {
+  "id": "agarwood",
+  "text": "In Misamis Oriental, locals trained to distill agarwood oil.",
+  "start": 79.376,
+  "end": 83.324
+ },
+ {
+  "id": "freedom",
+  "text": "In Davao City, two hundred activists rallied at Freedom Park.",
+  "start": 83.604,
+  "end": 87.24
+ },
+ {
+  "id": "norally",
+  "text": "But Duterte supporters held no massive rally in his home city.",
+  "start": 87.52,
+  "end": 90.995
+ },
+ {
+  "id": "pasko",
+  "text": "And Davao deployed over six thousand personnel for its Pasko Fiesta.",
+  "start": 91.275,
+  "end": 95.279
+ },
+ {
+  "id": "outro",
+  "text": "Follow for your daily Philippine news.",
+  "start": 95.559,
+  "end": 97.525
+ }
+]
