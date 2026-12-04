@@ -1,0 +1,257 @@
+{
+  "title": "What If a Tech Billionaire Took the AI Race to Space?",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "caption_y": 0.69
+  },
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0
+  },
+  "characters": {
+    "rex": "Rex Calder, fictional AI billionaire. Swept-up dark quiff, grey zip hoodie, tiny orange rocket pin. Hands in pockets. Dry, never smiles until the end.",
+    "dana": "Dana, his chief engineer. Black bob, round glasses, teal jumpsuit, tablet always in hand. Raised eyebrow is her whole personality.",
+    "crowd": "Instanced white-headed workers/commuters in 4 outfit colours."
+  },
+  "home_base": "Navy command room, pink windows, glowing cyan globe in the centre with a yellow orbital ring, and THE PLAN board on the back wall. Board steps: 1 CHIPS, 2 FACTORY, 3 EVERYWHERE, 4 POWER?, 5 MOON, 6 ORBIT, 7 SUN.",
+  "sections": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "This is Rex Calder. He wants to win the AI race.",
+          "shot": "Low-angle close-up of Rex in the command room, globe glowing behind; slow push in.",
+          "reveal": "race"
+        },
+        {
+          "text": "Not the metaphorical one. The literal one.",
+          "shot": "Clean cut: overhead of a go-kart track. Six karts labelled with made-up AI labs; Rex's kart CALDER AI sputters in last place.",
+          "reveal": "literal"
+        },
+        {
+          "text": "And right now, he is losing.",
+          "shot": "Sideways tracking shot: karts zoom past Rex; Dana in the pit lane raises one eyebrow.",
+          "reveal": "losing"
+        },
+        {
+          "text": "Every tech company has a kart. And every kart runs on one fuel: compute.",
+          "shot": "Low tracking shot alongside the leaders; each kart's exhaust is a stream of glowing chips.",
+          "reveal": "compute"
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "lines": [
+        {
+          "text": "To go faster, an AI needs computing power. That means chips.",
+          "shot": "Macro on one chip spinning on Rex's palm; the board ticks 1 CHIPS.",
+          "reveal": "chips"
+        },
+        {
+          "text": "A chip is a slab of silicon the size of a stamp, with billions of tiny switches on it.",
+          "shot": "Macro: the chip's surface; push in until the circuit lines look like city streets.",
+          "reveal": "billions"
+        },
+        {
+          "text": "Millions of them.",
+          "shot": "Pull back: the chip is one of millions on conveyor belts.",
+          "reveal": "Millions"
+        },
+        {
+          "text": "So Rex builds the biggest chip factory on Earth.",
+          "shot": "Start above the factory roof, dive toward the entrance on 'built'.",
+          "reveal": "builds"
+        },
+        {
+          "text": "Making one takes hundreds of steps, in rooms cleaner than an operating theatre.",
+          "shot": "Inside the fab: workers in white bunny suits, yellow light, robot arms moving wafers.",
+          "reveal": "cleaner"
+        },
+        {
+          "text": "A factory like this normally takes years to build.",
+          "shot": "Dana holds up her tablet: a calendar with 3 YEARS circled.",
+          "reveal": "years"
+        },
+        {
+          "text": "It takes 122 days.",
+          "shot": "Inside: robot arms place wafers; a wall counter flips to 122 DAYS.",
+          "reveal": "122 days"
+        },
+        {
+          "text": "Every chip goes into a data center, rows and rows of servers that never sleep.",
+          "shot": "Fast push through doors, race down an aisle of blinking server racks.",
+          "reveal": "servers"
+        }
+      ]
+    },
+    {
+      "id": "everywhere",
+      "lines": [
+        {
+          "text": "Soon, Calder AI is everywhere.",
+          "shot": "Wide street: every billboard says CALDER AI; tiny Rex stands in the middle.",
+          "reveal": "everywhere"
+        },
+        {
+          "text": "It writes your emails.",
+          "shot": "Office: a worker leans back as the screen types by itself.",
+          "reveal": "emails"
+        },
+        {
+          "text": "It drives your taxi.",
+          "shot": "Driverless car passes; passenger waves at an empty driver seat.",
+          "reveal": "taxi"
+        },
+        {
+          "text": "It plans your meetings. Then it attends them for you.",
+          "shot": "Meeting room: a circle of empty chairs and laptops talking to each other.",
+          "reveal": "attends"
+        },
+        {
+          "text": "It even makes your coffee. Badly.",
+          "shot": "Robot arm pours coffee onto the counter; Dana stares at the camera.",
+          "reveal": "Badly"
+        },
+        {
+          "text": "Each task feels tiny. But billions of people do them every single day.",
+          "shot": "Pull back from one phone to a whole city grid of tiny glowing phones.",
+          "reveal": "billions"
+        },
+        {
+          "text": "But there is a problem. All of this runs on electricity.",
+          "shot": "Back to the board: 4 POWER? glows red.",
+          "reveal": "electricity"
+        },
+        {
+          "text": "In the real world, big AI data centers already use as much power as small cities. From here, it gets hypothetical.",
+          "shot": "Night city aerial; the data center glows while the city dims block by block.",
+          "reveal": "hypothetical"
+        },
+        {
+          "text": "A single big data center can use as much electricity as tens of thousands of homes.",
+          "shot": "Data center with power lines; a counter of little houses fills up beside it.",
+          "reveal": "homes"
+        },
+        {
+          "text": "Rex has thousands of them.",
+          "shot": "Overhead: rows of data centers to the horizon.",
+          "reveal": "thousands"
+        },
+        {
+          "text": "Rex's data centers need more power than the entire planet makes.",
+          "shot": "Earth from above: the lights go out across the night side. Click.",
+          "reveal": "planet"
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "lines": [
+        {
+          "text": "So Rex looks up.",
+          "shot": "Low angle on Rex at the window; he slowly tilts his head up. Long stare.",
+          "reveal": "up"
+        },
+        {
+          "text": "First, the Moon.",
+          "shot": "Moon surface: rovers lay solar panels in neat rows; board ticks 5 MOON.",
+          "reveal": "Moon"
+        },
+        {
+          "text": "No clouds, no night for two weeks at a time. Perfect for solar.",
+          "shot": "Time-lapse sun crossing the black sky over the panels.",
+          "reveal": "solar"
+        },
+        {
+          "text": "Robots could even build the panels from Moon dust.",
+          "shot": "Rovers scoop grey dust into a machine that prints a panel.",
+          "reveal": "dust"
+        },
+        {
+          "text": "But the Moon is far away. So the computers go to orbit instead.",
+          "shot": "Launchpad at dawn; a rocket carrying a server pod fires.",
+          "reveal": "orbit"
+        },
+        {
+          "text": "In the right orbit, the Sun almost never sets.",
+          "shot": "Satellite orbit diagram: the sun stays lit on its panels all the way round.",
+          "reveal": "never sets"
+        },
+        {
+          "text": "So rockets start launching. One every hour.",
+          "shot": "Montage of launches; a counter on the launch tower ticks up.",
+          "reveal": "every hour"
+        },
+        {
+          "text": "Each satellite is a small data center with its own solar wings.",
+          "shot": "One satellite fills the frame: panels unfold, server pod blinks.",
+          "reveal": "satellite"
+        },
+        {
+          "text": "Then a row of them.",
+          "shot": "Pull back: a row of identical satellites.",
+          "reveal": "row"
+        },
+        {
+          "text": "Then millions, wrapped around the Sun in a shell, catching almost all of its light.",
+          "shot": "Pull back again: the rows form a glowing shell around the Sun; board ticks 7 SUN.",
+          "reveal": "Sun"
+        },
+        {
+          "text": "Scientists actually have a name for this. A Dyson swarm.",
+          "shot": "Hold on the swarm; caption DYSON SWARM appears as a sign in space.",
+          "reveal": "Dyson swarm"
+        },
+        {
+          "text": "A swarm like this would catch more energy every second than humanity has used in its entire history.",
+          "shot": "Close on the swarm; the board's energy meter overflows.",
+          "reveal": "every second"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "lines": [
+        {
+          "text": "Back on Earth, every box on the plan is ticked.",
+          "shot": "Command room; the board is all green ticks. Dana nods once.",
+          "reveal": "ticked"
+        },
+        {
+          "text": "Dana looks at the board. Then at Rex.",
+          "shot": "Dana's slow sideways glance. Long hold.",
+          "reveal": "Then"
+        },
+        {
+          "text": "Rex has the fastest AI in the solar system.",
+          "shot": "Kart track again, but now it is a ring around the Sun; Rex's kart laps everyone.",
+          "reveal": "fastest"
+        },
+        {
+          "text": "He finally wins the race.",
+          "shot": "Rex crosses the finish line; first smile of the film.",
+          "reveal": "wins"
+        },
+        {
+          "text": "For the first time in this whole story, Rex smiles.",
+          "shot": "Close-up: Rex's mouth curls into a small smile.",
+          "reveal": "smiles"
+        },
+        {
+          "text": "And the first thing his AI says is:",
+          "shot": "Command room screen lights up. Rex leans in.",
+          "reveal": "says"
+        },
+        {
+          "text": "Can I have more power?",
+          "shot": "Hold on Rex's face. Biggest expression of the film. Cut to black.",
+          "reveal": "more power"
+        }
+      ]
+    }
+  ]
+}
